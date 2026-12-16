@@ -1,6 +1,6 @@
 # Hidden Dissatisfaction in Skincare E-Commerce
 
-**Detecting complaint evidence behind high ratings in 970K Sephora skincare reviews**
+**Detecting complaint evidence behind high ratings in 970K deduplicated Sephora skincare reviews (1.09M raw)**
 
 Master's thesis project · Strategic Information Systems Management · Department of Computer and Systems Sciences (DSV), Stockholm University · Autumn 2026
 
