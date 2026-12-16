@@ -1,0 +1,191 @@
+{
+  "outcome": "is_recommended = 0",
+  "candidate_population": 22097,
+  "model_sample": 17557,
+  "excluded_missing_outcome": 4540,
+  "non_recommendation_cases": 561,
+  "non_recommendation_prevalence": 0.03195306715270262,
+  "train_rows": 14045,
+  "test_rows": 3512,
+  "random_state": 20260804,
+  "test_size": 0.2,
+  "primary_metric": "average precision (PR-AUC)",
+  "threshold_selection": "maximum F1 from out-of-fold training predictions",
+  "best_cv_average_precision": 0.12939875505504922,
+  "bounded_tuning_grid": {
+    "model__max_depth": [
+      3,
+      4,
+      6,
+      8
+    ],
+    "model__min_samples_leaf": [
+      25,
+      50
+    ]
+  },
+  "best_tree_parameters": {
+    "model__max_depth": 8,
+    "model__min_samples_leaf": 50
+  },
+  "tree_depth": 8,
+  "tree_leaves": 60,
+  "tree_nodes": 119,
+  "transformed_features": 163,
+  "brand_threshold": 50,
+  "product_threshold": 30,
+  "main_model": "Class-weighted Logistic Regression",
+  "comparison_model": "Class-weighted Decision Tree",
+  "test_metrics": {
+    "Dummy prior": {
+      "model": "Dummy prior",
+      "test_rows": 3512,
+      "test_positives": 112,
+      "prevalence": 0.03189066059225513,
+      "threshold": 0.5,
+      "pr_auc": 0.03189066059225513,
+      "pr_auc_ci_low": 0.02619589977220957,
+      "pr_auc_ci_high": 0.038304384965831426,
+      "roc_auc": 0.5,
+      "roc_auc_ci_low": 0.5,
+      "roc_auc_ci_high": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "brier_score": 0.030873652445043996,
+      "tn": 3400,
+      "fp": 0,
+      "fn": 112,
+      "tp": 0
+    },
+    "Logistic Regression (main)": {
+      "model": "Logistic Regression (main)",
+      "test_rows": 3512,
+      "test_positives": 112,
+      "prevalence": 0.03189066059225513,
+      "threshold": 0.8280616803606398,
+      "pr_auc": 0.16597866626397423,
+      "pr_auc_ci_low": 0.12141359436986703,
+      "pr_auc_ci_high": 0.23249515337466511,
+      "roc_auc": 0.8678413865546218,
+      "roc_auc_ci_low": 0.836731312393276,
+      "roc_auc_ci_high": 0.892016563798722,
+      "precision": 0.15570934256055363,
+      "recall": 0.4017857142857143,
+      "f1": 0.22443890274314215,
+      "brier_score": 0.14941104958509088,
+      "tn": 3156,
+      "fp": 244,
+      "fn": 67,
+      "tp": 45
+    },
+    "Decision Tree (comparison)": {
+      "model": "Decision Tree (comparison)",
+      "test_rows": 3512,
+      "test_positives": 112,
+      "prevalence": 0.03189066059225513,
+      "threshold": 0.8061073228579894,
+      "pr_auc": 0.13148463771460073,
+      "pr_auc_ci_low": 0.09737399129373632,
+      "pr_auc_ci_high": 0.1812687593914733,
+      "roc_auc": 0.8432720588235294,
+      "roc_auc_ci_low": 0.8107046293808639,
+      "roc_auc_ci_high": 0.8732745058569205,
+      "precision": 0.1447811447811448,
+      "recall": 0.38392857142857145,
+      "f1": 0.21026894865525672,
+      "brier_score": 0.16651786705933097,
+      "tn": 3146,
+      "fp": 254,
+      "fn": 69,
+      "tp": 43
+    }
+  },
+  "top_tree_grouped_shap": [
+    {
+      "feature_group": "Rating",
+      "mean_abs_shap": 0.34864054750098583,
+      "mean_signed_shap": -0.18711941507578145,
+      "transformed_features": 1
+    },
+    {
+      "feature_group": "Review length (log)",
+      "mean_abs_shap": 0.045904512512916704,
+      "mean_signed_shap": -0.02014902450704282,
+      "transformed_features": 1
+    },
+    {
+      "feature_group": "VADER compound",
+      "mean_abs_shap": 0.043872082773276345,
+      "mean_signed_shap": -0.020716845331608273,
+      "transformed_features": 1
+    },
+    {
+      "feature_group": "Price (log)",
+      "mean_abs_shap": 0.024601289747218782,
+      "mean_signed_shap": -0.008889942175952497,
+      "transformed_features": 1
+    },
+    {
+      "feature_group": "Skin type",
+      "mean_abs_shap": 0.024093505031234128,
+      "mean_signed_shap": -0.005414060346353896,
+      "transformed_features": 5
+    },
+    {
+      "feature_group": "Helpfulness",
+      "mean_abs_shap": 0.0180287824199194,
+      "mean_signed_shap": -0.001633368326546622,
+      "transformed_features": 1
+    },
+    {
+      "feature_group": "Brand",
+      "mean_abs_shap": 0.01156918514785189,
+      "mean_signed_shap": -0.0028807693924466854,
+      "transformed_features": 59
+    },
+    {
+      "feature_group": "Product",
+      "mean_abs_shap": 0.007937165931691038,
+      "mean_signed_shap": -0.0030774260712650484,
+      "transformed_features": 88
+    },
+    {
+      "feature_group": "Functional",
+      "mean_abs_shap": 0.003032929021435589,
+      "mean_signed_shap": 1.9514806224878076e-08,
+      "transformed_features": 1
+    },
+    {
+      "feature_group": "Reactivity",
+      "mean_abs_shap": 0.0,
+      "mean_signed_shap": 0.0,
+      "transformed_features": 1
+    },
+    {
+      "feature_group": "Sensory",
+      "mean_abs_shap": 0.0,
+      "mean_signed_shap": 0.0,
+      "transformed_features": 1
+    },
+    {
+      "feature_group": "Packaging",
+      "mean_abs_shap": 0.0,
+      "mean_signed_shap": 0.0,
+      "transformed_features": 1
+    },
+    {
+      "feature_group": "Value",
+      "mean_abs_shap": 0.0,
+      "mean_signed_shap": 0.0,
+      "transformed_features": 1
+    },
+    {
+      "feature_group": "Missingness indicators",
+      "mean_abs_shap": 0.0,
+      "mean_signed_shap": 0.0,
+      "transformed_features": 1
+    }
+  ],
+  "interpretation_boundary": "Predictive associations within VADER candidates with known recommendation status; not causal effects."
+}

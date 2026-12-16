@@ -1,0 +1,21 @@
+product_id,product_name,brand_name,candidate_reviews,evidence_reviews,reactivity,sensory,functional,packaging,value,evidence_coverage_rate,eligible_for_rate_ranking
+P248407,Ultra Repair Cream Intense Hydration,First Aid Beauty,360,27,8,11,7,0,2,0.075,True
+P218700,100 percent Pure Argan Oil,Josie Maran,231,27,3,12,4,5,4,0.11688311688311688,True
+P410400,U.F.O. Salicylic Acid BHA Acne Treatment Face Oil,Sunday Riley,148,27,13,11,1,1,1,0.18243243243243243,True
+P427417,Niacinamide 10% + Zinc 1% Oil Control Serum,The Ordinary,308,25,7,6,11,2,1,0.08116883116883117,True
+P309308,Good Genes All-In-One AHA Lactic Acid Treatment,Sunday Riley,157,24,8,9,1,0,9,0.15286624203821655,True
+P392246,T.L.C. Framboos Glycolic Resurfacing Night Serum,Drunk Elephant,178,23,11,1,9,0,3,0.12921348314606743,True
+P470259,Faded Serum for Dark Spots & Discoloration,Topicals,62,23,2,17,2,3,0,0.3709677419354839,True
+P232903,EradiKate Acne Treatment,Kate Somerville,235,22,5,7,10,4,0,0.09361702127659574,True
+P427536,The Deep Cleanse Gentle Exfoliating Cleanser,Tatcha,83,19,1,1,2,15,0,0.2289156626506024,True
+P420652,Lip Sleeping Mask Intense Hydration with Vitamin C,LANEIGE,512,18,6,3,5,1,3,0.03515625,True
+P433887,Squalane + Omega Repair Deep Hydration Moisturizer,Biossance,76,18,1,12,2,0,3,0.23684210526315788,True
+P269122,Alpha Beta Extra Strength Daily Peel Pads,Dr. Dennis Gross Skincare,246,17,8,0,5,1,4,0.06910569105691057,True
+P427421,Protini Polypeptide Firming Refillable Moisturizer,Drunk Elephant,153,17,3,2,3,3,9,0.1111111111111111,True
+P411387,Superfood Antioxidant Cleanser,Youth To The People,109,17,4,0,1,12,1,0.1559633027522936,True
+P375849,Facial Treatment Essence (Pitera Essence),SK-II,94,16,2,2,3,4,5,0.1702127659574468,True
+P415777,T.L.C. Sukari Babyfacial AHA + BHA Mask,Drunk Elephant,116,14,3,1,4,5,1,0.1206896551724138,True
+P42204,Rosebud Salve,Rosebud Perfume Co.,161,13,3,1,2,8,0,0.08074534161490683,True
+P297517,Super Spot Remover Acne Treatment Gel,Origins,105,13,4,2,5,1,1,0.12380952380952381,True
+P442563,AHA 30% + BHA 2% Exfoliating Peeling Solution,The Ordinary,184,12,7,2,5,0,0,0.06521739130434782,True
+P7880,Soy Hydrating Gentle Face Cleanser,fresh,138,12,3,4,4,0,1,0.08695652173913043,True

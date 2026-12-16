@@ -1,0 +1,31 @@
+{
+  "source": "complaint_driver_outputs/complaint_driver_candidates_v1_1.csv",
+  "lexicon_version": "v1.1-frozen",
+  "candidate_reviews": 22097,
+  "evidence_reviews": 1969,
+  "evidence_coverage_rate": 0.08910711861338644,
+  "driver_occurrences": 2092,
+  "multi_label_reviews": 119,
+  "dimension_counts": {
+    "Sensory": 562,
+    "Functional": 540,
+    "Reactivity": 471,
+    "Packaging": 287,
+    "Value": 232
+  },
+  "known_recommendation_reviews": 17557,
+  "missing_recommendation_reviews": 4540,
+  "not_recommended_target_coverage": 0.2531194295900178,
+  "target_risk_ratio_not_vs_recommended": 3.0994364735676823,
+  "skin_type_missing_reviews": 2894,
+  "price_missing_reviews": 0,
+  "brand_rate_ranking_threshold": {
+    "candidate_reviews": 100,
+    "evidence_reviews": 10
+  },
+  "product_rate_ranking_threshold": {
+    "candidate_reviews": 30,
+    "evidence_reviews": 5
+  },
+  "interpretation_boundary": "Detected evidence distribution, not hidden-dissatisfaction prevalence."
+}

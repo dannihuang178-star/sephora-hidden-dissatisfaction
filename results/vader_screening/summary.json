@@ -1,0 +1,31 @@
+{
+  "source_files": {
+    "reviews_0-250.csv": 602130,
+    "reviews_1250-end.csv": 49977,
+    "reviews_250-500.csv": 206725,
+    "reviews_500-750.csv": 116262,
+    "reviews_750-1250.csv": 119317
+  },
+  "definition": "rating >= 4 AND VADER compound < -0.05",
+  "text_input": "review_title + review_text",
+  "total_rows": 1094411,
+  "valid_nonempty_text_rows": 1092967,
+  "valid_rating_rows": 1094411,
+  "analysable_rows": 1092967,
+  "high_rating_analysable_rows": 897154,
+  "hidden_dissatisfaction_rows": 24935,
+  "hidden_rate_all_analysable": 0.022814046535714252,
+  "hidden_rate_within_high_rating": 0.02779344460371352,
+  "deduplicated_unique_review_rows": 971390,
+  "deduplicated_analysable_rows": 970145,
+  "deduplicated_high_rating_rows": 797973,
+  "deduplicated_hidden_dissatisfaction_rows": 22097,
+  "deduplicated_hidden_rate_all_analysable": 0.022777007560725458,
+  "deduplicated_hidden_rate_within_high_rating": 0.0276914131179877,
+  "is_recommended_known_rows": 926423,
+  "is_recommended_missing_or_invalid_rows": 167988,
+  "exact_duplicate_rows_including_first": 897,
+  "extra_duplicate_rows_after_first": 516,
+  "cross_product_duplicate_rows_including_first": 241976,
+  "cross_product_extra_rows_after_first": 123021
+}

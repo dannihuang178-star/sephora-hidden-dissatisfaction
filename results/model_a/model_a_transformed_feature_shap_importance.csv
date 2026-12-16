@@ -1,0 +1,164 @@
+transformed_feature,mean_abs_shap,mean_signed_shap,feature_group
+numeric__rating,0.34864054750098555,-0.18711941507578075,Rating
+numeric__log_review_length_words,0.045904512512916815,-0.02014902450704284,Review length (log)
+numeric__vader_compound,0.04387208277327634,-0.02071684533160826,VADER compound
+numeric__log_price_usd,0.024601289747218834,-0.008889942175952511,Price (log)
+categorical__skin_type_grouped_combination,0.019086508852032325,-0.0006149059645510298,Skin type
+numeric__helpfulness,0.018028782419919388,-0.0016333683265466225,Helpfulness
+categorical__skin_type_grouped_normal,0.008487164945563959,-0.003315917814021767,Skin type
+categorical__product_grouped_Other_product,0.007937165931691083,-0.003077426071265052,Product
+categorical__brand_grouped_First Aid Beauty,0.004263849775469763,-0.0008162020139176944,Brand
+categorical__skin_type_grouped_oily,0.004226345839578868,-0.0014832365677811099,Skin type
+categorical__brand_grouped_Sunday Riley,0.0036902431977315826,-0.001387700381155585,Brand
+numeric__functional_flag,0.0030329290214355935,1.9514806224936608e-08,Functional
+categorical__brand_grouped_fresh,0.0023347183202028173,-3.361359390245111e-05,Brand
+categorical__brand_grouped_Summer Fridays,0.002174937993891867,-0.0008197443976106959,Brand
+categorical__brand_grouped_The INKEY List,0.0013943182930263194,0.00017649099413972758,Brand
+categorical__product_grouped_P427414,0.0,0.0,Product
+categorical__product_grouped_P394639,0.0,0.0,Product
+categorical__product_grouped_P394624,0.0,0.0,Product
+categorical__product_grouped_P427410,0.0,0.0,Product
+categorical__product_grouped_P427411,0.0,0.0,Product
+categorical__product_grouped_P427413,0.0,0.0,Product
+categorical__product_grouped_P427415,0.0,0.0,Product
+categorical__product_grouped_P426836,0.0,0.0,Product
+categorical__product_grouped_P427416,0.0,0.0,Product
+categorical__product_grouped_P427417,0.0,0.0,Product
+categorical__product_grouped_P427419,0.0,0.0,Product
+categorical__product_grouped_P427420,0.0,0.0,Product
+categorical__product_grouped_P427421,0.0,0.0,Product
+categorical__product_grouped_P427536,0.0,0.0,Product
+categorical__product_grouped_P427406,0.0,0.0,Product
+categorical__product_grouped_P410400,0.0,0.0,Product
+categorical__product_grouped_P409800,0.0,0.0,Product
+categorical__product_grouped_P417238,0.0,0.0,Product
+categorical__product_grouped_P406712,0.0,0.0,Product
+categorical__product_grouped_P411387,0.0,0.0,Product
+categorical__product_grouped_P411539,0.0,0.0,Product
+categorical__product_grouped_P411540,0.0,0.0,Product
+categorical__product_grouped_P415777,0.0,0.0,Product
+categorical__product_grouped_P400207,0.0,0.0,Product
+categorical__product_grouped_P418218,0.0,0.0,Product
+categorical__product_grouped_P423259,0.0,0.0,Product
+categorical__product_grouped_P420652,0.0,0.0,Product
+categorical__product_grouped_P428250,0.0,0.0,Product
+categorical__product_grouped_P421275,0.0,0.0,Product
+categorical__product_grouped_P421996,0.0,0.0,Product
+categorical__product_grouped_P422000,0.0,0.0,Product
+categorical__product_grouped_P422905,0.0,0.0,Product
+categorical__product_grouped_P428095,0.0,0.0,Product
+categorical__product_grouped_P432668,0.0,0.0,Product
+categorical__product_grouped_P429515,0.0,0.0,Product
+categorical__product_grouped_P458219,0.0,0.0,Product
+categorical__product_grouped_P448852,0.0,0.0,Product
+categorical__product_grouped_P454380,0.0,0.0,Product
+categorical__product_grouped_P455364,0.0,0.0,Product
+categorical__product_grouped_P455676,0.0,0.0,Product
+categorical__product_grouped_P456213,0.0,0.0,Product
+categorical__product_grouped_P456392,0.0,0.0,Product
+categorical__product_grouped_P456398,0.0,0.0,Product
+categorical__product_grouped_P461159,0.0,0.0,Product
+categorical__product_grouped_P446938,0.0,0.0,Product
+categorical__product_grouped_P467655,0.0,0.0,Product
+categorical__product_grouped_P469502,0.0,0.0,Product
+categorical__product_grouped_P470259,0.0,0.0,Product
+categorical__product_grouped_P474938,0.0,0.0,Product
+categorical__product_grouped_P475908,0.0,0.0,Product
+categorical__product_grouped_P480612,0.0,0.0,Product
+categorical__product_grouped_P500857,0.0,0.0,Product
+categorical__product_grouped_P447592,0.0,0.0,Product
+categorical__product_grouped_P443845,0.0,0.0,Product
+categorical__product_grouped_P429952,0.0,0.0,Product
+categorical__product_grouped_P439926,0.0,0.0,Product
+categorical__product_grouped_P431180,0.0,0.0,Product
+categorical__product_grouped_P392246,0.0,0.0,Product
+categorical__product_grouped_P432829,0.0,0.0,Product
+categorical__product_grouped_P433520,0.0,0.0,Product
+categorical__product_grouped_P433887,0.0,0.0,Product
+categorical__product_grouped_P434548,0.0,0.0,Product
+categorical__product_grouped_P439061,0.0,0.0,Product
+categorical__product_grouped_P440307,0.0,0.0,Product
+categorical__product_grouped_P443840,0.0,0.0,Product
+categorical__product_grouped_P441101,0.0,0.0,Product
+categorical__product_grouped_P442563,0.0,0.0,Product
+categorical__product_grouped_P442840,0.0,0.0,Product
+categorical__product_grouped_P442843,0.0,0.0,Product
+categorical__product_grouped_P443352,0.0,0.0,Product
+categorical__product_grouped_P443563,0.0,0.0,Product
+categorical__product_grouped_P443833,0.0,0.0,Product
+categorical__product_grouped_P393718,0.0,0.0,Product
+categorical__product_grouped_P269122,0.0,0.0,Product
+categorical__product_grouped_P392245,0.0,0.0,Product
+categorical__brand_grouped_Dr. Dennis Gross Skincare,0.0,0.0,Brand
+categorical__brand_grouped_Dr. Zenovia Skincare,0.0,0.0,Brand
+categorical__brand_grouped_Drunk Elephant,0.0,0.0,Brand
+categorical__brand_grouped_Estée Lauder,0.0,0.0,Brand
+categorical__brand_grouped_Farmacy,0.0,0.0,Brand
+categorical__brand_grouped_Fenty Skin,0.0,0.0,Brand
+categorical__brand_grouped_Glow Recipe,0.0,0.0,Brand
+categorical__brand_grouped_HUM Nutrition,0.0,0.0,Brand
+categorical__brand_grouped_Herbivore,0.0,0.0,Brand
+categorical__brand_grouped_IT Cosmetics,0.0,0.0,Brand
+categorical__brand_grouped_Isle of Paradise,0.0,0.0,Brand
+categorical__brand_grouped_Josie Maran,0.0,0.0,Brand
+categorical__brand_grouped_KORA Organics,0.0,0.0,Brand
+categorical__brand_grouped_KORRES,0.0,0.0,Brand
+categorical__brand_grouped_Kate Somerville,0.0,0.0,Brand
+categorical__brand_grouped_Kiehl's Since 1851,0.0,0.0,Brand
+categorical__brand_grouped_Dr. Jart+,0.0,0.0,Brand
+categorical__brand_grouped_Dr. Brandt Skincare,0.0,0.0,Brand
+categorical__product_grouped_P377561,0.0,0.0,Product
+categorical__brand_grouped_Dr. Barbara Sturm,0.0,0.0,Brand
+numeric__reactivity_flag,0.0,0.0,Reactivity
+numeric__sensory_flag,0.0,0.0,Sensory
+numeric__packaging_flag,0.0,0.0,Packaging
+numeric__value_flag,0.0,0.0,Value
+numeric__missingindicator_helpfulness,0.0,0.0,Missingness indicators
+categorical__skin_type_grouped_Unknown,0.0,0.0,Skin type
+categorical__skin_type_grouped_dry,0.0,0.0,Skin type
+categorical__brand_grouped_Algenist,0.0,0.0,Brand
+categorical__brand_grouped_Biossance,0.0,0.0,Brand
+categorical__brand_grouped_CLINIQUE,0.0,0.0,Brand
+categorical__brand_grouped_Caudalie,0.0,0.0,Brand
+categorical__brand_grouped_Charlotte Tilbury,0.0,0.0,Brand
+categorical__brand_grouped_Clarins,0.0,0.0,Brand
+categorical__brand_grouped_Dermalogica,0.0,0.0,Brand
+categorical__brand_grouped_Dior,0.0,0.0,Brand
+categorical__brand_grouped_LANEIGE,0.0,0.0,Brand
+categorical__brand_grouped_La Mer,0.0,0.0,Brand
+categorical__brand_grouped_Lancôme,0.0,0.0,Brand
+categorical__brand_grouped_MILK MAKEUP,0.0,0.0,Brand
+categorical__brand_grouped_Youth To The People,0.0,0.0,Brand
+categorical__brand_grouped_belif,0.0,0.0,Brand
+categorical__brand_grouped_goop,0.0,0.0,Brand
+categorical__brand_grouped_innisfree,0.0,0.0,Brand
+categorical__brand_grouped_tarte,0.0,0.0,Brand
+categorical__product_grouped_P126301,0.0,0.0,Product
+categorical__product_grouped_P173726,0.0,0.0,Product
+categorical__product_grouped_P232903,0.0,0.0,Product
+categorical__product_grouped_P248404,0.0,0.0,Product
+categorical__product_grouped_P248407,0.0,0.0,Product
+categorical__product_grouped_P278317,0.0,0.0,Product
+categorical__product_grouped_P297517,0.0,0.0,Product
+categorical__product_grouped_P302103,0.0,0.0,Product
+categorical__product_grouped_P309308,0.0,0.0,Product
+categorical__product_grouped_P375849,0.0,0.0,Product
+categorical__brand_grouped_Wishful,0.0,0.0,Brand
+categorical__brand_grouped_Topicals,0.0,0.0,Brand
+categorical__brand_grouped_The Ordinary,0.0,0.0,Brand
+categorical__brand_grouped_Peace Out,0.0,0.0,Brand
+categorical__brand_grouped_Mario Badescu,0.0,0.0,Brand
+categorical__brand_grouped_Murad,0.0,0.0,Brand
+categorical__brand_grouped_OLEHENRIKSEN,0.0,0.0,Brand
+categorical__brand_grouped_Origins,0.0,0.0,Brand
+categorical__brand_grouped_Other_brand,0.0,0.0,Brand
+categorical__brand_grouped_Paula's Choice,0.0,0.0,Brand
+categorical__brand_grouped_Peter Thomas Roth,0.0,0.0,Brand
+categorical__brand_grouped_Tatcha,0.0,0.0,Brand
+categorical__brand_grouped_REN Clean Skincare,0.0,0.0,Brand
+categorical__brand_grouped_SEPHORA COLLECTION,0.0,0.0,Brand
+categorical__brand_grouped_SK-II,0.0,0.0,Brand
+categorical__brand_grouped_Shiseido,0.0,0.0,Brand
+categorical__brand_grouped_Skinfix,0.0,0.0,Brand
+categorical__brand_grouped_Supergoop!,0.0,0.0,Brand
+categorical__product_grouped_P7880,0.0,0.0,Product

@@ -1,0 +1,16 @@
+{
+  "sample_size": 200,
+  "labelled_reviews": 200,
+  "validated_hidden_dissatisfaction": 45,
+  "manual_negative": 155,
+  "observed_precision": 0.225,
+  "flag_counts": {
+    "reactivity_flag": 9,
+    "sensory_flag": 12,
+    "functional_flag": 19,
+    "packaging_flag": 6,
+    "value_flag": 11
+  },
+  "multi_label_positive_reviews": 11,
+  "total_driver_occurrences": 57
+}

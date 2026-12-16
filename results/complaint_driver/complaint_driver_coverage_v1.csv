@@ -1,0 +1,877 @@
+summary_type,segment_name,segment_value,dimension,candidate_reviews,flagged_reviews,coverage_rate,lexicon_version
+overall,overall,all,complaint_target,22097,1895,0.08575824772593564,v1.0-dev
+overall,overall,all,reactivity,22097,477,0.02158664072045979,v1.0-dev
+overall,overall,all,sensory,22097,654,0.029596777843146127,v1.0-dev
+overall,overall,all,functional,22097,480,0.021722405756437524,v1.0-dev
+overall,overall,all,packaging,22097,147,0.006652486762908992,v1.0-dev
+overall,overall,all,value,22097,232,0.010499162782278137,v1.0-dev
+skin_type,skin_type,Unknown,complaint_target,2894,239,0.08258465791292328,v1.0-dev
+skin_type,skin_type,Unknown,reactivity,2894,77,0.026606772633033862,v1.0-dev
+skin_type,skin_type,Unknown,sensory,2894,68,0.023496890117484452,v1.0-dev
+skin_type,skin_type,Unknown,functional,2894,67,0.023151347615756736,v1.0-dev
+skin_type,skin_type,Unknown,packaging,2894,9,0.0031098825155494126,v1.0-dev
+skin_type,skin_type,Unknown,value,2894,28,0.009675190048375951,v1.0-dev
+skin_type,skin_type,combination,complaint_target,10725,933,0.086993006993007,v1.0-dev
+skin_type,skin_type,combination,reactivity,10725,245,0.022843822843822845,v1.0-dev
+skin_type,skin_type,combination,sensory,10725,310,0.028904428904428906,v1.0-dev
+skin_type,skin_type,combination,functional,10725,235,0.02191142191142191,v1.0-dev
+skin_type,skin_type,combination,packaging,10725,78,0.007272727272727273,v1.0-dev
+skin_type,skin_type,combination,value,10725,110,0.010256410256410256,v1.0-dev
+skin_type,skin_type,dry,complaint_target,3686,340,0.09224091155724362,v1.0-dev
+skin_type,skin_type,dry,reactivity,3686,68,0.018448182311448725,v1.0-dev
+skin_type,skin_type,dry,sensory,3686,130,0.0352685838307108,v1.0-dev
+skin_type,skin_type,dry,functional,3686,90,0.024416711882799782,v1.0-dev
+skin_type,skin_type,dry,packaging,3686,29,0.007867607162235486,v1.0-dev
+skin_type,skin_type,dry,value,3686,44,0.011937059142702116,v1.0-dev
+skin_type,skin_type,normal,complaint_target,2275,168,0.07384615384615385,v1.0-dev
+skin_type,skin_type,normal,reactivity,2275,29,0.012747252747252748,v1.0-dev
+skin_type,skin_type,normal,sensory,2275,68,0.02989010989010989,v1.0-dev
+skin_type,skin_type,normal,functional,2275,33,0.014505494505494506,v1.0-dev
+skin_type,skin_type,normal,packaging,2275,14,0.006153846153846154,v1.0-dev
+skin_type,skin_type,normal,value,2275,30,0.013186813186813187,v1.0-dev
+skin_type,skin_type,oily,complaint_target,2517,215,0.08541914978148589,v1.0-dev
+skin_type,skin_type,oily,reactivity,2517,58,0.023043305522447356,v1.0-dev
+skin_type,skin_type,oily,sensory,2517,78,0.03098927294398093,v1.0-dev
+skin_type,skin_type,oily,functional,2517,55,0.02185141040921732,v1.0-dev
+skin_type,skin_type,oily,packaging,2517,17,0.006754072308303536,v1.0-dev
+skin_type,skin_type,oily,value,2517,20,0.007945967421533572,v1.0-dev
+brand_name,brand_name,Algenist,complaint_target,203,20,0.09852216748768473,v1.0-dev
+brand_name,brand_name,Algenist,reactivity,203,1,0.0049261083743842365,v1.0-dev
+brand_name,brand_name,Algenist,sensory,203,9,0.04433497536945813,v1.0-dev
+brand_name,brand_name,Algenist,functional,203,4,0.019704433497536946,v1.0-dev
+brand_name,brand_name,Algenist,packaging,203,5,0.024630541871921183,v1.0-dev
+brand_name,brand_name,Algenist,value,203,2,0.009852216748768473,v1.0-dev
+brand_name,brand_name,Alpha-H,complaint_target,22,2,0.09090909090909091,v1.0-dev
+brand_name,brand_name,Alpha-H,reactivity,22,0,0.0,v1.0-dev
+brand_name,brand_name,Alpha-H,sensory,22,1,0.045454545454545456,v1.0-dev
+brand_name,brand_name,Alpha-H,functional,22,0,0.0,v1.0-dev
+brand_name,brand_name,Alpha-H,packaging,22,0,0.0,v1.0-dev
+brand_name,brand_name,Alpha-H,value,22,1,0.045454545454545456,v1.0-dev
+brand_name,brand_name,Anastasia Beverly Hills,complaint_target,1,0,0.0,v1.0-dev
+brand_name,brand_name,Anastasia Beverly Hills,reactivity,1,0,0.0,v1.0-dev
+brand_name,brand_name,Anastasia Beverly Hills,sensory,1,0,0.0,v1.0-dev
+brand_name,brand_name,Anastasia Beverly Hills,functional,1,0,0.0,v1.0-dev
+brand_name,brand_name,Anastasia Beverly Hills,packaging,1,0,0.0,v1.0-dev
+brand_name,brand_name,Anastasia Beverly Hills,value,1,0,0.0,v1.0-dev
+brand_name,brand_name,Augustinus Bader,complaint_target,24,2,0.08333333333333333,v1.0-dev
+brand_name,brand_name,Augustinus Bader,reactivity,24,0,0.0,v1.0-dev
+brand_name,brand_name,Augustinus Bader,sensory,24,1,0.041666666666666664,v1.0-dev
+brand_name,brand_name,Augustinus Bader,functional,24,0,0.0,v1.0-dev
+brand_name,brand_name,Augustinus Bader,packaging,24,0,0.0,v1.0-dev
+brand_name,brand_name,Augustinus Bader,value,24,1,0.041666666666666664,v1.0-dev
+brand_name,brand_name,BeautyBio,complaint_target,17,0,0.0,v1.0-dev
+brand_name,brand_name,BeautyBio,reactivity,17,0,0.0,v1.0-dev
+brand_name,brand_name,BeautyBio,sensory,17,0,0.0,v1.0-dev
+brand_name,brand_name,BeautyBio,functional,17,0,0.0,v1.0-dev
+brand_name,brand_name,BeautyBio,packaging,17,0,0.0,v1.0-dev
+brand_name,brand_name,BeautyBio,value,17,0,0.0,v1.0-dev
+brand_name,brand_name,Benefit Cosmetics,complaint_target,26,4,0.15384615384615385,v1.0-dev
+brand_name,brand_name,Benefit Cosmetics,reactivity,26,0,0.0,v1.0-dev
+brand_name,brand_name,Benefit Cosmetics,sensory,26,3,0.11538461538461539,v1.0-dev
+brand_name,brand_name,Benefit Cosmetics,functional,26,1,0.038461538461538464,v1.0-dev
+brand_name,brand_name,Benefit Cosmetics,packaging,26,0,0.0,v1.0-dev
+brand_name,brand_name,Benefit Cosmetics,value,26,0,0.0,v1.0-dev
+brand_name,brand_name,Biossance,complaint_target,272,47,0.17279411764705882,v1.0-dev
+brand_name,brand_name,Biossance,reactivity,272,9,0.03308823529411765,v1.0-dev
+brand_name,brand_name,Biossance,sensory,272,21,0.07720588235294118,v1.0-dev
+brand_name,brand_name,Biossance,functional,272,10,0.03676470588235294,v1.0-dev
+brand_name,brand_name,Biossance,packaging,272,3,0.011029411764705883,v1.0-dev
+brand_name,brand_name,Biossance,value,272,4,0.014705882352941176,v1.0-dev
+brand_name,brand_name,Bobbi Brown,complaint_target,53,5,0.09433962264150944,v1.0-dev
+brand_name,brand_name,Bobbi Brown,reactivity,53,0,0.0,v1.0-dev
+brand_name,brand_name,Bobbi Brown,sensory,53,4,0.07547169811320754,v1.0-dev
+brand_name,brand_name,Bobbi Brown,functional,53,0,0.0,v1.0-dev
+brand_name,brand_name,Bobbi Brown,packaging,53,1,0.018867924528301886,v1.0-dev
+brand_name,brand_name,Bobbi Brown,value,53,1,0.018867924528301886,v1.0-dev
+brand_name,brand_name,CANOPY,complaint_target,1,0,0.0,v1.0-dev
+brand_name,brand_name,CANOPY,reactivity,1,0,0.0,v1.0-dev
+brand_name,brand_name,CANOPY,sensory,1,0,0.0,v1.0-dev
+brand_name,brand_name,CANOPY,functional,1,0,0.0,v1.0-dev
+brand_name,brand_name,CANOPY,packaging,1,0,0.0,v1.0-dev
+brand_name,brand_name,CANOPY,value,1,0,0.0,v1.0-dev
+brand_name,brand_name,CAY SKIN,complaint_target,7,1,0.14285714285714285,v1.0-dev
+brand_name,brand_name,CAY SKIN,reactivity,7,0,0.0,v1.0-dev
+brand_name,brand_name,CAY SKIN,sensory,7,0,0.0,v1.0-dev
+brand_name,brand_name,CAY SKIN,functional,7,1,0.14285714285714285,v1.0-dev
+brand_name,brand_name,CAY SKIN,packaging,7,0,0.0,v1.0-dev
+brand_name,brand_name,CAY SKIN,value,7,0,0.0,v1.0-dev
+brand_name,brand_name,CLINIQUE,complaint_target,1284,91,0.07087227414330217,v1.0-dev
+brand_name,brand_name,CLINIQUE,reactivity,1284,27,0.02102803738317757,v1.0-dev
+brand_name,brand_name,CLINIQUE,sensory,1284,29,0.022585669781931463,v1.0-dev
+brand_name,brand_name,CLINIQUE,functional,1284,27,0.02102803738317757,v1.0-dev
+brand_name,brand_name,CLINIQUE,packaging,1284,7,0.005451713395638629,v1.0-dev
+brand_name,brand_name,CLINIQUE,value,1284,5,0.003894080996884735,v1.0-dev
+brand_name,brand_name,COOLA,complaint_target,40,5,0.125,v1.0-dev
+brand_name,brand_name,COOLA,reactivity,40,0,0.0,v1.0-dev
+brand_name,brand_name,COOLA,sensory,40,3,0.075,v1.0-dev
+brand_name,brand_name,COOLA,functional,40,0,0.0,v1.0-dev
+brand_name,brand_name,COOLA,packaging,40,0,0.0,v1.0-dev
+brand_name,brand_name,COOLA,value,40,2,0.05,v1.0-dev
+brand_name,brand_name,Caudalie,complaint_target,406,27,0.0665024630541872,v1.0-dev
+brand_name,brand_name,Caudalie,reactivity,406,5,0.012315270935960592,v1.0-dev
+brand_name,brand_name,Caudalie,sensory,406,8,0.019704433497536946,v1.0-dev
+brand_name,brand_name,Caudalie,functional,406,9,0.022167487684729065,v1.0-dev
+brand_name,brand_name,Caudalie,packaging,406,0,0.0,v1.0-dev
+brand_name,brand_name,Caudalie,value,406,5,0.012315270935960592,v1.0-dev
+brand_name,brand_name,Charlotte Tilbury,complaint_target,80,8,0.1,v1.0-dev
+brand_name,brand_name,Charlotte Tilbury,reactivity,80,2,0.025,v1.0-dev
+brand_name,brand_name,Charlotte Tilbury,sensory,80,4,0.05,v1.0-dev
+brand_name,brand_name,Charlotte Tilbury,functional,80,1,0.0125,v1.0-dev
+brand_name,brand_name,Charlotte Tilbury,packaging,80,0,0.0,v1.0-dev
+brand_name,brand_name,Charlotte Tilbury,value,80,1,0.0125,v1.0-dev
+brand_name,brand_name,Clarins,complaint_target,92,5,0.05434782608695652,v1.0-dev
+brand_name,brand_name,Clarins,reactivity,92,1,0.010869565217391304,v1.0-dev
+brand_name,brand_name,Clarins,sensory,92,1,0.010869565217391304,v1.0-dev
+brand_name,brand_name,Clarins,functional,92,2,0.021739130434782608,v1.0-dev
+brand_name,brand_name,Clarins,packaging,92,1,0.010869565217391304,v1.0-dev
+brand_name,brand_name,Clarins,value,92,1,0.010869565217391304,v1.0-dev
+brand_name,brand_name,Community Sixty-Six,complaint_target,19,2,0.10526315789473684,v1.0-dev
+brand_name,brand_name,Community Sixty-Six,reactivity,19,1,0.05263157894736842,v1.0-dev
+brand_name,brand_name,Community Sixty-Six,sensory,19,1,0.05263157894736842,v1.0-dev
+brand_name,brand_name,Community Sixty-Six,functional,19,0,0.0,v1.0-dev
+brand_name,brand_name,Community Sixty-Six,packaging,19,0,0.0,v1.0-dev
+brand_name,brand_name,Community Sixty-Six,value,19,0,0.0,v1.0-dev
+brand_name,brand_name,DAMDAM,complaint_target,12,1,0.08333333333333333,v1.0-dev
+brand_name,brand_name,DAMDAM,reactivity,12,0,0.0,v1.0-dev
+brand_name,brand_name,DAMDAM,sensory,12,1,0.08333333333333333,v1.0-dev
+brand_name,brand_name,DAMDAM,functional,12,0,0.0,v1.0-dev
+brand_name,brand_name,DAMDAM,packaging,12,0,0.0,v1.0-dev
+brand_name,brand_name,DAMDAM,value,12,0,0.0,v1.0-dev
+brand_name,brand_name,DERMAFLASH,complaint_target,15,1,0.06666666666666667,v1.0-dev
+brand_name,brand_name,DERMAFLASH,reactivity,15,0,0.0,v1.0-dev
+brand_name,brand_name,DERMAFLASH,sensory,15,0,0.0,v1.0-dev
+brand_name,brand_name,DERMAFLASH,functional,15,1,0.06666666666666667,v1.0-dev
+brand_name,brand_name,DERMAFLASH,packaging,15,0,0.0,v1.0-dev
+brand_name,brand_name,DERMAFLASH,value,15,0,0.0,v1.0-dev
+brand_name,brand_name,Danessa Myricks Beauty,complaint_target,2,0,0.0,v1.0-dev
+brand_name,brand_name,Danessa Myricks Beauty,reactivity,2,0,0.0,v1.0-dev
+brand_name,brand_name,Danessa Myricks Beauty,sensory,2,0,0.0,v1.0-dev
+brand_name,brand_name,Danessa Myricks Beauty,functional,2,0,0.0,v1.0-dev
+brand_name,brand_name,Danessa Myricks Beauty,packaging,2,0,0.0,v1.0-dev
+brand_name,brand_name,Danessa Myricks Beauty,value,2,0,0.0,v1.0-dev
+brand_name,brand_name,Dermalogica,complaint_target,247,22,0.08906882591093117,v1.0-dev
+brand_name,brand_name,Dermalogica,reactivity,247,7,0.02834008097165992,v1.0-dev
+brand_name,brand_name,Dermalogica,sensory,247,9,0.03643724696356275,v1.0-dev
+brand_name,brand_name,Dermalogica,functional,247,5,0.020242914979757085,v1.0-dev
+brand_name,brand_name,Dermalogica,packaging,247,1,0.004048582995951417,v1.0-dev
+brand_name,brand_name,Dermalogica,value,247,2,0.008097165991902834,v1.0-dev
+brand_name,brand_name,Dior,complaint_target,66,5,0.07575757575757576,v1.0-dev
+brand_name,brand_name,Dior,reactivity,66,0,0.0,v1.0-dev
+brand_name,brand_name,Dior,sensory,66,1,0.015151515151515152,v1.0-dev
+brand_name,brand_name,Dior,functional,66,0,0.0,v1.0-dev
+brand_name,brand_name,Dior,packaging,66,2,0.030303030303030304,v1.0-dev
+brand_name,brand_name,Dior,value,66,2,0.030303030303030304,v1.0-dev
+brand_name,brand_name,Dr. Barbara Sturm,complaint_target,58,7,0.1206896551724138,v1.0-dev
+brand_name,brand_name,Dr. Barbara Sturm,reactivity,58,2,0.034482758620689655,v1.0-dev
+brand_name,brand_name,Dr. Barbara Sturm,sensory,58,1,0.017241379310344827,v1.0-dev
+brand_name,brand_name,Dr. Barbara Sturm,functional,58,1,0.017241379310344827,v1.0-dev
+brand_name,brand_name,Dr. Barbara Sturm,packaging,58,1,0.017241379310344827,v1.0-dev
+brand_name,brand_name,Dr. Barbara Sturm,value,58,2,0.034482758620689655,v1.0-dev
+brand_name,brand_name,Dr. Brandt Skincare,complaint_target,124,17,0.13709677419354838,v1.0-dev
+brand_name,brand_name,Dr. Brandt Skincare,reactivity,124,1,0.008064516129032258,v1.0-dev
+brand_name,brand_name,Dr. Brandt Skincare,sensory,124,10,0.08064516129032258,v1.0-dev
+brand_name,brand_name,Dr. Brandt Skincare,functional,124,4,0.03225806451612903,v1.0-dev
+brand_name,brand_name,Dr. Brandt Skincare,packaging,124,1,0.008064516129032258,v1.0-dev
+brand_name,brand_name,Dr. Brandt Skincare,value,124,2,0.016129032258064516,v1.0-dev
+brand_name,brand_name,Dr. Dennis Gross Skincare,complaint_target,447,28,0.06263982102908278,v1.0-dev
+brand_name,brand_name,Dr. Dennis Gross Skincare,reactivity,447,12,0.026845637583892617,v1.0-dev
+brand_name,brand_name,Dr. Dennis Gross Skincare,sensory,447,5,0.011185682326621925,v1.0-dev
+brand_name,brand_name,Dr. Dennis Gross Skincare,functional,447,7,0.015659955257270694,v1.0-dev
+brand_name,brand_name,Dr. Dennis Gross Skincare,packaging,447,0,0.0,v1.0-dev
+brand_name,brand_name,Dr. Dennis Gross Skincare,value,447,5,0.011185682326621925,v1.0-dev
+brand_name,brand_name,Dr. Jart+,complaint_target,476,38,0.07983193277310924,v1.0-dev
+brand_name,brand_name,Dr. Jart+,reactivity,476,11,0.023109243697478993,v1.0-dev
+brand_name,brand_name,Dr. Jart+,sensory,476,8,0.01680672268907563,v1.0-dev
+brand_name,brand_name,Dr. Jart+,functional,476,14,0.029411764705882353,v1.0-dev
+brand_name,brand_name,Dr. Jart+,packaging,476,4,0.008403361344537815,v1.0-dev
+brand_name,brand_name,Dr. Jart+,value,476,3,0.0063025210084033615,v1.0-dev
+brand_name,brand_name,Dr. Lara Devgan Scientific Beauty,complaint_target,46,0,0.0,v1.0-dev
+brand_name,brand_name,Dr. Lara Devgan Scientific Beauty,reactivity,46,0,0.0,v1.0-dev
+brand_name,brand_name,Dr. Lara Devgan Scientific Beauty,sensory,46,0,0.0,v1.0-dev
+brand_name,brand_name,Dr. Lara Devgan Scientific Beauty,functional,46,0,0.0,v1.0-dev
+brand_name,brand_name,Dr. Lara Devgan Scientific Beauty,packaging,46,0,0.0,v1.0-dev
+brand_name,brand_name,Dr. Lara Devgan Scientific Beauty,value,46,0,0.0,v1.0-dev
+brand_name,brand_name,Dr. Zenovia Skincare,complaint_target,74,12,0.16216216216216217,v1.0-dev
+brand_name,brand_name,Dr. Zenovia Skincare,reactivity,74,4,0.05405405405405406,v1.0-dev
+brand_name,brand_name,Dr. Zenovia Skincare,sensory,74,2,0.02702702702702703,v1.0-dev
+brand_name,brand_name,Dr. Zenovia Skincare,functional,74,8,0.10810810810810811,v1.0-dev
+brand_name,brand_name,Dr. Zenovia Skincare,packaging,74,1,0.013513513513513514,v1.0-dev
+brand_name,brand_name,Dr. Zenovia Skincare,value,74,0,0.0,v1.0-dev
+brand_name,brand_name,Drunk Elephant,complaint_target,1191,106,0.08900083963056256,v1.0-dev
+brand_name,brand_name,Drunk Elephant,reactivity,1191,25,0.020990764063811923,v1.0-dev
+brand_name,brand_name,Drunk Elephant,sensory,1191,19,0.01595298068849706,v1.0-dev
+brand_name,brand_name,Drunk Elephant,functional,1191,25,0.020990764063811923,v1.0-dev
+brand_name,brand_name,Drunk Elephant,packaging,1191,8,0.006717044500419815,v1.0-dev
+brand_name,brand_name,Drunk Elephant,value,1191,35,0.02938706968933669,v1.0-dev
+brand_name,brand_name,EADEM,complaint_target,7,1,0.14285714285714285,v1.0-dev
+brand_name,brand_name,EADEM,reactivity,7,1,0.14285714285714285,v1.0-dev
+brand_name,brand_name,EADEM,sensory,7,0,0.0,v1.0-dev
+brand_name,brand_name,EADEM,functional,7,0,0.0,v1.0-dev
+brand_name,brand_name,EADEM,packaging,7,0,0.0,v1.0-dev
+brand_name,brand_name,EADEM,value,7,0,0.0,v1.0-dev
+brand_name,brand_name,Estée Lauder,complaint_target,141,20,0.14184397163120568,v1.0-dev
+brand_name,brand_name,Estée Lauder,reactivity,141,2,0.014184397163120567,v1.0-dev
+brand_name,brand_name,Estée Lauder,sensory,141,6,0.0425531914893617,v1.0-dev
+brand_name,brand_name,Estée Lauder,functional,141,9,0.06382978723404255,v1.0-dev
+brand_name,brand_name,Estée Lauder,packaging,141,1,0.0070921985815602835,v1.0-dev
+brand_name,brand_name,Estée Lauder,value,141,2,0.014184397163120567,v1.0-dev
+brand_name,brand_name,Evian,complaint_target,58,1,0.017241379310344827,v1.0-dev
+brand_name,brand_name,Evian,reactivity,58,0,0.0,v1.0-dev
+brand_name,brand_name,Evian,sensory,58,0,0.0,v1.0-dev
+brand_name,brand_name,Evian,functional,58,1,0.017241379310344827,v1.0-dev
+brand_name,brand_name,Evian,packaging,58,0,0.0,v1.0-dev
+brand_name,brand_name,Evian,value,58,0,0.0,v1.0-dev
+brand_name,brand_name,FOREO,complaint_target,24,2,0.08333333333333333,v1.0-dev
+brand_name,brand_name,FOREO,reactivity,24,1,0.041666666666666664,v1.0-dev
+brand_name,brand_name,FOREO,sensory,24,0,0.0,v1.0-dev
+brand_name,brand_name,FOREO,functional,24,1,0.041666666666666664,v1.0-dev
+brand_name,brand_name,FOREO,packaging,24,0,0.0,v1.0-dev
+brand_name,brand_name,FOREO,value,24,0,0.0,v1.0-dev
+brand_name,brand_name,FaceGym,complaint_target,8,1,0.125,v1.0-dev
+brand_name,brand_name,FaceGym,reactivity,8,0,0.0,v1.0-dev
+brand_name,brand_name,FaceGym,sensory,8,1,0.125,v1.0-dev
+brand_name,brand_name,FaceGym,functional,8,0,0.0,v1.0-dev
+brand_name,brand_name,FaceGym,packaging,8,0,0.0,v1.0-dev
+brand_name,brand_name,FaceGym,value,8,0,0.0,v1.0-dev
+brand_name,brand_name,Farmacy,complaint_target,369,29,0.07859078590785908,v1.0-dev
+brand_name,brand_name,Farmacy,reactivity,369,7,0.018970189701897018,v1.0-dev
+brand_name,brand_name,Farmacy,sensory,369,14,0.037940379403794036,v1.0-dev
+brand_name,brand_name,Farmacy,functional,369,6,0.016260162601626018,v1.0-dev
+brand_name,brand_name,Farmacy,packaging,369,4,0.01084010840108401,v1.0-dev
+brand_name,brand_name,Farmacy,value,369,1,0.0027100271002710027,v1.0-dev
+brand_name,brand_name,Fenty Skin,complaint_target,82,11,0.13414634146341464,v1.0-dev
+brand_name,brand_name,Fenty Skin,reactivity,82,2,0.024390243902439025,v1.0-dev
+brand_name,brand_name,Fenty Skin,sensory,82,4,0.04878048780487805,v1.0-dev
+brand_name,brand_name,Fenty Skin,functional,82,1,0.012195121951219513,v1.0-dev
+brand_name,brand_name,Fenty Skin,packaging,82,3,0.036585365853658534,v1.0-dev
+brand_name,brand_name,Fenty Skin,value,82,1,0.012195121951219513,v1.0-dev
+brand_name,brand_name,First Aid Beauty,complaint_target,757,60,0.07926023778071334,v1.0-dev
+brand_name,brand_name,First Aid Beauty,reactivity,757,17,0.022457067371202115,v1.0-dev
+brand_name,brand_name,First Aid Beauty,sensory,757,23,0.03038309114927345,v1.0-dev
+brand_name,brand_name,First Aid Beauty,functional,757,16,0.021136063408190225,v1.0-dev
+brand_name,brand_name,First Aid Beauty,packaging,757,2,0.002642007926023778,v1.0-dev
+brand_name,brand_name,First Aid Beauty,value,757,5,0.0066050198150594455,v1.0-dev
+brand_name,brand_name,Flora + Bast,complaint_target,5,1,0.2,v1.0-dev
+brand_name,brand_name,Flora + Bast,reactivity,5,0,0.0,v1.0-dev
+brand_name,brand_name,Flora + Bast,sensory,5,1,0.2,v1.0-dev
+brand_name,brand_name,Flora + Bast,functional,5,0,0.0,v1.0-dev
+brand_name,brand_name,Flora + Bast,packaging,5,0,0.0,v1.0-dev
+brand_name,brand_name,Flora + Bast,value,5,0,0.0,v1.0-dev
+brand_name,brand_name,Freck Beauty,complaint_target,6,0,0.0,v1.0-dev
+brand_name,brand_name,Freck Beauty,reactivity,6,0,0.0,v1.0-dev
+brand_name,brand_name,Freck Beauty,sensory,6,0,0.0,v1.0-dev
+brand_name,brand_name,Freck Beauty,functional,6,0,0.0,v1.0-dev
+brand_name,brand_name,Freck Beauty,packaging,6,0,0.0,v1.0-dev
+brand_name,brand_name,Freck Beauty,value,6,0,0.0,v1.0-dev
+brand_name,brand_name,GLO Science,complaint_target,40,4,0.1,v1.0-dev
+brand_name,brand_name,GLO Science,reactivity,40,0,0.0,v1.0-dev
+brand_name,brand_name,GLO Science,sensory,40,0,0.0,v1.0-dev
+brand_name,brand_name,GLO Science,functional,40,2,0.05,v1.0-dev
+brand_name,brand_name,GLO Science,packaging,40,1,0.025,v1.0-dev
+brand_name,brand_name,GLO Science,value,40,2,0.05,v1.0-dev
+brand_name,brand_name,GUERLAIN,complaint_target,27,2,0.07407407407407407,v1.0-dev
+brand_name,brand_name,GUERLAIN,reactivity,27,0,0.0,v1.0-dev
+brand_name,brand_name,GUERLAIN,sensory,27,1,0.037037037037037035,v1.0-dev
+brand_name,brand_name,GUERLAIN,functional,27,0,0.0,v1.0-dev
+brand_name,brand_name,GUERLAIN,packaging,27,0,0.0,v1.0-dev
+brand_name,brand_name,GUERLAIN,value,27,1,0.037037037037037035,v1.0-dev
+brand_name,brand_name,Gisou,complaint_target,1,1,1.0,v1.0-dev
+brand_name,brand_name,Gisou,reactivity,1,0,0.0,v1.0-dev
+brand_name,brand_name,Gisou,sensory,1,1,1.0,v1.0-dev
+brand_name,brand_name,Gisou,functional,1,0,0.0,v1.0-dev
+brand_name,brand_name,Gisou,packaging,1,0,0.0,v1.0-dev
+brand_name,brand_name,Gisou,value,1,0,0.0,v1.0-dev
+brand_name,brand_name,Glossier,complaint_target,7,2,0.2857142857142857,v1.0-dev
+brand_name,brand_name,Glossier,reactivity,7,1,0.14285714285714285,v1.0-dev
+brand_name,brand_name,Glossier,sensory,7,0,0.0,v1.0-dev
+brand_name,brand_name,Glossier,functional,7,1,0.14285714285714285,v1.0-dev
+brand_name,brand_name,Glossier,packaging,7,0,0.0,v1.0-dev
+brand_name,brand_name,Glossier,value,7,0,0.0,v1.0-dev
+brand_name,brand_name,Glow Recipe,complaint_target,373,35,0.0938337801608579,v1.0-dev
+brand_name,brand_name,Glow Recipe,reactivity,373,10,0.02680965147453083,v1.0-dev
+brand_name,brand_name,Glow Recipe,sensory,373,8,0.021447721179624665,v1.0-dev
+brand_name,brand_name,Glow Recipe,functional,373,13,0.03485254691689008,v1.0-dev
+brand_name,brand_name,Glow Recipe,packaging,373,7,0.01876675603217158,v1.0-dev
+brand_name,brand_name,Glow Recipe,value,373,1,0.002680965147453083,v1.0-dev
+brand_name,brand_name,Gucci,complaint_target,2,1,0.5,v1.0-dev
+brand_name,brand_name,Gucci,reactivity,2,0,0.0,v1.0-dev
+brand_name,brand_name,Gucci,sensory,2,1,0.5,v1.0-dev
+brand_name,brand_name,Gucci,functional,2,0,0.0,v1.0-dev
+brand_name,brand_name,Gucci,packaging,2,0,0.0,v1.0-dev
+brand_name,brand_name,Gucci,value,2,0,0.0,v1.0-dev
+brand_name,brand_name,HABIT,complaint_target,5,0,0.0,v1.0-dev
+brand_name,brand_name,HABIT,reactivity,5,0,0.0,v1.0-dev
+brand_name,brand_name,HABIT,sensory,5,0,0.0,v1.0-dev
+brand_name,brand_name,HABIT,functional,5,0,0.0,v1.0-dev
+brand_name,brand_name,HABIT,packaging,5,0,0.0,v1.0-dev
+brand_name,brand_name,HABIT,value,5,0,0.0,v1.0-dev
+brand_name,brand_name,HUM Nutrition,complaint_target,152,4,0.02631578947368421,v1.0-dev
+brand_name,brand_name,HUM Nutrition,reactivity,152,4,0.02631578947368421,v1.0-dev
+brand_name,brand_name,HUM Nutrition,sensory,152,0,0.0,v1.0-dev
+brand_name,brand_name,HUM Nutrition,functional,152,0,0.0,v1.0-dev
+brand_name,brand_name,HUM Nutrition,packaging,152,0,0.0,v1.0-dev
+brand_name,brand_name,HUM Nutrition,value,152,0,0.0,v1.0-dev
+brand_name,brand_name,Hanni,complaint_target,15,0,0.0,v1.0-dev
+brand_name,brand_name,Hanni,reactivity,15,0,0.0,v1.0-dev
+brand_name,brand_name,Hanni,sensory,15,0,0.0,v1.0-dev
+brand_name,brand_name,Hanni,functional,15,0,0.0,v1.0-dev
+brand_name,brand_name,Hanni,packaging,15,0,0.0,v1.0-dev
+brand_name,brand_name,Hanni,value,15,0,0.0,v1.0-dev
+brand_name,brand_name,Herbivore,complaint_target,218,29,0.13302752293577982,v1.0-dev
+brand_name,brand_name,Herbivore,reactivity,218,8,0.03669724770642202,v1.0-dev
+brand_name,brand_name,Herbivore,sensory,218,12,0.05504587155963303,v1.0-dev
+brand_name,brand_name,Herbivore,functional,218,8,0.03669724770642202,v1.0-dev
+brand_name,brand_name,Herbivore,packaging,218,1,0.0045871559633027525,v1.0-dev
+brand_name,brand_name,Herbivore,value,218,3,0.013761467889908258,v1.0-dev
+brand_name,brand_name,Hourglass,complaint_target,7,1,0.14285714285714285,v1.0-dev
+brand_name,brand_name,Hourglass,reactivity,7,0,0.0,v1.0-dev
+brand_name,brand_name,Hourglass,sensory,7,0,0.0,v1.0-dev
+brand_name,brand_name,Hourglass,functional,7,0,0.0,v1.0-dev
+brand_name,brand_name,Hourglass,packaging,7,1,0.14285714285714285,v1.0-dev
+brand_name,brand_name,Hourglass,value,7,0,0.0,v1.0-dev
+brand_name,brand_name,Hyper Skin,complaint_target,5,0,0.0,v1.0-dev
+brand_name,brand_name,Hyper Skin,reactivity,5,0,0.0,v1.0-dev
+brand_name,brand_name,Hyper Skin,sensory,5,0,0.0,v1.0-dev
+brand_name,brand_name,Hyper Skin,functional,5,0,0.0,v1.0-dev
+brand_name,brand_name,Hyper Skin,packaging,5,0,0.0,v1.0-dev
+brand_name,brand_name,Hyper Skin,value,5,0,0.0,v1.0-dev
+brand_name,brand_name,ILIA,complaint_target,10,0,0.0,v1.0-dev
+brand_name,brand_name,ILIA,reactivity,10,0,0.0,v1.0-dev
+brand_name,brand_name,ILIA,sensory,10,0,0.0,v1.0-dev
+brand_name,brand_name,ILIA,functional,10,0,0.0,v1.0-dev
+brand_name,brand_name,ILIA,packaging,10,0,0.0,v1.0-dev
+brand_name,brand_name,ILIA,value,10,0,0.0,v1.0-dev
+brand_name,brand_name,INC.redible,complaint_target,5,0,0.0,v1.0-dev
+brand_name,brand_name,INC.redible,reactivity,5,0,0.0,v1.0-dev
+brand_name,brand_name,INC.redible,sensory,5,0,0.0,v1.0-dev
+brand_name,brand_name,INC.redible,functional,5,0,0.0,v1.0-dev
+brand_name,brand_name,INC.redible,packaging,5,0,0.0,v1.0-dev
+brand_name,brand_name,INC.redible,value,5,0,0.0,v1.0-dev
+brand_name,brand_name,IT Cosmetics,complaint_target,168,17,0.10119047619047619,v1.0-dev
+brand_name,brand_name,IT Cosmetics,reactivity,168,5,0.02976190476190476,v1.0-dev
+brand_name,brand_name,IT Cosmetics,sensory,168,3,0.017857142857142856,v1.0-dev
+brand_name,brand_name,IT Cosmetics,functional,168,6,0.03571428571428571,v1.0-dev
+brand_name,brand_name,IT Cosmetics,packaging,168,0,0.0,v1.0-dev
+brand_name,brand_name,IT Cosmetics,value,168,3,0.017857142857142856,v1.0-dev
+brand_name,brand_name,Iconic London,complaint_target,1,0,0.0,v1.0-dev
+brand_name,brand_name,Iconic London,reactivity,1,0,0.0,v1.0-dev
+brand_name,brand_name,Iconic London,sensory,1,0,0.0,v1.0-dev
+brand_name,brand_name,Iconic London,functional,1,0,0.0,v1.0-dev
+brand_name,brand_name,Iconic London,packaging,1,0,0.0,v1.0-dev
+brand_name,brand_name,Iconic London,value,1,0,0.0,v1.0-dev
+brand_name,brand_name,Isle of Paradise,complaint_target,106,10,0.09433962264150944,v1.0-dev
+brand_name,brand_name,Isle of Paradise,reactivity,106,0,0.0,v1.0-dev
+brand_name,brand_name,Isle of Paradise,sensory,106,5,0.04716981132075472,v1.0-dev
+brand_name,brand_name,Isle of Paradise,functional,106,3,0.02830188679245283,v1.0-dev
+brand_name,brand_name,Isle of Paradise,packaging,106,0,0.0,v1.0-dev
+brand_name,brand_name,Isle of Paradise,value,106,2,0.018867924528301886,v1.0-dev
+brand_name,brand_name,JLo Beauty,complaint_target,30,3,0.1,v1.0-dev
+brand_name,brand_name,JLo Beauty,reactivity,30,0,0.0,v1.0-dev
+brand_name,brand_name,JLo Beauty,sensory,30,2,0.06666666666666667,v1.0-dev
+brand_name,brand_name,JLo Beauty,functional,30,0,0.0,v1.0-dev
+brand_name,brand_name,JLo Beauty,packaging,30,0,0.0,v1.0-dev
+brand_name,brand_name,JLo Beauty,value,30,1,0.03333333333333333,v1.0-dev
+brand_name,brand_name,Jack Black,complaint_target,84,3,0.03571428571428571,v1.0-dev
+brand_name,brand_name,Jack Black,reactivity,84,0,0.0,v1.0-dev
+brand_name,brand_name,Jack Black,sensory,84,1,0.011904761904761904,v1.0-dev
+brand_name,brand_name,Jack Black,functional,84,2,0.023809523809523808,v1.0-dev
+brand_name,brand_name,Jack Black,packaging,84,0,0.0,v1.0-dev
+brand_name,brand_name,Jack Black,value,84,0,0.0,v1.0-dev
+brand_name,brand_name,Josie Maran,complaint_target,419,49,0.11694510739856802,v1.0-dev
+brand_name,brand_name,Josie Maran,reactivity,419,7,0.016706443914081145,v1.0-dev
+brand_name,brand_name,Josie Maran,sensory,419,21,0.050119331742243436,v1.0-dev
+brand_name,brand_name,Josie Maran,functional,419,9,0.021479713603818614,v1.0-dev
+brand_name,brand_name,Josie Maran,packaging,419,8,0.01909307875894988,v1.0-dev
+brand_name,brand_name,Josie Maran,value,419,6,0.014319809069212411,v1.0-dev
+brand_name,brand_name,KORA Organics,complaint_target,69,11,0.15942028985507245,v1.0-dev
+brand_name,brand_name,KORA Organics,reactivity,69,2,0.028985507246376812,v1.0-dev
+brand_name,brand_name,KORA Organics,sensory,69,3,0.043478260869565216,v1.0-dev
+brand_name,brand_name,KORA Organics,functional,69,4,0.057971014492753624,v1.0-dev
+brand_name,brand_name,KORA Organics,packaging,69,1,0.014492753623188406,v1.0-dev
+brand_name,brand_name,KORA Organics,value,69,1,0.014492753623188406,v1.0-dev
+brand_name,brand_name,KORRES,complaint_target,173,18,0.10404624277456648,v1.0-dev
+brand_name,brand_name,KORRES,reactivity,173,6,0.03468208092485549,v1.0-dev
+brand_name,brand_name,KORRES,sensory,173,8,0.046242774566473986,v1.0-dev
+brand_name,brand_name,KORRES,functional,173,7,0.04046242774566474,v1.0-dev
+brand_name,brand_name,KORRES,packaging,173,0,0.0,v1.0-dev
+brand_name,brand_name,KORRES,value,173,0,0.0,v1.0-dev
+brand_name,brand_name,Kate Somerville,complaint_target,581,58,0.09982788296041308,v1.0-dev
+brand_name,brand_name,Kate Somerville,reactivity,581,15,0.025817555938037865,v1.0-dev
+brand_name,brand_name,Kate Somerville,sensory,581,27,0.04647160068846816,v1.0-dev
+brand_name,brand_name,Kate Somerville,functional,581,15,0.025817555938037865,v1.0-dev
+brand_name,brand_name,Kate Somerville,packaging,581,2,0.0034423407917383822,v1.0-dev
+brand_name,brand_name,Kate Somerville,value,581,5,0.008605851979345954,v1.0-dev
+brand_name,brand_name,Kiehl's Since 1851,complaint_target,354,33,0.09322033898305085,v1.0-dev
+brand_name,brand_name,Kiehl's Since 1851,reactivity,354,13,0.03672316384180791,v1.0-dev
+brand_name,brand_name,Kiehl's Since 1851,sensory,354,10,0.02824858757062147,v1.0-dev
+brand_name,brand_name,Kiehl's Since 1851,functional,354,6,0.01694915254237288,v1.0-dev
+brand_name,brand_name,Kiehl's Since 1851,packaging,354,1,0.002824858757062147,v1.0-dev
+brand_name,brand_name,Kiehl's Since 1851,value,354,3,0.00847457627118644,v1.0-dev
+brand_name,brand_name,Koh Gen Do,complaint_target,4,1,0.25,v1.0-dev
+brand_name,brand_name,Koh Gen Do,reactivity,4,0,0.0,v1.0-dev
+brand_name,brand_name,Koh Gen Do,sensory,4,0,0.0,v1.0-dev
+brand_name,brand_name,Koh Gen Do,functional,4,0,0.0,v1.0-dev
+brand_name,brand_name,Koh Gen Do,packaging,4,0,0.0,v1.0-dev
+brand_name,brand_name,Koh Gen Do,value,4,1,0.25,v1.0-dev
+brand_name,brand_name,Kosas,complaint_target,3,0,0.0,v1.0-dev
+brand_name,brand_name,Kosas,reactivity,3,0,0.0,v1.0-dev
+brand_name,brand_name,Kosas,sensory,3,0,0.0,v1.0-dev
+brand_name,brand_name,Kosas,functional,3,0,0.0,v1.0-dev
+brand_name,brand_name,Kosas,packaging,3,0,0.0,v1.0-dev
+brand_name,brand_name,Kosas,value,3,0,0.0,v1.0-dev
+brand_name,brand_name,L'Occitane,complaint_target,4,1,0.25,v1.0-dev
+brand_name,brand_name,L'Occitane,reactivity,4,0,0.0,v1.0-dev
+brand_name,brand_name,L'Occitane,sensory,4,1,0.25,v1.0-dev
+brand_name,brand_name,L'Occitane,functional,4,0,0.0,v1.0-dev
+brand_name,brand_name,L'Occitane,packaging,4,0,0.0,v1.0-dev
+brand_name,brand_name,L'Occitane,value,4,0,0.0,v1.0-dev
+brand_name,brand_name,LANEIGE,complaint_target,668,30,0.04491017964071856,v1.0-dev
+brand_name,brand_name,LANEIGE,reactivity,668,8,0.011976047904191617,v1.0-dev
+brand_name,brand_name,LANEIGE,sensory,668,10,0.014970059880239521,v1.0-dev
+brand_name,brand_name,LANEIGE,functional,668,6,0.008982035928143712,v1.0-dev
+brand_name,brand_name,LANEIGE,packaging,668,1,0.0014970059880239522,v1.0-dev
+brand_name,brand_name,LANEIGE,value,668,5,0.0074850299401197605,v1.0-dev
+brand_name,brand_name,LAWLESS,complaint_target,4,0,0.0,v1.0-dev
+brand_name,brand_name,LAWLESS,reactivity,4,0,0.0,v1.0-dev
+brand_name,brand_name,LAWLESS,sensory,4,0,0.0,v1.0-dev
+brand_name,brand_name,LAWLESS,functional,4,0,0.0,v1.0-dev
+brand_name,brand_name,LAWLESS,packaging,4,0,0.0,v1.0-dev
+brand_name,brand_name,LAWLESS,value,4,0,0.0,v1.0-dev
+brand_name,brand_name,La Mer,complaint_target,105,12,0.11428571428571428,v1.0-dev
+brand_name,brand_name,La Mer,reactivity,105,1,0.009523809523809525,v1.0-dev
+brand_name,brand_name,La Mer,sensory,105,2,0.01904761904761905,v1.0-dev
+brand_name,brand_name,La Mer,functional,105,4,0.0380952380952381,v1.0-dev
+brand_name,brand_name,La Mer,packaging,105,0,0.0,v1.0-dev
+brand_name,brand_name,La Mer,value,105,6,0.05714285714285714,v1.0-dev
+brand_name,brand_name,Lancôme,complaint_target,143,7,0.04895104895104895,v1.0-dev
+brand_name,brand_name,Lancôme,reactivity,143,0,0.0,v1.0-dev
+brand_name,brand_name,Lancôme,sensory,143,2,0.013986013986013986,v1.0-dev
+brand_name,brand_name,Lancôme,functional,143,3,0.02097902097902098,v1.0-dev
+brand_name,brand_name,Lancôme,packaging,143,1,0.006993006993006993,v1.0-dev
+brand_name,brand_name,Lancôme,value,143,1,0.006993006993006993,v1.0-dev
+brand_name,brand_name,MACRENE actives,complaint_target,5,1,0.2,v1.0-dev
+brand_name,brand_name,MACRENE actives,reactivity,5,1,0.2,v1.0-dev
+brand_name,brand_name,MACRENE actives,sensory,5,0,0.0,v1.0-dev
+brand_name,brand_name,MACRENE actives,functional,5,0,0.0,v1.0-dev
+brand_name,brand_name,MACRENE actives,packaging,5,0,0.0,v1.0-dev
+brand_name,brand_name,MACRENE actives,value,5,0,0.0,v1.0-dev
+brand_name,brand_name,MARA,complaint_target,12,2,0.16666666666666666,v1.0-dev
+brand_name,brand_name,MARA,reactivity,12,0,0.0,v1.0-dev
+brand_name,brand_name,MARA,sensory,12,1,0.08333333333333333,v1.0-dev
+brand_name,brand_name,MARA,functional,12,1,0.08333333333333333,v1.0-dev
+brand_name,brand_name,MARA,packaging,12,0,0.0,v1.0-dev
+brand_name,brand_name,MARA,value,12,0,0.0,v1.0-dev
+brand_name,brand_name,MERIT,complaint_target,7,1,0.14285714285714285,v1.0-dev
+brand_name,brand_name,MERIT,reactivity,7,0,0.0,v1.0-dev
+brand_name,brand_name,MERIT,sensory,7,0,0.0,v1.0-dev
+brand_name,brand_name,MERIT,functional,7,0,0.0,v1.0-dev
+brand_name,brand_name,MERIT,packaging,7,1,0.14285714285714285,v1.0-dev
+brand_name,brand_name,MERIT,value,7,0,0.0,v1.0-dev
+brand_name,brand_name,MILK MAKEUP,complaint_target,84,5,0.05952380952380952,v1.0-dev
+brand_name,brand_name,MILK MAKEUP,reactivity,84,3,0.03571428571428571,v1.0-dev
+brand_name,brand_name,MILK MAKEUP,sensory,84,0,0.0,v1.0-dev
+brand_name,brand_name,MILK MAKEUP,functional,84,0,0.0,v1.0-dev
+brand_name,brand_name,MILK MAKEUP,packaging,84,2,0.023809523809523808,v1.0-dev
+brand_name,brand_name,MILK MAKEUP,value,84,0,0.0,v1.0-dev
+brand_name,brand_name,Mario Badescu,complaint_target,64,4,0.0625,v1.0-dev
+brand_name,brand_name,Mario Badescu,reactivity,64,1,0.015625,v1.0-dev
+brand_name,brand_name,Mario Badescu,sensory,64,2,0.03125,v1.0-dev
+brand_name,brand_name,Mario Badescu,functional,64,2,0.03125,v1.0-dev
+brand_name,brand_name,Mario Badescu,packaging,64,0,0.0,v1.0-dev
+brand_name,brand_name,Mario Badescu,value,64,0,0.0,v1.0-dev
+brand_name,brand_name,Moon Juice,complaint_target,55,4,0.07272727272727272,v1.0-dev
+brand_name,brand_name,Moon Juice,reactivity,55,0,0.0,v1.0-dev
+brand_name,brand_name,Moon Juice,sensory,55,0,0.0,v1.0-dev
+brand_name,brand_name,Moon Juice,functional,55,3,0.05454545454545454,v1.0-dev
+brand_name,brand_name,Moon Juice,packaging,55,0,0.0,v1.0-dev
+brand_name,brand_name,Moon Juice,value,55,1,0.01818181818181818,v1.0-dev
+brand_name,brand_name,Mount Lai,complaint_target,18,0,0.0,v1.0-dev
+brand_name,brand_name,Mount Lai,reactivity,18,0,0.0,v1.0-dev
+brand_name,brand_name,Mount Lai,sensory,18,0,0.0,v1.0-dev
+brand_name,brand_name,Mount Lai,functional,18,0,0.0,v1.0-dev
+brand_name,brand_name,Mount Lai,packaging,18,0,0.0,v1.0-dev
+brand_name,brand_name,Mount Lai,value,18,0,0.0,v1.0-dev
+brand_name,brand_name,Murad,complaint_target,616,56,0.09090909090909091,v1.0-dev
+brand_name,brand_name,Murad,reactivity,616,16,0.025974025974025976,v1.0-dev
+brand_name,brand_name,Murad,sensory,616,16,0.025974025974025976,v1.0-dev
+brand_name,brand_name,Murad,functional,616,19,0.030844155844155844,v1.0-dev
+brand_name,brand_name,Murad,packaging,616,1,0.0016233766233766235,v1.0-dev
+brand_name,brand_name,Murad,value,616,6,0.00974025974025974,v1.0-dev
+brand_name,brand_name,NUDESTIX,complaint_target,4,0,0.0,v1.0-dev
+brand_name,brand_name,NUDESTIX,reactivity,4,0,0.0,v1.0-dev
+brand_name,brand_name,NUDESTIX,sensory,4,0,0.0,v1.0-dev
+brand_name,brand_name,NUDESTIX,functional,4,0,0.0,v1.0-dev
+brand_name,brand_name,NUDESTIX,packaging,4,0,0.0,v1.0-dev
+brand_name,brand_name,NUDESTIX,value,4,0,0.0,v1.0-dev
+brand_name,brand_name,Naturally Serious,complaint_target,26,5,0.19230769230769232,v1.0-dev
+brand_name,brand_name,Naturally Serious,reactivity,26,1,0.038461538461538464,v1.0-dev
+brand_name,brand_name,Naturally Serious,sensory,26,2,0.07692307692307693,v1.0-dev
+brand_name,brand_name,Naturally Serious,functional,26,1,0.038461538461538464,v1.0-dev
+brand_name,brand_name,Naturally Serious,packaging,26,1,0.038461538461538464,v1.0-dev
+brand_name,brand_name,Naturally Serious,value,26,0,0.0,v1.0-dev
+brand_name,brand_name,NuFACE,complaint_target,4,2,0.5,v1.0-dev
+brand_name,brand_name,NuFACE,reactivity,4,1,0.25,v1.0-dev
+brand_name,brand_name,NuFACE,sensory,4,0,0.0,v1.0-dev
+brand_name,brand_name,NuFACE,functional,4,1,0.25,v1.0-dev
+brand_name,brand_name,NuFACE,packaging,4,0,0.0,v1.0-dev
+brand_name,brand_name,NuFACE,value,4,0,0.0,v1.0-dev
+brand_name,brand_name,Nécessaire,complaint_target,4,1,0.25,v1.0-dev
+brand_name,brand_name,Nécessaire,reactivity,4,0,0.0,v1.0-dev
+brand_name,brand_name,Nécessaire,sensory,4,1,0.25,v1.0-dev
+brand_name,brand_name,Nécessaire,functional,4,0,0.0,v1.0-dev
+brand_name,brand_name,Nécessaire,packaging,4,0,0.0,v1.0-dev
+brand_name,brand_name,Nécessaire,value,4,0,0.0,v1.0-dev
+brand_name,brand_name,OLEHENRIKSEN,complaint_target,345,19,0.05507246376811594,v1.0-dev
+brand_name,brand_name,OLEHENRIKSEN,reactivity,345,7,0.020289855072463767,v1.0-dev
+brand_name,brand_name,OLEHENRIKSEN,sensory,345,10,0.028985507246376812,v1.0-dev
+brand_name,brand_name,OLEHENRIKSEN,functional,345,2,0.005797101449275362,v1.0-dev
+brand_name,brand_name,OLEHENRIKSEN,packaging,345,0,0.0,v1.0-dev
+brand_name,brand_name,OLEHENRIKSEN,value,345,0,0.0,v1.0-dev
+brand_name,brand_name,ONE/SIZE by Patrick Starrr,complaint_target,9,1,0.1111111111111111,v1.0-dev
+brand_name,brand_name,ONE/SIZE by Patrick Starrr,reactivity,9,0,0.0,v1.0-dev
+brand_name,brand_name,ONE/SIZE by Patrick Starrr,sensory,9,0,0.0,v1.0-dev
+brand_name,brand_name,ONE/SIZE by Patrick Starrr,functional,9,0,0.0,v1.0-dev
+brand_name,brand_name,ONE/SIZE by Patrick Starrr,packaging,9,1,0.1111111111111111,v1.0-dev
+brand_name,brand_name,ONE/SIZE by Patrick Starrr,value,9,0,0.0,v1.0-dev
+brand_name,brand_name,Origins,complaint_target,603,58,0.09618573797678276,v1.0-dev
+brand_name,brand_name,Origins,reactivity,603,20,0.03316749585406302,v1.0-dev
+brand_name,brand_name,Origins,sensory,603,19,0.03150912106135987,v1.0-dev
+brand_name,brand_name,Origins,functional,603,22,0.03648424543946932,v1.0-dev
+brand_name,brand_name,Origins,packaging,603,1,0.001658374792703151,v1.0-dev
+brand_name,brand_name,Origins,value,603,1,0.001658374792703151,v1.0-dev
+brand_name,brand_name,PMD,complaint_target,12,2,0.16666666666666666,v1.0-dev
+brand_name,brand_name,PMD,reactivity,12,0,0.0,v1.0-dev
+brand_name,brand_name,PMD,sensory,12,0,0.0,v1.0-dev
+brand_name,brand_name,PMD,functional,12,1,0.08333333333333333,v1.0-dev
+brand_name,brand_name,PMD,packaging,12,0,0.0,v1.0-dev
+brand_name,brand_name,PMD,value,12,2,0.16666666666666666,v1.0-dev
+brand_name,brand_name,PROVEN Skincare,complaint_target,4,0,0.0,v1.0-dev
+brand_name,brand_name,PROVEN Skincare,reactivity,4,0,0.0,v1.0-dev
+brand_name,brand_name,PROVEN Skincare,sensory,4,0,0.0,v1.0-dev
+brand_name,brand_name,PROVEN Skincare,functional,4,0,0.0,v1.0-dev
+brand_name,brand_name,PROVEN Skincare,packaging,4,0,0.0,v1.0-dev
+brand_name,brand_name,PROVEN Skincare,value,4,0,0.0,v1.0-dev
+brand_name,brand_name,Paula's Choice,complaint_target,202,15,0.07425742574257425,v1.0-dev
+brand_name,brand_name,Paula's Choice,reactivity,202,6,0.0297029702970297,v1.0-dev
+brand_name,brand_name,Paula's Choice,sensory,202,3,0.01485148514851485,v1.0-dev
+brand_name,brand_name,Paula's Choice,functional,202,4,0.019801980198019802,v1.0-dev
+brand_name,brand_name,Paula's Choice,packaging,202,0,0.0,v1.0-dev
+brand_name,brand_name,Paula's Choice,value,202,2,0.009900990099009901,v1.0-dev
+brand_name,brand_name,Peace Out,complaint_target,509,14,0.0275049115913556,v1.0-dev
+brand_name,brand_name,Peace Out,reactivity,509,3,0.005893909626719057,v1.0-dev
+brand_name,brand_name,Peace Out,sensory,509,3,0.005893909626719057,v1.0-dev
+brand_name,brand_name,Peace Out,functional,509,4,0.007858546168958742,v1.0-dev
+brand_name,brand_name,Peace Out,packaging,509,0,0.0,v1.0-dev
+brand_name,brand_name,Peace Out,value,509,4,0.007858546168958742,v1.0-dev
+brand_name,brand_name,Peter Thomas Roth,complaint_target,769,61,0.07932379713914174,v1.0-dev
+brand_name,brand_name,Peter Thomas Roth,reactivity,769,23,0.02990897269180754,v1.0-dev
+brand_name,brand_name,Peter Thomas Roth,sensory,769,19,0.0247074122236671,v1.0-dev
+brand_name,brand_name,Peter Thomas Roth,functional,769,16,0.02080624187256177,v1.0-dev
+brand_name,brand_name,Peter Thomas Roth,packaging,769,1,0.0013003901170351106,v1.0-dev
+brand_name,brand_name,Peter Thomas Roth,value,769,6,0.007802340702210663,v1.0-dev
+brand_name,brand_name,Prima,complaint_target,26,4,0.15384615384615385,v1.0-dev
+brand_name,brand_name,Prima,reactivity,26,0,0.0,v1.0-dev
+brand_name,brand_name,Prima,sensory,26,3,0.11538461538461539,v1.0-dev
+brand_name,brand_name,Prima,functional,26,0,0.0,v1.0-dev
+brand_name,brand_name,Prima,packaging,26,0,0.0,v1.0-dev
+brand_name,brand_name,Prima,value,26,1,0.038461538461538464,v1.0-dev
+brand_name,brand_name,RANAVAT,complaint_target,16,0,0.0,v1.0-dev
+brand_name,brand_name,RANAVAT,reactivity,16,0,0.0,v1.0-dev
+brand_name,brand_name,RANAVAT,sensory,16,0,0.0,v1.0-dev
+brand_name,brand_name,RANAVAT,functional,16,0,0.0,v1.0-dev
+brand_name,brand_name,RANAVAT,packaging,16,0,0.0,v1.0-dev
+brand_name,brand_name,RANAVAT,value,16,0,0.0,v1.0-dev
+brand_name,brand_name,REN Clean Skincare,complaint_target,208,23,0.11057692307692307,v1.0-dev
+brand_name,brand_name,REN Clean Skincare,reactivity,208,6,0.028846153846153848,v1.0-dev
+brand_name,brand_name,REN Clean Skincare,sensory,208,8,0.038461538461538464,v1.0-dev
+brand_name,brand_name,REN Clean Skincare,functional,208,3,0.014423076923076924,v1.0-dev
+brand_name,brand_name,REN Clean Skincare,packaging,208,2,0.009615384615384616,v1.0-dev
+brand_name,brand_name,REN Clean Skincare,value,208,4,0.019230769230769232,v1.0-dev
+brand_name,brand_name,ROSE INC,complaint_target,5,0,0.0,v1.0-dev
+brand_name,brand_name,ROSE INC,reactivity,5,0,0.0,v1.0-dev
+brand_name,brand_name,ROSE INC,sensory,5,0,0.0,v1.0-dev
+brand_name,brand_name,ROSE INC,functional,5,0,0.0,v1.0-dev
+brand_name,brand_name,ROSE INC,packaging,5,0,0.0,v1.0-dev
+brand_name,brand_name,ROSE INC,value,5,0,0.0,v1.0-dev
+brand_name,brand_name,ROSE Ingleton MD,complaint_target,7,0,0.0,v1.0-dev
+brand_name,brand_name,ROSE Ingleton MD,reactivity,7,0,0.0,v1.0-dev
+brand_name,brand_name,ROSE Ingleton MD,sensory,7,0,0.0,v1.0-dev
+brand_name,brand_name,ROSE Ingleton MD,functional,7,0,0.0,v1.0-dev
+brand_name,brand_name,ROSE Ingleton MD,packaging,7,0,0.0,v1.0-dev
+brand_name,brand_name,ROSE Ingleton MD,value,7,0,0.0,v1.0-dev
+brand_name,brand_name,Rosebud Perfume Co.,complaint_target,321,14,0.04361370716510903,v1.0-dev
+brand_name,brand_name,Rosebud Perfume Co.,reactivity,321,4,0.012461059190031152,v1.0-dev
+brand_name,brand_name,Rosebud Perfume Co.,sensory,321,6,0.018691588785046728,v1.0-dev
+brand_name,brand_name,Rosebud Perfume Co.,functional,321,4,0.012461059190031152,v1.0-dev
+brand_name,brand_name,Rosebud Perfume Co.,packaging,321,0,0.0,v1.0-dev
+brand_name,brand_name,Rosebud Perfume Co.,value,321,1,0.003115264797507788,v1.0-dev
+brand_name,brand_name,SEPHORA COLLECTION,complaint_target,274,18,0.06569343065693431,v1.0-dev
+brand_name,brand_name,SEPHORA COLLECTION,reactivity,274,4,0.014598540145985401,v1.0-dev
+brand_name,brand_name,SEPHORA COLLECTION,sensory,274,6,0.021897810218978103,v1.0-dev
+brand_name,brand_name,SEPHORA COLLECTION,functional,274,7,0.025547445255474453,v1.0-dev
+brand_name,brand_name,SEPHORA COLLECTION,packaging,274,1,0.0036496350364963502,v1.0-dev
+brand_name,brand_name,SEPHORA COLLECTION,value,274,0,0.0,v1.0-dev
+brand_name,brand_name,SK-II,complaint_target,165,23,0.1393939393939394,v1.0-dev
+brand_name,brand_name,SK-II,reactivity,165,5,0.030303030303030304,v1.0-dev
+brand_name,brand_name,SK-II,sensory,165,4,0.024242424242424242,v1.0-dev
+brand_name,brand_name,SK-II,functional,165,6,0.03636363636363636,v1.0-dev
+brand_name,brand_name,SK-II,packaging,165,2,0.012121212121212121,v1.0-dev
+brand_name,brand_name,SK-II,value,165,6,0.03636363636363636,v1.0-dev
+brand_name,brand_name,SOBEL SKIN Rx,complaint_target,9,1,0.1111111111111111,v1.0-dev
+brand_name,brand_name,SOBEL SKIN Rx,reactivity,9,0,0.0,v1.0-dev
+brand_name,brand_name,SOBEL SKIN Rx,sensory,9,0,0.0,v1.0-dev
+brand_name,brand_name,SOBEL SKIN Rx,functional,9,1,0.1111111111111111,v1.0-dev
+brand_name,brand_name,SOBEL SKIN Rx,packaging,9,0,0.0,v1.0-dev
+brand_name,brand_name,SOBEL SKIN Rx,value,9,0,0.0,v1.0-dev
+brand_name,brand_name,Saie,complaint_target,4,1,0.25,v1.0-dev
+brand_name,brand_name,Saie,reactivity,4,0,0.0,v1.0-dev
+brand_name,brand_name,Saie,sensory,4,0,0.0,v1.0-dev
+brand_name,brand_name,Saie,functional,4,0,0.0,v1.0-dev
+brand_name,brand_name,Saie,packaging,4,1,0.25,v1.0-dev
+brand_name,brand_name,Saie,value,4,0,0.0,v1.0-dev
+brand_name,brand_name,Saint Jane Beauty,complaint_target,14,0,0.0,v1.0-dev
+brand_name,brand_name,Saint Jane Beauty,reactivity,14,0,0.0,v1.0-dev
+brand_name,brand_name,Saint Jane Beauty,sensory,14,0,0.0,v1.0-dev
+brand_name,brand_name,Saint Jane Beauty,functional,14,0,0.0,v1.0-dev
+brand_name,brand_name,Saint Jane Beauty,packaging,14,0,0.0,v1.0-dev
+brand_name,brand_name,Saint Jane Beauty,value,14,0,0.0,v1.0-dev
+brand_name,brand_name,Shani Darden Skin Care,complaint_target,62,3,0.04838709677419355,v1.0-dev
+brand_name,brand_name,Shani Darden Skin Care,reactivity,62,0,0.0,v1.0-dev
+brand_name,brand_name,Shani Darden Skin Care,sensory,62,1,0.016129032258064516,v1.0-dev
+brand_name,brand_name,Shani Darden Skin Care,functional,62,2,0.03225806451612903,v1.0-dev
+brand_name,brand_name,Shani Darden Skin Care,packaging,62,0,0.0,v1.0-dev
+brand_name,brand_name,Shani Darden Skin Care,value,62,0,0.0,v1.0-dev
+brand_name,brand_name,Shiseido,complaint_target,399,36,0.09022556390977443,v1.0-dev
+brand_name,brand_name,Shiseido,reactivity,399,3,0.007518796992481203,v1.0-dev
+brand_name,brand_name,Shiseido,sensory,399,23,0.05764411027568922,v1.0-dev
+brand_name,brand_name,Shiseido,functional,399,7,0.017543859649122806,v1.0-dev
+brand_name,brand_name,Shiseido,packaging,399,3,0.007518796992481203,v1.0-dev
+brand_name,brand_name,Shiseido,value,399,1,0.002506265664160401,v1.0-dev
+brand_name,brand_name,Skin Laundry,complaint_target,2,0,0.0,v1.0-dev
+brand_name,brand_name,Skin Laundry,reactivity,2,0,0.0,v1.0-dev
+brand_name,brand_name,Skin Laundry,sensory,2,0,0.0,v1.0-dev
+brand_name,brand_name,Skin Laundry,functional,2,0,0.0,v1.0-dev
+brand_name,brand_name,Skin Laundry,packaging,2,0,0.0,v1.0-dev
+brand_name,brand_name,Skin Laundry,value,2,0,0.0,v1.0-dev
+brand_name,brand_name,Skinfix,complaint_target,226,25,0.11061946902654868,v1.0-dev
+brand_name,brand_name,Skinfix,reactivity,226,10,0.04424778761061947,v1.0-dev
+brand_name,brand_name,Skinfix,sensory,226,3,0.01327433628318584,v1.0-dev
+brand_name,brand_name,Skinfix,functional,226,9,0.03982300884955752,v1.0-dev
+brand_name,brand_name,Skinfix,packaging,226,2,0.008849557522123894,v1.0-dev
+brand_name,brand_name,Skinfix,value,226,3,0.01327433628318584,v1.0-dev
+brand_name,brand_name,Slip,complaint_target,17,0,0.0,v1.0-dev
+brand_name,brand_name,Slip,reactivity,17,0,0.0,v1.0-dev
+brand_name,brand_name,Slip,sensory,17,0,0.0,v1.0-dev
+brand_name,brand_name,Slip,functional,17,0,0.0,v1.0-dev
+brand_name,brand_name,Slip,packaging,17,0,0.0,v1.0-dev
+brand_name,brand_name,Slip,value,17,0,0.0,v1.0-dev
+brand_name,brand_name,Sol de Janeiro,complaint_target,22,0,0.0,v1.0-dev
+brand_name,brand_name,Sol de Janeiro,reactivity,22,0,0.0,v1.0-dev
+brand_name,brand_name,Sol de Janeiro,sensory,22,0,0.0,v1.0-dev
+brand_name,brand_name,Sol de Janeiro,functional,22,0,0.0,v1.0-dev
+brand_name,brand_name,Sol de Janeiro,packaging,22,0,0.0,v1.0-dev
+brand_name,brand_name,Sol de Janeiro,value,22,0,0.0,v1.0-dev
+brand_name,brand_name,St. Tropez,complaint_target,62,8,0.12903225806451613,v1.0-dev
+brand_name,brand_name,St. Tropez,reactivity,62,0,0.0,v1.0-dev
+brand_name,brand_name,St. Tropez,sensory,62,5,0.08064516129032258,v1.0-dev
+brand_name,brand_name,St. Tropez,functional,62,2,0.03225806451612903,v1.0-dev
+brand_name,brand_name,St. Tropez,packaging,62,1,0.016129032258064516,v1.0-dev
+brand_name,brand_name,St. Tropez,value,62,0,0.0,v1.0-dev
+brand_name,brand_name,StriVectin,complaint_target,19,1,0.05263157894736842,v1.0-dev
+brand_name,brand_name,StriVectin,reactivity,19,0,0.0,v1.0-dev
+brand_name,brand_name,StriVectin,sensory,19,0,0.0,v1.0-dev
+brand_name,brand_name,StriVectin,functional,19,1,0.05263157894736842,v1.0-dev
+brand_name,brand_name,StriVectin,packaging,19,0,0.0,v1.0-dev
+brand_name,brand_name,StriVectin,value,19,0,0.0,v1.0-dev
+brand_name,brand_name,Sulwhasoo,complaint_target,27,5,0.18518518518518517,v1.0-dev
+brand_name,brand_name,Sulwhasoo,reactivity,27,1,0.037037037037037035,v1.0-dev
+brand_name,brand_name,Sulwhasoo,sensory,27,2,0.07407407407407407,v1.0-dev
+brand_name,brand_name,Sulwhasoo,functional,27,0,0.0,v1.0-dev
+brand_name,brand_name,Sulwhasoo,packaging,27,1,0.037037037037037035,v1.0-dev
+brand_name,brand_name,Sulwhasoo,value,27,1,0.037037037037037035,v1.0-dev
+brand_name,brand_name,Summer Fridays,complaint_target,212,12,0.05660377358490566,v1.0-dev
+brand_name,brand_name,Summer Fridays,reactivity,212,5,0.02358490566037736,v1.0-dev
+brand_name,brand_name,Summer Fridays,sensory,212,3,0.014150943396226415,v1.0-dev
+brand_name,brand_name,Summer Fridays,functional,212,4,0.018867924528301886,v1.0-dev
+brand_name,brand_name,Summer Fridays,packaging,212,0,0.0,v1.0-dev
+brand_name,brand_name,Summer Fridays,value,212,1,0.0047169811320754715,v1.0-dev
+brand_name,brand_name,Sunday Riley,complaint_target,620,94,0.15161290322580645,v1.0-dev
+brand_name,brand_name,Sunday Riley,reactivity,620,30,0.04838709677419355,v1.0-dev
+brand_name,brand_name,Sunday Riley,sensory,620,39,0.06290322580645161,v1.0-dev
+brand_name,brand_name,Sunday Riley,functional,620,12,0.01935483870967742,v1.0-dev
+brand_name,brand_name,Sunday Riley,packaging,620,5,0.008064516129032258,v1.0-dev
+brand_name,brand_name,Sunday Riley,value,620,14,0.02258064516129032,v1.0-dev
+brand_name,brand_name,Supergoop!,complaint_target,248,29,0.11693548387096774,v1.0-dev
+brand_name,brand_name,Supergoop!,reactivity,248,3,0.012096774193548387,v1.0-dev
+brand_name,brand_name,Supergoop!,sensory,248,21,0.0846774193548387,v1.0-dev
+brand_name,brand_name,Supergoop!,functional,248,3,0.012096774193548387,v1.0-dev
+brand_name,brand_name,Supergoop!,packaging,248,0,0.0,v1.0-dev
+brand_name,brand_name,Supergoop!,value,248,3,0.012096774193548387,v1.0-dev
+brand_name,brand_name,TAN-LUXE,complaint_target,23,6,0.2608695652173913,v1.0-dev
+brand_name,brand_name,TAN-LUXE,reactivity,23,1,0.043478260869565216,v1.0-dev
+brand_name,brand_name,TAN-LUXE,sensory,23,5,0.21739130434782608,v1.0-dev
+brand_name,brand_name,TAN-LUXE,functional,23,0,0.0,v1.0-dev
+brand_name,brand_name,TAN-LUXE,packaging,23,0,0.0,v1.0-dev
+brand_name,brand_name,TAN-LUXE,value,23,0,0.0,v1.0-dev
+brand_name,brand_name,TULA Skincare,complaint_target,42,3,0.07142857142857142,v1.0-dev
+brand_name,brand_name,TULA Skincare,reactivity,42,0,0.0,v1.0-dev
+brand_name,brand_name,TULA Skincare,sensory,42,2,0.047619047619047616,v1.0-dev
+brand_name,brand_name,TULA Skincare,functional,42,1,0.023809523809523808,v1.0-dev
+brand_name,brand_name,TULA Skincare,packaging,42,0,0.0,v1.0-dev
+brand_name,brand_name,TULA Skincare,value,42,0,0.0,v1.0-dev
+brand_name,brand_name,Tata Harper,complaint_target,64,12,0.1875,v1.0-dev
+brand_name,brand_name,Tata Harper,reactivity,64,2,0.03125,v1.0-dev
+brand_name,brand_name,Tata Harper,sensory,64,5,0.078125,v1.0-dev
+brand_name,brand_name,Tata Harper,functional,64,4,0.0625,v1.0-dev
+brand_name,brand_name,Tata Harper,packaging,64,1,0.015625,v1.0-dev
+brand_name,brand_name,Tata Harper,value,64,2,0.03125,v1.0-dev
+brand_name,brand_name,Tatcha,complaint_target,595,58,0.09747899159663866,v1.0-dev
+brand_name,brand_name,Tatcha,reactivity,595,10,0.01680672268907563,v1.0-dev
+brand_name,brand_name,Tatcha,sensory,595,9,0.015126050420168067,v1.0-dev
+brand_name,brand_name,Tatcha,functional,595,12,0.020168067226890758,v1.0-dev
+brand_name,brand_name,Tatcha,packaging,595,16,0.02689075630252101,v1.0-dev
+brand_name,brand_name,Tatcha,value,595,16,0.02689075630252101,v1.0-dev
+brand_name,brand_name,The INKEY List,complaint_target,613,59,0.09624796084828711,v1.0-dev
+brand_name,brand_name,The INKEY List,reactivity,613,15,0.024469820554649267,v1.0-dev
+brand_name,brand_name,The INKEY List,sensory,613,20,0.03262642740619902,v1.0-dev
+brand_name,brand_name,The INKEY List,functional,613,16,0.026101141924959218,v1.0-dev
+brand_name,brand_name,The INKEY List,packaging,613,10,0.01631321370309951,v1.0-dev
+brand_name,brand_name,The INKEY List,value,613,2,0.0032626427406199023,v1.0-dev
+brand_name,brand_name,The Nue Co.,complaint_target,36,1,0.027777777777777776,v1.0-dev
+brand_name,brand_name,The Nue Co.,reactivity,36,0,0.0,v1.0-dev
+brand_name,brand_name,The Nue Co.,sensory,36,0,0.0,v1.0-dev
+brand_name,brand_name,The Nue Co.,functional,36,0,0.0,v1.0-dev
+brand_name,brand_name,The Nue Co.,packaging,36,0,0.0,v1.0-dev
+brand_name,brand_name,The Nue Co.,value,36,1,0.027777777777777776,v1.0-dev
+brand_name,brand_name,The Ordinary,complaint_target,1460,100,0.0684931506849315,v1.0-dev
+brand_name,brand_name,The Ordinary,reactivity,1460,34,0.023287671232876714,v1.0-dev
+brand_name,brand_name,The Ordinary,sensory,1460,31,0.021232876712328767,v1.0-dev
+brand_name,brand_name,The Ordinary,functional,1460,33,0.022602739726027398,v1.0-dev
+brand_name,brand_name,The Ordinary,packaging,1460,5,0.003424657534246575,v1.0-dev
+brand_name,brand_name,The Ordinary,value,1460,3,0.002054794520547945,v1.0-dev
+brand_name,brand_name,The Outset,complaint_target,11,0,0.0,v1.0-dev
+brand_name,brand_name,The Outset,reactivity,11,0,0.0,v1.0-dev
+brand_name,brand_name,The Outset,sensory,11,0,0.0,v1.0-dev
+brand_name,brand_name,The Outset,functional,11,0,0.0,v1.0-dev
+brand_name,brand_name,The Outset,packaging,11,0,0.0,v1.0-dev
+brand_name,brand_name,The Outset,value,11,0,0.0,v1.0-dev
+brand_name,brand_name,Topicals,complaint_target,62,23,0.3709677419354839,v1.0-dev
+brand_name,brand_name,Topicals,reactivity,62,2,0.03225806451612903,v1.0-dev
+brand_name,brand_name,Topicals,sensory,62,19,0.3064516129032258,v1.0-dev
+brand_name,brand_name,Topicals,functional,62,2,0.03225806451612903,v1.0-dev
+brand_name,brand_name,Topicals,packaging,62,1,0.016129032258064516,v1.0-dev
+brand_name,brand_name,Topicals,value,62,0,0.0,v1.0-dev
+brand_name,brand_name,Tower 28 Beauty,complaint_target,61,4,0.06557377049180328,v1.0-dev
+brand_name,brand_name,Tower 28 Beauty,reactivity,61,4,0.06557377049180328,v1.0-dev
+brand_name,brand_name,Tower 28 Beauty,sensory,61,0,0.0,v1.0-dev
+brand_name,brand_name,Tower 28 Beauty,functional,61,0,0.0,v1.0-dev
+brand_name,brand_name,Tower 28 Beauty,packaging,61,0,0.0,v1.0-dev
+brand_name,brand_name,Tower 28 Beauty,value,61,0,0.0,v1.0-dev
+brand_name,brand_name,WASO,complaint_target,50,3,0.06,v1.0-dev
+brand_name,brand_name,WASO,reactivity,50,1,0.02,v1.0-dev
+brand_name,brand_name,WASO,sensory,50,2,0.04,v1.0-dev
+brand_name,brand_name,WASO,functional,50,0,0.0,v1.0-dev
+brand_name,brand_name,WASO,packaging,50,0,0.0,v1.0-dev
+brand_name,brand_name,WASO,value,50,0,0.0,v1.0-dev
+brand_name,brand_name,Wander Beauty,complaint_target,12,0,0.0,v1.0-dev
+brand_name,brand_name,Wander Beauty,reactivity,12,0,0.0,v1.0-dev
+brand_name,brand_name,Wander Beauty,sensory,12,0,0.0,v1.0-dev
+brand_name,brand_name,Wander Beauty,functional,12,0,0.0,v1.0-dev
+brand_name,brand_name,Wander Beauty,packaging,12,0,0.0,v1.0-dev
+brand_name,brand_name,Wander Beauty,value,12,0,0.0,v1.0-dev
+brand_name,brand_name,Wishful,complaint_target,123,11,0.08943089430894309,v1.0-dev
+brand_name,brand_name,Wishful,reactivity,123,7,0.056910569105691054,v1.0-dev
+brand_name,brand_name,Wishful,sensory,123,1,0.008130081300813009,v1.0-dev
+brand_name,brand_name,Wishful,functional,123,1,0.008130081300813009,v1.0-dev
+brand_name,brand_name,Wishful,packaging,123,0,0.0,v1.0-dev
+brand_name,brand_name,Wishful,value,123,2,0.016260162601626018,v1.0-dev
+brand_name,brand_name,Youth To The People,complaint_target,358,31,0.08659217877094973,v1.0-dev
+brand_name,brand_name,Youth To The People,reactivity,358,9,0.025139664804469275,v1.0-dev
+brand_name,brand_name,Youth To The People,sensory,358,3,0.008379888268156424,v1.0-dev
+brand_name,brand_name,Youth To The People,functional,358,6,0.01675977653631285,v1.0-dev
+brand_name,brand_name,Youth To The People,packaging,358,12,0.0335195530726257,v1.0-dev
+brand_name,brand_name,Youth To The People,value,358,2,0.00558659217877095,v1.0-dev
+brand_name,brand_name,alpyn beauty,complaint_target,25,2,0.08,v1.0-dev
+brand_name,brand_name,alpyn beauty,reactivity,25,0,0.0,v1.0-dev
+brand_name,brand_name,alpyn beauty,sensory,25,0,0.0,v1.0-dev
+brand_name,brand_name,alpyn beauty,functional,25,2,0.08,v1.0-dev
+brand_name,brand_name,alpyn beauty,packaging,25,0,0.0,v1.0-dev
+brand_name,brand_name,alpyn beauty,value,25,0,0.0,v1.0-dev
+brand_name,brand_name,bareMinerals,complaint_target,35,2,0.05714285714285714,v1.0-dev
+brand_name,brand_name,bareMinerals,reactivity,35,2,0.05714285714285714,v1.0-dev
+brand_name,brand_name,bareMinerals,sensory,35,0,0.0,v1.0-dev
+brand_name,brand_name,bareMinerals,functional,35,0,0.0,v1.0-dev
+brand_name,brand_name,bareMinerals,packaging,35,0,0.0,v1.0-dev
+brand_name,brand_name,bareMinerals,value,35,0,0.0,v1.0-dev
+brand_name,brand_name,belif,complaint_target,556,35,0.06294964028776978,v1.0-dev
+brand_name,brand_name,belif,reactivity,556,8,0.014388489208633094,v1.0-dev
+brand_name,brand_name,belif,sensory,556,17,0.030575539568345324,v1.0-dev
+brand_name,brand_name,belif,functional,556,6,0.01079136690647482,v1.0-dev
+brand_name,brand_name,belif,packaging,556,4,0.007194244604316547,v1.0-dev
+brand_name,brand_name,belif,value,556,3,0.00539568345323741,v1.0-dev
+brand_name,brand_name,fresh,complaint_target,614,39,0.06351791530944625,v1.0-dev
+brand_name,brand_name,fresh,reactivity,614,4,0.006514657980456026,v1.0-dev
+brand_name,brand_name,fresh,sensory,614,12,0.019543973941368076,v1.0-dev
+brand_name,brand_name,fresh,functional,614,8,0.013029315960912053,v1.0-dev
+brand_name,brand_name,fresh,packaging,614,1,0.0016286644951140066,v1.0-dev
+brand_name,brand_name,fresh,value,614,14,0.02280130293159609,v1.0-dev
+brand_name,brand_name,goop,complaint_target,124,11,0.08870967741935484,v1.0-dev
+brand_name,brand_name,goop,reactivity,124,1,0.008064516129032258,v1.0-dev
+brand_name,brand_name,goop,sensory,124,4,0.03225806451612903,v1.0-dev
+brand_name,brand_name,goop,functional,124,4,0.03225806451612903,v1.0-dev
+brand_name,brand_name,goop,packaging,124,0,0.0,v1.0-dev
+brand_name,brand_name,goop,value,124,2,0.016129032258064516,v1.0-dev
+brand_name,brand_name,iNNBEAUTY PROJECT,complaint_target,62,4,0.06451612903225806,v1.0-dev
+brand_name,brand_name,iNNBEAUTY PROJECT,reactivity,62,0,0.0,v1.0-dev
+brand_name,brand_name,iNNBEAUTY PROJECT,sensory,62,2,0.03225806451612903,v1.0-dev
+brand_name,brand_name,iNNBEAUTY PROJECT,functional,62,1,0.016129032258064516,v1.0-dev
+brand_name,brand_name,iNNBEAUTY PROJECT,packaging,62,0,0.0,v1.0-dev
+brand_name,brand_name,iNNBEAUTY PROJECT,value,62,1,0.016129032258064516,v1.0-dev
+brand_name,brand_name,iluminage,complaint_target,5,1,0.2,v1.0-dev
+brand_name,brand_name,iluminage,reactivity,5,0,0.0,v1.0-dev
+brand_name,brand_name,iluminage,sensory,5,0,0.0,v1.0-dev
+brand_name,brand_name,iluminage,functional,5,1,0.2,v1.0-dev
+brand_name,brand_name,iluminage,packaging,5,0,0.0,v1.0-dev
+brand_name,brand_name,iluminage,value,5,0,0.0,v1.0-dev
+brand_name,brand_name,innisfree,complaint_target,82,10,0.12195121951219512,v1.0-dev
+brand_name,brand_name,innisfree,reactivity,82,0,0.0,v1.0-dev
+brand_name,brand_name,innisfree,sensory,82,10,0.12195121951219512,v1.0-dev
+brand_name,brand_name,innisfree,functional,82,0,0.0,v1.0-dev
+brand_name,brand_name,innisfree,packaging,82,0,0.0,v1.0-dev
+brand_name,brand_name,innisfree,value,82,0,0.0,v1.0-dev
+brand_name,brand_name,lilah b.,complaint_target,1,0,0.0,v1.0-dev
+brand_name,brand_name,lilah b.,reactivity,1,0,0.0,v1.0-dev
+brand_name,brand_name,lilah b.,sensory,1,0,0.0,v1.0-dev
+brand_name,brand_name,lilah b.,functional,1,0,0.0,v1.0-dev
+brand_name,brand_name,lilah b.,packaging,1,0,0.0,v1.0-dev
+brand_name,brand_name,lilah b.,value,1,0,0.0,v1.0-dev
+brand_name,brand_name,tarte,complaint_target,221,18,0.08144796380090498,v1.0-dev
+brand_name,brand_name,tarte,reactivity,221,6,0.027149321266968326,v1.0-dev
+brand_name,brand_name,tarte,sensory,221,4,0.01809954751131222,v1.0-dev
+brand_name,brand_name,tarte,functional,221,3,0.013574660633484163,v1.0-dev
+brand_name,brand_name,tarte,packaging,221,2,0.00904977375565611,v1.0-dev
+brand_name,brand_name,tarte,value,221,3,0.013574660633484163,v1.0-dev
+price_band,price_band,20-40,complaint_target,7641,604,0.07904724512498364,v1.0-dev
+price_band,price_band,20-40,reactivity,7641,163,0.021332286349954193,v1.0-dev
+price_band,price_band,20-40,sensory,7641,226,0.02957728046067269,v1.0-dev
+price_band,price_band,20-40,functional,7641,138,0.018060463290145268,v1.0-dev
+price_band,price_band,20-40,packaging,7641,58,0.007590629498756708,v1.0-dev
+price_band,price_band,20-40,value,7641,43,0.005627535662871352,v1.0-dev
+price_band,price_band,40-75,complaint_target,6846,635,0.0927548933683903,v1.0-dev
+price_band,price_band,40-75,reactivity,6846,145,0.021180251241600934,v1.0-dev
+price_band,price_band,40-75,sensory,6846,225,0.03286590709903593,v1.0-dev
+price_band,price_band,40-75,functional,6846,166,0.02424773590417762,v1.0-dev
+price_band,price_band,40-75,packaging,6846,44,0.006427110721589249,v1.0-dev
+price_band,price_band,40-75,value,6846,92,0.013438504236050247,v1.0-dev
+price_band,price_band,<=20,complaint_target,4553,332,0.07291895453547112,v1.0-dev
+price_band,price_band,<=20,reactivity,4553,93,0.020426092686141005,v1.0-dev
+price_band,price_band,<=20,sensory,4553,106,0.0232813529540962,v1.0-dev
+price_band,price_band,<=20,functional,4553,97,0.021304634307050298,v1.0-dev
+price_band,price_band,<=20,packaging,4553,25,0.005490885130683066,v1.0-dev
+price_band,price_band,<=20,value,4553,28,0.006149791346365034,v1.0-dev
+price_band,price_band,>75,complaint_target,3057,324,0.10598626104023552,v1.0-dev
+price_band,price_band,>75,reactivity,3057,76,0.024860974811907098,v1.0-dev
+price_band,price_band,>75,sensory,3057,97,0.03173045469414459,v1.0-dev
+price_band,price_band,>75,functional,3057,79,0.025842329080798167,v1.0-dev
+price_band,price_band,>75,packaging,3057,20,0.006542361792607131,v1.0-dev
+price_band,price_band,>75,value,3057,69,0.022571148184494603,v1.0-dev

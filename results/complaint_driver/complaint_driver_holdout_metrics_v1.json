@@ -1,0 +1,107 @@
+{
+  "dataset_role": "holdout",
+  "independent_validation": true,
+  "row_count": 200,
+  "complaint_target": {
+    "tp": 9,
+    "fp": 10,
+    "fn": 38,
+    "tn": 143,
+    "precision": 0.47368421052631576,
+    "recall": 0.19148936170212766,
+    "f1": 0.2727272727272727,
+    "positive_support": 47,
+    "predicted_positive": 19,
+    "exploratory": false,
+    "precision_wilson_95_ci": [
+      0.2732980516117956,
+      0.6829219075488682
+    ]
+  },
+  "dimensions": {
+    "reactivity": {
+      "tp": 1,
+      "fp": 2,
+      "fn": 9,
+      "tn": 188,
+      "precision": 0.3333333333333333,
+      "recall": 0.1,
+      "f1": 0.15384615384615383,
+      "positive_support": 10,
+      "predicted_positive": 3,
+      "exploratory": false,
+      "precision_wilson_95_ci": [
+        0.06149194472039621,
+        0.7923403991979522
+      ]
+    },
+    "sensory": {
+      "tp": 2,
+      "fp": 4,
+      "fn": 8,
+      "tn": 186,
+      "precision": 0.3333333333333333,
+      "recall": 0.2,
+      "f1": 0.25,
+      "positive_support": 10,
+      "predicted_positive": 6,
+      "exploratory": false,
+      "precision_wilson_95_ci": [
+        0.09677141110578041,
+        0.700006684861608
+      ]
+    },
+    "functional": {
+      "tp": 1,
+      "fp": 3,
+      "fn": 18,
+      "tn": 178,
+      "precision": 0.25,
+      "recall": 0.05263157894736842,
+      "f1": 0.08695652173913043,
+      "positive_support": 19,
+      "predicted_positive": 4,
+      "exploratory": false,
+      "precision_wilson_95_ci": [
+        0.04558726080970055,
+        0.6993581574175981
+      ]
+    },
+    "packaging": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 9,
+      "tn": 191,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "positive_support": 9,
+      "predicted_positive": 0,
+      "exploratory": true,
+      "precision_wilson_95_ci": [
+        null,
+        null
+      ]
+    },
+    "value": {
+      "tp": 4,
+      "fp": 2,
+      "fn": 7,
+      "tn": 187,
+      "precision": 0.6666666666666666,
+      "recall": 0.36363636363636365,
+      "f1": 0.4705882352941177,
+      "positive_support": 11,
+      "predicted_positive": 6,
+      "exploratory": false,
+      "precision_wilson_95_ci": [
+        0.299993315138392,
+        0.9032285888942195
+      ]
+    }
+  },
+  "exact_match_rate": 0.74,
+  "hamming_loss": 0.062,
+  "lexicon_version": "v1.0-dev",
+  "annotation_protocol": "blind manual labels completed before predicted flags were revealed"
+}

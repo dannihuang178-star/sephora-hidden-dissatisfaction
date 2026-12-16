@@ -1,0 +1,13 @@
+# raw data and row-level outputs (contain Kaggle review text)
+data/raw/
+analysis/vader_preliminary_outputs/
+analysis/complaint_driver_outputs/
+analysis/rq2_outputs/
+analysis/model_a_outputs/
+*.joblib
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.venv/

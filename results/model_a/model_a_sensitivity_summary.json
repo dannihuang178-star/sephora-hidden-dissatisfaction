@@ -1,0 +1,193 @@
+{
+  "main_model": "Class-weighted Logistic Regression",
+  "comparison_model": "Class-weighted Decision Tree",
+  "fixed_holdout": true,
+  "random_state": 20260804,
+  "sensitivity_specifications": [
+    {
+      "specification": "Main logistic (50/30)",
+      "brand_min_train": 50,
+      "product_min_train": 30,
+      "include_rating": true,
+      "include_complaint_flags": true,
+      "C": 1.0,
+      "threshold": 0.8280616803606398,
+      "pr_auc": 0.16597866626397423,
+      "roc_auc": 0.8678413865546218,
+      "precision": 0.15570934256055363,
+      "recall": 0.4017857142857143,
+      "predicted_positive_rate": 0.08228929384965832
+    },
+    {
+      "specification": "Lower category thresholds (25/15)",
+      "brand_min_train": 25,
+      "product_min_train": 15,
+      "include_rating": true,
+      "include_complaint_flags": true,
+      "C": 1.0,
+      "threshold": 0.8116857561445456,
+      "pr_auc": 0.17741743697459766,
+      "roc_auc": 0.8580672268907562,
+      "precision": 0.14150943396226415,
+      "recall": 0.4017857142857143,
+      "predicted_positive_rate": 0.09054669703872438
+    },
+    {
+      "specification": "Higher category thresholds (100/50)",
+      "brand_min_train": 100,
+      "product_min_train": 50,
+      "include_rating": true,
+      "include_complaint_flags": true,
+      "C": 1.0,
+      "threshold": 0.8144620519369202,
+      "pr_auc": 0.1745490685512244,
+      "roc_auc": 0.8706906512605042,
+      "precision": 0.16993464052287582,
+      "recall": 0.4642857142857143,
+      "predicted_positive_rate": 0.08712984054669703
+    },
+    {
+      "specification": "Without rating",
+      "brand_min_train": 50,
+      "product_min_train": 30,
+      "include_rating": false,
+      "include_complaint_flags": true,
+      "C": 1.0,
+      "threshold": 0.7605219557302302,
+      "pr_auc": 0.10623495773604821,
+      "roc_auc": 0.6884191176470587,
+      "precision": 0.10952380952380952,
+      "recall": 0.20535714285714285,
+      "predicted_positive_rate": 0.05979498861047836
+    },
+    {
+      "specification": "Stronger regularization (C=0.1)",
+      "brand_min_train": 50,
+      "product_min_train": 30,
+      "include_rating": true,
+      "include_complaint_flags": true,
+      "C": 0.1,
+      "threshold": 0.8210751247836552,
+      "pr_auc": 0.18088815781799736,
+      "roc_auc": 0.8781696428571428,
+      "precision": 0.17938931297709923,
+      "recall": 0.41964285714285715,
+      "predicted_positive_rate": 0.0746013667425968
+    },
+    {
+      "specification": "Weaker regularization (C=10)",
+      "brand_min_train": 50,
+      "product_min_train": 30,
+      "include_rating": true,
+      "include_complaint_flags": true,
+      "C": 10.0,
+      "threshold": 0.8222140246340751,
+      "pr_auc": 0.1579791889270315,
+      "roc_auc": 0.8462106092436975,
+      "precision": 0.14596273291925466,
+      "recall": 0.41964285714285715,
+      "predicted_positive_rate": 0.09168564920273349
+    },
+    {
+      "specification": "Without complaint flags",
+      "brand_min_train": 50,
+      "product_min_train": 30,
+      "include_rating": true,
+      "include_complaint_flags": false,
+      "C": 1.0,
+      "threshold": 0.8077242161054751,
+      "pr_auc": 0.13490648764469607,
+      "roc_auc": 0.8565204831932772,
+      "precision": 0.1390532544378698,
+      "recall": 0.41964285714285715,
+      "predicted_positive_rate": 0.09624145785876993
+    }
+  ],
+  "top_logistic_grouped_shap": [
+    {
+      "feature_group": "Rating",
+      "mean_abs_shap": 1.5109699365130917,
+      "mean_signed_shap": 0.04369790159138382,
+      "transformed_features": 1
+    },
+    {
+      "feature_group": "Product",
+      "mean_abs_shap": 0.5704355826001616,
+      "mean_signed_shap": 0.008207945965988542,
+      "transformed_features": 88
+    },
+    {
+      "feature_group": "Brand",
+      "mean_abs_shap": 0.4792682460853321,
+      "mean_signed_shap": -0.006537033249687054,
+      "transformed_features": 59
+    },
+    {
+      "feature_group": "Review length (log)",
+      "mean_abs_shap": 0.3155960004743962,
+      "mean_signed_shap": -0.008070806710717826,
+      "transformed_features": 1
+    },
+    {
+      "feature_group": "Skin type",
+      "mean_abs_shap": 0.21375523209071023,
+      "mean_signed_shap": -0.0003783271518761367,
+      "transformed_features": 5
+    },
+    {
+      "feature_group": "Helpfulness",
+      "mean_abs_shap": 0.21101632553717348,
+      "mean_signed_shap": 0.00553453675225538,
+      "transformed_features": 1
+    },
+    {
+      "feature_group": "Missingness indicators",
+      "mean_abs_shap": 0.20105410212131059,
+      "mean_signed_shap": -0.007695448333509383,
+      "transformed_features": 1
+    },
+    {
+      "feature_group": "VADER compound",
+      "mean_abs_shap": 0.1684067985336504,
+      "mean_signed_shap": 0.00023676299249567154,
+      "transformed_features": 1
+    },
+    {
+      "feature_group": "Price (log)",
+      "mean_abs_shap": 0.08706685527149763,
+      "mean_signed_shap": 0.0004959986281965068,
+      "transformed_features": 1
+    },
+    {
+      "feature_group": "Functional",
+      "mean_abs_shap": 0.07351814616016634,
+      "mean_signed_shap": 0.013449453609500839,
+      "transformed_features": 1
+    },
+    {
+      "feature_group": "Reactivity",
+      "mean_abs_shap": 0.04210044096568247,
+      "mean_signed_shap": 0.00021738609792951126,
+      "transformed_features": 1
+    },
+    {
+      "feature_group": "Value",
+      "mean_abs_shap": 0.02740940544489643,
+      "mean_signed_shap": -0.001206465203732316,
+      "transformed_features": 1
+    },
+    {
+      "feature_group": "Sensory",
+      "mean_abs_shap": 0.013087639470163278,
+      "mean_signed_shap": 0.0003161331360781986,
+      "transformed_features": 1
+    },
+    {
+      "feature_group": "Packaging",
+      "mean_abs_shap": 0.0018391553186374735,
+      "mean_signed_shap": -0.00014185688583332118,
+      "transformed_features": 1
+    }
+  ],
+  "interpretation_boundary": "Sensitivity checks use the frozen split and are robustness diagnostics, not a second tuning stage."
+}

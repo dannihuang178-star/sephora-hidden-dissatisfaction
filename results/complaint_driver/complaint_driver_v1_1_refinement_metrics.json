@@ -1,0 +1,82 @@
+{
+  "dataset_role": "refinement",
+  "independent_validation": false,
+  "row_count": 120,
+  "complaint_target": {
+    "tp": 15,
+    "fp": 0,
+    "fn": 30,
+    "tn": 75,
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "f1": 0.5,
+    "positive_support": 45,
+    "predicted_positive": 15,
+    "exploratory": false
+  },
+  "dimensions": {
+    "reactivity": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 4,
+      "tn": 115,
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1": 0.33333333333333337,
+      "positive_support": 5,
+      "predicted_positive": 1,
+      "exploratory": true
+    },
+    "sensory": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 9,
+      "tn": 109,
+      "precision": 1.0,
+      "recall": 0.18181818181818182,
+      "f1": 0.3076923076923077,
+      "positive_support": 11,
+      "predicted_positive": 2,
+      "exploratory": false
+    },
+    "functional": {
+      "tp": 3,
+      "fp": 1,
+      "fn": 13,
+      "tn": 103,
+      "precision": 0.75,
+      "recall": 0.1875,
+      "f1": 0.3,
+      "positive_support": 16,
+      "predicted_positive": 4,
+      "exploratory": false
+    },
+    "packaging": {
+      "tp": 7,
+      "fp": 1,
+      "fn": 4,
+      "tn": 108,
+      "precision": 0.875,
+      "recall": 0.6363636363636364,
+      "f1": 0.7368421052631579,
+      "positive_support": 11,
+      "predicted_positive": 8,
+      "exploratory": false
+    },
+    "value": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 11,
+      "tn": 108,
+      "precision": 1.0,
+      "recall": 0.08333333333333333,
+      "f1": 0.15384615384615385,
+      "positive_support": 12,
+      "predicted_positive": 1,
+      "exploratory": false
+    }
+  },
+  "exact_match_rate": 0.6916666666666667,
+  "hamming_loss": 0.07166666666666667,
+  "lexicon_version": "v1.1"
+}

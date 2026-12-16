@@ -1,0 +1,64 @@
+// Hidden Dissatisfaction Dashboard - governed measure library
+// Never count FactEvidenceSentence rows as cases; sentence rows are audit detail only.
+// Candidate support threshold: 30 candidate reviews.
+// Minimum evidence eligibility threshold: 5 evidence reviews.
+// Default evidence threshold: 10 evidence reviews.
+// Non-rec display threshold: 30 known recommendation reviews.
+
+Candidate Reviews :=
+DISTINCTCOUNT(FactCandidateReview[review_key])
+
+Complaint Evidence Reviews :=
+CALCULATE(
+    DISTINCTCOUNT(FactCandidateReview[review_key]),
+    FactCandidateReview[complaint_target_flag] = 1
+)
+
+Complaint Evidence Coverage :=
+DIVIDE([Complaint Evidence Reviews], [Candidate Reviews])
+
+Dimension Evidence Reviews :=
+DISTINCTCOUNT(FactReviewDimension[review_key])
+
+Known Rec Reviews :=
+CALCULATE(
+    [Candidate Reviews],
+    NOT ISBLANK(FactCandidateReview[is_recommended])
+)
+
+Non-rec Count :=
+CALCULATE(
+    [Candidate Reviews],
+    FactCandidateReview[rec_status] = "Not recommended"
+)
+
+Non-rec Rate :=
+DIVIDE([Non-rec Count], [Known Rec Reviews])
+
+Non-rec Rate Display :=
+IF([Known Rec Reviews] >= 30, FORMAT([Non-rec Rate], "0.0%"), "—")
+
+Selected Candidate Support Warning :=
+IF(
+    [Candidate Reviews] < 30,
+    "Selected segment has fewer than 30 candidate reviews; interpret with caution.",
+    BLANK()
+)
+
+Eligible Product Filter :=
+IF(
+    SELECTEDVALUE(DimProduct[eligible_product], FALSE()) = TRUE(),
+    1,
+    0
+)
+
+Default Evidence Threshold Filter :=
+VAR SelectedEvidenceThreshold =
+    MAX(5, SELECTEDVALUE('Evidence Threshold'[Evidence Threshold], 10))
+RETURN
+    IF(
+        [Eligible Product Filter] = 1
+            && [Complaint Evidence Reviews] >= SelectedEvidenceThreshold,
+        1,
+        0
+    )

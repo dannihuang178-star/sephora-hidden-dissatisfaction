@@ -1,0 +1,1637 @@
+product_id,product_name,brand_name,candidate_reviews,evidence_reviews,reactivity,sensory,functional,packaging,value,evidence_coverage_rate,eligible_for_rate_ranking
+P107306,Renewing Eye Cream,Murad,7,1,0,0,0,0,1,0.14285714285714285,False
+P114902,Goodbye Acne  Max Complexion Correction Pads,Peter Thomas Roth,86,9,4,1,4,0,0,0.10465116279069768,True
+P12045,Grape Water Moisturizing Face Mist,Caudalie,39,4,0,2,1,0,1,0.10256410256410256,False
+P122651,Clarifying Lotion 1,CLINIQUE,2,1,0,1,0,0,0,0.5,False
+P122661,7 Day Face Scrub Cream Rinse-Off Formula,CLINIQUE,29,1,1,0,0,0,0,0.034482758620689655,False
+P122718,Exfoliating Face Scrub,CLINIQUE,34,0,0,0,0,0,0,0.0,False
+P122727,Repairwear Anti-Gravity Eye Cream,CLINIQUE,11,0,0,0,0,0,0,0.0,False
+P122762,Rinse-Off Foaming Cleanser,CLINIQUE,17,0,0,0,0,0,0,0.0,False
+P122767,All About Lips,CLINIQUE,10,2,0,0,1,1,0,0.2,False
+P122774,All About Eyes Eye Cream,CLINIQUE,51,2,0,0,2,0,0,0.0392156862745098,False
+P122782,Repairwear Intensive Lip Treatment,CLINIQUE,14,2,0,1,1,0,0,0.14285714285714285,False
+P122876,Clarifying Lotion 4,CLINIQUE,11,1,1,0,0,0,0,0.09090909090909091,False
+P122881,Clarifying Lotion 3,CLINIQUE,49,4,2,2,0,0,0,0.08163265306122448,False
+P122882,Clarifying Lotion 2,CLINIQUE,57,1,0,0,0,0,1,0.017543859649122806,False
+P122900,Dramatically Different Moisturizing Gel,CLINIQUE,85,9,0,5,3,2,0,0.10588235294117647,True
+P12295,Sugar Face Polish Exfoliator,fresh,18,2,1,0,0,0,1,0.1111111111111111,False
+P12336,Rose Face Mask,fresh,39,3,0,2,1,0,0,0.07692307692307693,False
+P12573,Intense Therapy Lip Balm SPF 25,Jack Black,83,3,0,1,2,0,0,0.03614457831325301,False
+P126301,Take The Day Off Cleansing Balm Makeup Remover,CLINIQUE,126,6,2,2,0,1,2,0.047619047619047616,True
+P139000,All About Clean Liquid Facial Soap,CLINIQUE,52,5,1,1,3,1,0,0.09615384615384616,True
+P164932,Minted Rose Lip Balm,Rosebud Perfume Co.,42,6,1,0,0,5,0,0.14285714285714285,True
+P173619,Benefiance WrinkleResist24 Pure Retinol Express Smoothing Eye Mask,Shiseido,10,0,0,0,0,0,0,0.0,False
+P173622,Benefiance Pure Retinol Intensive Revitalizing Face Mask,Shiseido,1,0,0,0,0,0,0,0.0,False
+P173652,Bio-Performance Advanced Super Revitalizing Cream,Shiseido,10,0,0,0,0,0,0,0.0,False
+P173726,Facial Cotton,Shiseido,149,8,0,1,1,6,0,0.053691275167785234,True
+P174502,All About Eyes Rich Eye Cream,CLINIQUE,50,2,1,0,2,0,0,0.04,False
+P188306,Acne Solutions All-Over Clearing Treatment Oil-Free,CLINIQUE,33,3,1,1,1,0,0,0.09090909090909091,False
+P188307,Acne Solutions Clarifying Lotion,CLINIQUE,62,4,2,1,1,0,0,0.06451612903225806,False
+P188309,Acne Solutions Cleansing Foam,CLINIQUE,36,5,2,1,1,1,0,0.1388888888888889,True
+P196524,Acne Solutions Cleansing Bar For Face and Body,CLINIQUE,19,3,2,0,1,0,0,0.15789473684210525,False
+P196542,City Block Sheer Oil-Free Daily Face Protector Broad Spectrum SPF 25 Primer,CLINIQUE,18,3,0,0,2,0,1,0.16666666666666666,False
+P201439,Redness Solutions Soothing Cleanser,CLINIQUE,7,1,1,0,0,0,0,0.14285714285714285,False
+P201440,Redness Solutions with Probiotic Technology Daily Relief Cream,CLINIQUE,27,0,0,0,0,0,0,0.0,False
+P203616,Glycol Lactic Radiance Renewal Mask,REN Clean Skincare,36,3,0,1,0,0,2,0.08333333333333333,False
+P2043,Brumisateur Natural Mineral Water Facial Spray,Evian,13,0,0,0,0,0,0,0.0,False
+P2046,Brumisateur Natural Mineral Water Facial Spray Travel Trio,Evian,2,0,0,0,0,0,0,0.0,False
+P205614,White Lucent Anti-Dark Circles Eye Cream,Shiseido,14,2,0,0,2,0,0,0.14285714285714285,False
+P214002,Evercalm Barrier Support Antioxidant Moisturizer,REN Clean Skincare,26,4,1,1,0,0,2,0.15384615384615385,False
+P217513,Black Tea Instant Perfecting Mask,fresh,14,1,0,0,1,0,0,0.07142857142857142,False
+P217931,Tonique Radiance Clarifying Refining Toner,Lancôme,5,1,0,1,0,0,0,0.2,False
+P217932,Crème Radiance Gentle Cleansing Creamy-Foam Cleanser,Lancôme,5,0,0,0,0,0,0,0.0,False
+P218700,100 percent Pure Argan Oil,Josie Maran,231,27,3,12,4,5,4,0.11688311688311688,True
+P230538,Brumisateur Natural Mineral Water Facial Spray Travel Duo,Evian,43,1,0,0,1,0,0,0.023255813953488372,False
+P232327,Broad Spectrum SPF 50 Sunscreen Face Cream,CLINIQUE,9,1,0,0,1,0,0,0.1111111111111111,False
+P232902,Gentle Daily Wash,Kate Somerville,3,0,0,0,0,0,0,0.0,False
+P232903,EradiKate Acne Treatment,Kate Somerville,235,22,5,7,10,4,0,0.09361702127659574,True
+P232906,Oil Free Moisturizer,Kate Somerville,16,0,0,0,0,0,0,0.0,False
+P232907,Anti Bac Acne Clearing Lotion,Kate Somerville,49,3,1,1,0,0,1,0.061224489795918366,False
+P232910,Goat Milk Moisturizing Cream,Kate Somerville,17,5,1,3,0,0,1,0.29411764705882354,False
+P232915,ExfoliKate Intensive Pore Exfoliating Treatment,Kate Somerville,97,11,2,5,1,0,3,0.1134020618556701,True
+P244701,Acne Solutions Oil-Control Cleansing Mask,CLINIQUE,6,1,0,0,1,0,0,0.16666666666666666,False
+P248404,Pure Skin Face Cleanser,First Aid Beauty,112,8,1,2,3,1,1,0.07142857142857142,True
+P248407,Ultra Repair Cream Intense Hydration,First Aid Beauty,360,27,8,11,7,0,2,0.075,True
+P251529,Retinol Fusion PM Night Serum,Peter Thomas Roth,28,1,0,0,1,0,1,0.03571428571428571,False
+P254720,Acne Control Clarifying Cream Cleanser,Murad,50,4,1,0,2,0,1,0.08,False
+P257537,All About Eyes Serum De-Puffing Eye Massage,CLINIQUE,30,2,0,0,1,0,1,0.06666666666666667,False
+P266126,Rosebud Salve in a Tube,Rosebud Perfume Co.,69,7,0,3,1,2,1,0.10144927536231885,True
+P268700,Hydro-Dynamic Ultimate Moisture,Murad,9,0,0,0,0,0,0,0.0,False
+P269122,Alpha Beta Extra Strength Daily Peel Pads,Dr. Dennis Gross Skincare,246,17,8,0,5,1,4,0.06910569105691057,True
+P270543,Hydrating Face Cream Moisturizer,Bobbi Brown,5,0,0,0,0,0,0,0.0,False
+P270544,Hydrating Eye Cream,Bobbi Brown,8,0,0,0,0,0,0,0.0,False
+P270594,Vitamin Enriched Face Base Priming Moisturizer,Bobbi Brown,31,4,0,4,0,0,1,0.12903225806451613,False
+P271682,Instant FIRMx Temporary Face Tightener,Peter Thomas Roth,12,1,0,0,1,0,0,0.08333333333333333,False
+P278317,Facial Radiance Pads,First Aid Beauty,78,5,2,1,1,0,1,0.0641025641025641,True
+P281835,GLO Brilliant White Smile - At Home Teeth Whitening Device,GLO Science,34,6,0,0,2,4,2,0.17647058823529413,True
+P282920,Pore Refining Solutions Correcting Serum,CLINIQUE,12,0,0,0,0,0,0,0.0,False
+P282935,Regenerative Anti-Aging Moisturizer,Algenist,8,2,0,0,1,0,1,0.25,False
+P283106,Instant FIRMx Eye Temporary Eye Tightener,Peter Thomas Roth,14,2,0,2,0,0,0,0.14285714285714285,False
+P283501,Argan Cleansing Oil,Josie Maran,43,4,1,0,1,2,0,0.09302325581395349,False
+P294018,Cleansing Spa Water Cloths,Koh Gen Do,4,1,0,0,0,0,1,0.25,False
+P296413,Gentle Rejuvenating Cleanser,Algenist,2,0,0,0,0,0,0,0.0,False
+P296415,Overnight Restorative Cream,Algenist,5,0,0,0,0,0,0,0.0,False
+P297516,Checks and Balances Frothy Face Wash,Origins,53,4,4,2,1,0,0,0.07547169811320754,False
+P297517,Super Spot Remover Acne Treatment Gel,Origins,105,13,4,2,5,1,1,0.12380952380952381,True
+P297524,Clear Improvement Active Charcoal Mask to Clear Pores,Origins,104,9,4,2,3,0,0,0.08653846153846154,True
+P297531,Eye Doctor Moisture Care For Skin Around Eyes,Origins,17,3,1,0,2,0,0,0.17647058823529413,False
+P297551,Out of Trouble 10 Minute Mask to Rescue Problem Skin,Origins,55,4,0,2,3,0,0,0.07272727272727272,False
+P302103,Sugar Advanced Lip Balm Intense Hydration Treatment,fresh,92,8,0,1,1,1,6,0.08695652173913043,True
+P302900,Turnaround Revitalizing Serum,CLINIQUE,6,0,0,0,0,0,0,0.0,False
+P306941,DermalQuench Hyaluronic Acid Hydration Treatment,Kate Somerville,13,3,0,2,0,1,0,0.23076923076923078,False
+P309306,Juno Antioxidant + Superfood Face Oil,Sunday Riley,12,2,1,0,0,1,0,0.16666666666666666,False
+P309308,Good Genes All-In-One AHA Lactic Acid Treatment,Sunday Riley,157,24,8,9,1,0,9,0.15286624203821655,True
+P309310,Ceramic Slip French Green Clay Cleanser,Sunday Riley,6,1,1,0,0,0,0,0.16666666666666666,False
+P309409,Repairwear Uplifting Firming Cream,CLINIQUE,1,0,0,0,0,0,0,0.0,False
+P311143,SUBLIME DEFENSE Ultra Lightweight UV Defense Fluid SPF 50,Algenist,28,1,0,1,0,0,0,0.03571428571428571,False
+P34402,Acne Control Clarifying Body Spray,Murad,44,9,2,4,2,0,1,0.20454545454545456,True
+P3550,Goodbye Acne AHA/BHA Acne Clearing Gel Face Body Spot Treatment,Peter Thomas Roth,42,3,2,0,1,0,0,0.07142857142857142,False
+P3617,Therapeutic Sulfur Acne Treatment Mask,Peter Thomas Roth,60,6,3,3,0,0,0,0.1,True
+P374115,Pore Refining Solutions Stay-Matte Hydrator,CLINIQUE,3,1,0,1,0,0,0,0.3333333333333333,False
+P374841,Even Better Eyes Dark Circle Corrector,CLINIQUE,10,0,0,0,0,0,0,0.0,False
+P375534,Ultra Repair Face Moisturizer,First Aid Beauty,25,2,0,1,1,0,0,0.08,False
+P375841,Advanced Génifique Yeux Light-Pearl Eye Serum,Lancôme,14,3,0,0,1,2,0,0.21428571428571427,False
+P375849,Facial Treatment Essence (Pitera Essence),SK-II,94,16,2,2,3,4,5,0.1702127659574468,True
+P375850,Facial Treatment Cleanser,SK-II,4,1,0,0,1,0,0,0.25,False
+P375852,Pitera Facial Treatment Mask,SK-II,8,1,0,0,0,0,1,0.125,False
+P375853,Facial Treatment Clear Lotion Toner,SK-II,26,4,2,1,1,0,0,0.15384615384615385,False
+P376726,Maracuja Oil,tarte,72,9,3,3,0,3,0,0.125,True
+P377178,Rapid Collagen Infusion,Murad,2,0,0,0,0,0,0,0.0,False
+P377368,D-Scar Scar Diminishing Serum,Kate Somerville,14,3,2,0,0,1,0,0.21428571428571427,False
+P377533,Alpha Beta Universal Daily Peel Pads,Dr. Dennis Gross Skincare,49,4,2,1,1,0,0,0.08163265306122448,False
+P377545,Maracuja C-Brighter Eye Treatment,tarte,32,1,0,0,1,0,0,0.03125,False
+P377561,FIRMx Exfoliating Peel Gel,Peter Thomas Roth,140,4,2,0,2,0,1,0.02857142857142857,False
+P377570,Argan Infinity Cream Intensive Creamy Oil,Josie Maran,36,5,1,3,1,0,0,0.1388888888888889,True
+P377576,Repairwear Laser Focus Wrinkle Correcting Eye Cream,CLINIQUE,6,2,0,1,2,0,0,0.3333333333333333,False
+P377577,Moisture Surge Overnight Face Mask,CLINIQUE,14,1,0,0,1,0,0,0.07142857142857142,False
+P377919,Plantscription Anti-Aging Cleanser,Origins,1,1,0,0,1,0,0,1.0,False
+P378219,White Lucent Power Brightening Mask,Shiseido,1,0,0,0,0,0,0,0.0,False
+P378852,GinZing Ultra-Hydrating Energy-Boosting Cream,Origins,27,2,2,0,0,0,0,0.07407407407407407,False
+P379064,Lotus Balancing & Hydrating Natural Face Treatment Oil,Clarins,4,0,0,0,0,0,0,0.0,False
+P379510,Advanced Génifique Radiance Boosting Face Serum,Lancôme,27,1,0,0,1,0,0,0.037037037037037035,False
+P379704,Retinoic Nutrient Face Oil With Vitamin A,Tata Harper,1,0,0,0,0,0,0,0.0,False
+P379707,Resurfacing BHA Glow Mask,Tata Harper,13,1,0,1,0,0,0,0.07692307692307693,False
+P379709,Repairative Anti-Aging Moisturizer,Tata Harper,3,0,0,0,0,0,0,0.0,False
+P379710,Regenerating Exfoliating Cleanser,Tata Harper,7,2,1,0,1,0,0,0.2857142857142857,False
+P379711,Rejuvenating Anti-Aging Serum,Tata Harper,5,1,0,1,0,0,0,0.2,False
+P379907,Advanced Anti-Aging Repairing Oil,Algenist,6,2,1,0,1,0,0,0.3333333333333333,False
+P379995,Perfectionist CP+R Wrinkle Lifting/Firming Serum,Estée Lauder,1,0,0,0,0,0,0,0.0,False
+P380000,"DayWear Advanced Multi-Protection Anti-Oxidant Moisturizer, Normal/Combination",Estée Lauder,3,0,0,0,0,0,0,0.0,False
+P380001,"DayWear Advanced Multi-Protection Anti-Oxidant Creme, Dry",Estée Lauder,2,0,0,0,0,0,0,0.0,False
+P381020,Vinoclean Cleansing Micellar Water,Caudalie,12,0,0,0,0,0,0,0.0,False
+P381030,Dramatically Different Moisturizing Lotion+,CLINIQUE,57,8,3,3,2,0,0,0.14035087719298245,True
+P38217,Renewing Cleansing Cream,Murad,5,0,0,0,0,0,0,0.0,False
+P382204,Cucumber Gel Mask Extreme Detoxifying Hydrator,Peter Thomas Roth,18,2,2,0,0,0,0,0.1111111111111111,False
+P382356,Age Arrest Anti-Wrinkle Cream,Kate Somerville,3,0,0,0,0,0,0,0.0,False
+P383051,Do Not Age with Dr. Brandt Time Defying Cream,Dr. Brandt Skincare,3,0,0,0,0,0,0,0.0,False
+P383052,Do Not Age with Dr. Brandt Moisturizing Neck Cream,Dr. Brandt Skincare,7,1,0,0,1,0,0,0.14285714285714285,False
+P383053,Do Not Age with Dr. Brandt Triple Peptide Eye Cream,Dr. Brandt Skincare,4,0,0,0,0,0,0,0.0,False
+P383054,Do Not Age with Dr. Brandt Transforming Pearl Serum,Dr. Brandt Skincare,1,0,0,0,0,0,0,0.0,False
+P383308,Age Arrest Eye Cream,Kate Somerville,2,0,0,0,0,0,0,0.0,False
+P384537,GENIUS Ultimate Anti-Aging Cream,Algenist,9,0,0,0,0,0,0,0.0,False
+P384539,Deep Cleanser with Red Clay,First Aid Beauty,29,2,0,2,0,0,0,0.06896551724137931,False
+P384778,Black Tea Firming and De-Puffing Eye Cream,fresh,20,2,0,0,1,0,1,0.1,False
+P384780,Pure Argan Milk Intensive Hydrating Treatment,Josie Maran,29,5,0,1,0,2,2,0.1724137931034483,False
+P384821,Take The Day Off  Cleansing Oil Makeup Remover,CLINIQUE,17,0,0,0,0,0,0,0.0,False
+P385253,Dr. Andrew Weil For Origins Mega-Bright SPF 30 Skin Tone Correcting Oil-Free Moisturizer,Origins,4,1,0,1,0,0,0,0.25,False
+P385262,Ultimate Sun Protection Spray Broad Spectrum SPF 50+ For Face/Body,Shiseido,4,0,0,0,0,0,0,0.0,False
+P385432,Acne Solutions Clinical Clearing Gel,CLINIQUE,60,2,2,0,0,0,0,0.03333333333333333,False
+P385631,"Great Skin, Great Deal Set for Combination Oily Skin",CLINIQUE,7,1,0,1,0,0,0,0.14285714285714285,False
+P385632,"Great Skin, Great Deal Set for Dry Combination Skin",CLINIQUE,5,0,0,0,0,0,0,0.0,False
+P386197,GinZing Refreshing Scrub Cleanser,Origins,14,1,1,0,0,0,0,0.07142857142857142,False
+P386739,Restorative Plumping + Brightening Eye Cream,Tata Harper,1,0,0,0,0,0,0,0.0,False
+P386754,Daily Cleanse Clear Skin and Body Detox Supplement,HUM Nutrition,32,3,3,0,0,0,0,0.09375,False
+P386757,Wing Man Liver Detox and Dark Circle Supplement,HUM Nutrition,2,0,0,0,0,0,0,0.0,False
+P386759,Moody Bird PMS Support Supplement,HUM Nutrition,22,1,1,0,0,0,0,0.045454545454545456,False
+P386760,OMG! Omega The Great Fish Oil Supplement,HUM Nutrition,3,0,0,0,0,0,0,0.0,False
+P386762,Here Comes The Sun Vitamin D Immune System Support Supplement,HUM Nutrition,3,0,0,0,0,0,0,0.0,False
+P387261,Pumpkin Enzyme Mask Enzymatic Dermal Resurfacer,Peter Thomas Roth,23,1,1,0,0,0,0,0.043478260869565216,False
+P387511,Immortelle Divine Cream,L'Occitane,2,1,0,1,0,0,0,0.5,False
+P388200,GENIUS Ultimate Anti-Aging Melting Cleanser,Algenist,5,2,0,1,0,1,0,0.4,False
+P388262,GENIUS Ultimate Anti-Aging Eye Cream,Algenist,2,0,0,0,0,0,0,0.0,False
+P388545,Perfect Cleansing Oil,Shiseido,3,0,0,0,0,0,0,0.0,False
+P388982,Big ChillAdaptogenStress Management Supplement,HUM Nutrition,14,0,0,0,0,0,0,0.0,False
+P389097,Arctic Repair Fine Lines and Wrinkles Supplement,HUM Nutrition,1,0,0,0,0,0,0,0.0,False
+P390987,Purifying Cleansing Brush Head Refill,CLINIQUE,1,1,1,0,0,0,0,1.0,False
+P391799,Black Tea Firming Overnight Mask,fresh,8,1,0,0,0,0,1,0.125,False
+P391802,Needles No More Wrinkle Smoothing Cream,Dr. Brandt Skincare,16,2,0,1,0,0,1,0.125,False
+P392004,Blue Orchid Radiance & Hydrating Natural Face Treatment Oil,Clarins,2,0,0,0,0,0,0,0.0,False
+P392142,Nourishing Makeup Removing Oil Cleanser,Tata Harper,5,3,0,0,1,2,1,0.6,False
+P392143,Tata's Daily Essentials Kit,Tata Harper,1,1,0,1,0,0,0,1.0,False
+P392144,Purifying Pore Detox Cleanser,Tata Harper,1,0,0,0,0,0,0,0.0,False
+P392235,The Camellia Oil 2-in-1 Makeup Remover & Cleanser,Tatcha,43,7,1,0,2,3,1,0.16279069767441862,True
+P392239,Menthol And Eucalyptus Lip Balm,Rosebud Perfume Co.,5,0,0,0,0,0,0,0.0,False
+P392245,Virgin Marula Luxury Face Oil,Drunk Elephant,65,4,0,1,0,1,2,0.06153846153846154,False
+P392246,T.L.C. Framboos Glycolic Resurfacing Night Serum,Drunk Elephant,178,23,11,1,9,0,3,0.12921348314606743,True
+P392248,Pekee Cleansing Bar,Drunk Elephant,13,0,0,0,0,0,0,0.0,False
+P392249,JuJu Exfoliating Bar,Drunk Elephant,13,0,0,0,0,0,0,0.0,False
+P392472,All About Clean Foaming Facial Soap,CLINIQUE,2,0,0,0,0,0,0,0.0,False
+P392522,Santal Soothing & Hydrating Natural Face Treatment Oil,Clarins,1,0,0,0,0,0,0,0.0,False
+P392607,24K Gold Mask Pure Luxury Lift & Firm,Peter Thomas Roth,5,0,0,0,0,0,0,0.0,False
+P392608,Irish Moor Mud Purifying Black Mask,Peter Thomas Roth,12,2,1,1,0,0,0,0.16666666666666666,False
+P392648,Extra Illuminating Moisture Balm,Bobbi Brown,1,0,0,0,0,0,0,0.0,False
+P39274,Anti-Aging Cleansing Gel,Peter Thomas Roth,34,2,0,2,0,0,0,0.058823529411764705,False
+P392891,Nutritious Super-Pomegranate Radiant Energy Night Moisturizer Creme/Mask,Estée Lauder,1,0,0,0,0,0,0,0.0,False
+P392945,GENIUS Ultimate Anti-Aging Vitamin C+ Serum,Algenist,8,1,0,1,0,0,0,0.125,False
+P393076,Ultra Repair Hydra-Firm Night Cream,First Aid Beauty,18,4,1,1,1,1,0,0.2222222222222222,False
+P393501,Acne Solutions Cleansing Gel,CLINIQUE,10,2,2,0,0,0,0,0.2,False
+P393600,Trinity Facial Toning Device + Wrinkle Reducer Attachment Bundle,NuFACE,1,0,0,0,0,0,0,0.0,False
+P393718,Luna Sleeping Retinoid Night Oil,Sunday Riley,69,11,2,6,4,0,0,0.15942028985507245,True
+P394124,Argan Daily Moisturizer Tinted SPF 47 Protect + Perfect,Josie Maran,2,0,0,0,0,0,0,0.0,False
+P394397,Invisiblur Perfecting Shield Broad Spectrum SPF 30 PA+++,Murad,20,0,0,0,0,0,0,0.0,False
+P394624,The True Cream Moisturizing Bomb,belif,141,7,1,4,2,1,0,0.04964539007092199,True
+P394639,The True Cream Aqua Bomb,belif,186,8,3,4,2,0,0,0.043010752688172046,True
+P394702,Plantscription Anti-Aging Power Eye Cream,Origins,10,2,0,0,1,2,0,0.2,False
+P394826,Flatter Me Digestive Enzyme Supplement,HUM Nutrition,20,0,0,0,0,0,0,0.0,False
+P395389,GLO Brilliant Teeth Whitening GLO Vials 10 Pack plus Lip Care,GLO Science,2,0,0,0,0,0,0,0.0,False
+P395417,Touch Home Permanent Hair Removal Device,iluminage,5,1,0,0,1,0,0,0.2,False
+P395615,Pore Minimizing Instant Detox Mask,Caudalie,20,1,1,0,0,0,0,0.05,False
+P395723,Classic Body Organic Sunscreen Spray SPF 50 Fragrance-Free,COOLA,2,0,0,0,0,0,0,0.0,False
+P396623,Makeup Setting Spray Organic Sunscreen SPF 30,COOLA,12,0,0,0,0,0,0,0.0,False
+P397310,PoreDermabrasion Pore Perfecting Exfoliator,Dr. Brandt Skincare,14,1,0,0,1,0,0,0.07142857142857142,False
+P397622,Dermask Water Jet Soothing Hydra Solution,Dr. Jart+,3,0,0,0,0,0,0,0.0,False
+P397623,Dermask Water Jet Vital Hydra Solution,Dr. Jart+,12,0,0,0,0,0,0,0.0,False
+P397624,Dermask Micro Jet Clearing Solution,Dr. Jart+,13,1,1,0,0,0,0,0.07692307692307693,False
+P397626,Dermask Intra Jet Wrinkless Solution,Dr. Jart+,3,0,0,0,0,0,0,0.0,False
+P397890,Original Skin Retexturizing Mask with Rose Clay,Origins,27,1,0,0,1,0,0,0.037037037037037035,False
+P398500,Personal Microderm,PMD,1,0,0,0,0,0,0,0.0,False
+P398502,Personal Microderm Pro,PMD,6,0,0,0,0,0,0,0.0,False
+P398717,Dramatically Different Moisturizing Cream,CLINIQUE,5,1,0,1,0,0,0,0.2,False
+P398761,Alpha Beta Ultra Gentle Daily Peel Pads for Sensitive Skin,Dr. Dennis Gross Skincare,11,0,0,0,0,0,0,0.0,False
+P399622,Luminous Deep Hydration Lifting Mask,Tatcha,2,0,0,0,0,0,0,0.0,False
+P399623,Luminous Dewy Skin Mist,Tatcha,41,3,1,0,0,1,1,0.07317073170731707,False
+P39970,Rose Floral Toner,fresh,14,3,0,0,0,0,3,0.21428571428571427,False
+P399755,GLO Lit Teeth Whitening Vials 7 Pack + Lip Care,GLO Science,2,0,0,0,0,0,0,0.0,False
+P399932,Acne-Clear Invisible Dots,Peter Thomas Roth,25,1,1,0,0,0,0,0.04,False
+P399934,NightWear Plus Anti-Oxidant Night Detox Moisturizer Creme,Estée Lauder,1,0,0,0,0,0,0,0.0,False
+P400203,Lapis Blue Tansy Face Oil - For Oily & Acne-Prone Skin,Herbivore,42,4,1,3,1,0,0,0.09523809523809523,False
+P400204,Phoenix Rosehip Anti-Aging Face Oil - For Dry Skin,Herbivore,9,1,0,0,0,0,1,0.1111111111111111,False
+P400205,Orchid Antioxidant Beauty Face Oil - For Combination Skin,Herbivore,3,1,1,0,1,0,0,0.3333333333333333,False
+P400207,Blue Tansy BHA and Enzyme Pore Refining Mask,Herbivore,57,10,1,6,3,0,0,0.17543859649122806,True
+P400259,C-Firma Fresh Vitamin-C Day Serum,Drunk Elephant,21,2,1,1,0,0,0,0.09523809523809523,False
+P4010,AHA/BHA Exfoliating Cleanser,Murad,20,2,0,1,1,0,0,0.1,False
+P401158,PMD Personal Microderm with Hand & Foot Kit,PMD,4,1,0,0,1,0,1,0.25,False
+P4015,Clarifying Toner,Murad,27,3,0,1,2,0,0,0.1111111111111111,False
+P401570,Mega-Mushroom Skin Relief Micellar Cleanser,Origins,2,0,0,0,0,0,0,0.0,False
+P4016,Acne Control Clarifying Cleanser,Murad,109,9,3,1,3,2,0,0.08256880733944955,True
+P402014,Blue Moon Clean-Rinse Cleansing Balm,Sunday Riley,3,0,0,0,0,0,0,0.0,False
+P402718,Power Couple Advanced Retinol and Lactic Acid Duo,Sunday Riley,40,8,1,5,2,0,0,0.2,True
+P402942,Silk Sleepmask,Slip,3,0,0,0,0,0,0,0.0,False
+P402943,Silk Pillowcase - King,Slip,1,0,0,0,0,0,0,0.0,False
+P402944,Silk Pillowcase - Standard/Queen,Slip,13,0,0,0,0,0,0,0.0,False
+P4032,Hydrating Toner,Murad,6,0,0,0,0,0,0,0.0,False
+P403315,Gold Camellia Beauty Oil,Tatcha,3,1,0,0,0,0,1,0.3333333333333333,False
+P403748,Black Tea Corset Firming Serum,fresh,4,0,0,0,0,0,0,0.0,False
+P403817,Pep-Start Eye Cream,CLINIQUE,46,4,0,0,1,3,0,0.08695652173913043,False
+P403818,Lippe Balm,Drunk Elephant,42,10,0,2,2,1,6,0.23809523809523808,True
+P4039,Perfecting Day Cream Broad Spectrum SPF 30 PA+++,Murad,2,0,0,0,0,0,0,0.0,False
+P404168,POWER Advanced Wrinkle Fighter Moisturizer,Algenist,2,0,0,0,0,0,0,0.0,False
+P404232,DermalQuench +Retinol Advanced Resurfacing Treatment,Kate Somerville,2,0,0,0,0,0,0,0.0,False
+P404322,ExfoliKate Cleanser Daily Foaming Wash,Kate Somerville,20,4,1,3,0,0,0,0.2,False
+P404338,Whipped Argan Oil Face Butter,Josie Maran,39,1,1,0,0,0,0,0.02564102564102564,False
+P404465,GLO Lit Teeth Whitening Vials 3 Pack,GLO Science,2,0,0,0,0,0,0,0.0,False
+P404793,Sunshine Vitamin C + Squalane Face Oil,MILK MAKEUP,9,1,1,0,0,0,0,0.1111111111111111,False
+P404794,Hydrating Oil Stick,MILK MAKEUP,8,1,1,0,0,0,0,0.125,False
+P404795,Cooling Water,MILK MAKEUP,25,0,0,0,0,0,0,0.0,False
+P405096,SEA Deep Dive Cleansing Gel,tarte,20,2,1,1,0,0,0,0.1,False
+P405286,Smart Broad Spectrum SPF 15 Custom-Repair Moisturizer for Dry Combination Skin,CLINIQUE,1,0,0,0,0,0,0,0.0,False
+P405584,Baby Pekee Bar + Juju Bar Travel Duo,Drunk Elephant,10,1,0,0,0,1,0,0.1,False
+P405599,SEA drink of H2O hydrating boost moisturizer,tarte,30,1,0,0,0,0,1,0.03333333333333333,False
+P405825,Repairwear Laser Focus Line Smoothing Cream Broad Spectrum SPF 15 for Very Dry to Dry Combination Skin,CLINIQUE,1,0,0,0,0,0,0,0.0,False
+P405826,Raw Beauty Skin & Energy Green Superfood Powder,HUM Nutrition,9,0,0,0,0,0,0,0.0,False
+P405827,IRIS Illuminating Eye Massager,FOREO,1,0,0,0,0,0,0,0.0,False
+P405944,Ultra Sun Protection Lotion Broad Spectrum SPF 50+ WetForce for Sensitive Skin & Children,Shiseido,6,3,0,2,3,0,0,0.5,False
+P406104,24K Gold Pure Luxury Lift & Firm Hydra-Gel Eye Patches,Peter Thomas Roth,10,1,0,0,0,0,1,0.1,False
+P406529,Advanced Night Micro Cleansing Balm,Estée Lauder,2,1,1,0,0,0,0,0.5,False
+P406712,B-Hydra Intensive Hydration Serum with Hyaluronic Acid,Drunk Elephant,68,6,0,1,1,0,5,0.08823529411764706,True
+P406942,Multi-Active Anti-Aging Night Moisturizer for Glowing Skin,Clarins,2,1,0,0,1,0,0,0.5,False
+P407040,Acne Solutions Acne + Line Correcting Serum,CLINIQUE,4,0,0,0,0,0,0,0.0,False
+P407387,Beauty zzZz Sleep Support Supplement with Melatonin,HUM Nutrition,9,0,0,0,0,0,0,0.0,False
+P407444,Bamboo Charcoal Detoxifying Soap Bar,Herbivore,13,4,3,1,0,0,1,0.3076923076923077,False
+P407448,Self Tan Express Bronzing Mousse,St. Tropez,13,4,0,3,1,0,0,0.3076923076923077,False
+P407450,Self Tan Classic Bronzing Mousse,St. Tropez,4,1,0,0,0,1,0,0.25,False
+P408230,V-Facial Instant Depuffing Face Mask,Clarins,3,0,0,0,0,0,0,0.0,False
+P408241,Plantscription Youth-Renewing Power Night Cream,Origins,2,0,0,0,0,0,0,0.0,False
+P408301,Purifying Pore & Blackhead Detox Mask,Tata Harper,2,0,0,0,0,0,0,0.0,False
+P408542,One Essential Eye Serum,Dior,3,0,0,0,0,0,0,0.0,False
+P408678,Midnight Secret Late Night Recovery Treatment Anti-Fatigue Serum,GUERLAIN,2,0,0,0,0,0,0,0.0,False
+P409630,SEA Pack Your Bags Undereye Patches,tarte,11,0,0,0,0,0,0,0.0,False
+P409631,SEA FRXXXTION Stick Exfoliating Cleanser,tarte,15,2,1,0,0,0,1,0.13333333333333333,False
+P409800,Cleansing & Exfoliating Wipes,SEPHORA COLLECTION,69,3,1,1,1,0,0,0.043478260869565216,False
+P409834,Plantscription SPF 25 Power Anti-Aging Cream,Origins,3,0,0,0,0,0,0,0.0,False
+P409920,Clarifying Lotion 1.0 Twice A Day Exfoliator,CLINIQUE,1,0,0,0,0,0,0,0.0,False
+P410101,Broad Spectrum SPF 50 Mineral Sunscreen Fluid for Face,CLINIQUE,4,0,0,0,0,0,0,0.0,False
+P410400,U.F.O. Salicylic Acid BHA Acne Treatment Face Oil,Sunday Riley,148,27,13,11,1,1,1,0.18243243243243243,True
+P410657,Extra-Firming & Smoothing Face Mask,Clarins,1,0,0,0,0,0,0,0.0,False
+P410755,GenOptics Spot Essence Serum,SK-II,2,0,0,0,0,0,0,0.0,False
+P410756,GenOptics Aura Essence Serum,SK-II,4,2,1,0,1,0,0,0.5,False
+P410809,ELEVATE Firming & Lifting Contouring Eye Cream,Algenist,2,0,0,0,0,0,0,0.0,False
+P410883,Acne Clearing Wash,Peter Thomas Roth,11,2,2,0,0,0,0,0.18181818181818182,False
+P411254,MAGNETIGHT Age-Defier Mask,Dr. Brandt Skincare,8,0,0,0,0,0,0,0.0,False
+P411360,Hyaluronic Marine Hydrating Modeling Mask,Dr. Dennis Gross Skincare,1,1,1,0,0,0,0,1.0,False
+P411365,Retinol Youth Renewal Serum,Murad,25,1,0,0,0,0,1,0.04,False
+P411387,Superfood Antioxidant Cleanser,Youth To The People,109,17,4,0,1,12,1,0.1559633027522936,True
+P411388,Superfood Air-Whip Lightweight Moisturizer with Hyaluronic Acid,Youth To The People,32,2,0,1,1,0,0,0.0625,False
+P411393,Bye Bye Redness Neutralizing Color-Correcting Cream,IT Cosmetics,36,3,1,0,1,0,1,0.08333333333333333,False
+P411401,Bye Bye Under Eye Brightening Eye Cream for Dark Circles,IT Cosmetics,27,3,1,1,1,0,0,0.1111111111111111,False
+P411403,Confidence in a Cream Anti-Aging Hydrating Moisturizer,IT Cosmetics,27,6,1,2,2,0,1,0.2222222222222222,False
+P411539,Cicapair Tiger Grass Cream,Dr. Jart+,59,9,3,3,2,1,0,0.15254237288135594,True
+P411540,Cicapair Tiger Grass Color Correcting Treatment SPF 30,Dr. Jart+,133,12,1,3,8,0,1,0.09022556390977443,True
+P411881,Retinol Firming Eye Cream,Kate Somerville,2,0,0,0,0,0,0,0.0,False
+P412025,Cucumber De-Tox Hydra-Gel Eye Patches,Peter Thomas Roth,12,1,0,0,1,0,0,0.08333333333333333,False
+P412117,Dry Skin Saver,Kate Somerville,2,0,0,0,0,0,0,0.0,False
+P412407,Clarifying Moisturizer,Tata Harper,3,1,0,0,0,0,1,0.3333333333333333,False
+P413326,Camellia Gold Spun Lip Balm,Tatcha,10,0,0,0,0,0,0,0.0,False
+P413613,Pro Facial Steamer,Dr. Dennis Gross Skincare,3,0,0,0,0,0,0,0.0,False
+P414293,Honey Savior All-in-One Skin Repair Salve,Farmacy,24,0,0,0,0,0,0,0.0,False
+P414737,Pearly Girl Vegan Teeth Whitening Pen,tarte,18,4,0,0,2,1,1,0.2222222222222222,False
+P415202,Wrinkle Warrior 2-in-1 Plumping Moisturizer + Serum,Kate Somerville,7,0,0,0,0,0,0,0.0,False
+P415237,Hello FAB Coconut Skin Smoothie Priming Moisturizer,First Aid Beauty,28,2,1,0,0,0,1,0.07142857142857142,False
+P415619,Dreamskin Skin Perfector,Dior,10,1,0,0,0,1,0,0.1,False
+P415620,Evercalm Ultra Comforting Rescue Mask,REN Clean Skincare,28,7,3,1,2,1,0,0.25,False
+P415667,EradiKate Daily Cleanser Acne Treatment,Kate Somerville,38,4,2,3,1,0,0,0.10526315789473684,False
+P415701,Water Drench Hyaluronic Acid Moisturizer,Peter Thomas Roth,42,8,1,3,4,0,2,0.19047619047619047,True
+P415747,Brazilian Kiss Cupuaçu Lip Butter,Sol de Janeiro,22,0,0,0,0,0,0,0.0,False
+P415771,The Essence Skincare Boosting Treatment,Tatcha,35,6,0,0,2,2,2,0.17142857142857143,True
+P415773,Pep-Start Daily UV Protector Broad Spectrum SPF 50,CLINIQUE,15,1,0,1,0,0,0,0.06666666666666667,False
+P415777,T.L.C. Sukari Babyfacial AHA + BHA Mask,Drunk Elephant,116,14,3,1,4,5,1,0.1206896551724138,True
+P416312,Gentle Foaming Face Wash,Skin Laundry,2,0,0,0,0,0,0,0.0,False
+P416341,Crème de la Mer Moisturizer,La Mer,39,7,1,2,1,0,3,0.1794871794871795,True
+P416344,The Cleansing Foam,La Mer,2,0,0,0,0,0,0,0.0,False
+P416552,POWER Recharging Night Pressed Serum,Algenist,6,1,0,0,0,0,1,0.16666666666666666,False
+P416560,Squalane + Antioxidant Makeup Removing Cleansing Oil,Biossance,13,1,1,0,0,0,0,0.07692307692307693,False
+P416561,Squalane + Probiotic Balancing Gel Moisturizer,Biossance,19,4,2,1,1,0,0,0.21052631578947367,False
+P416562,Squalane + Peptide Brightening & De-Puffing Eye Gel,Biossance,15,0,0,0,0,0,0,0.0,False
+P416563,Squalane + Vitamin C Rose Firming Oil,Biossance,19,2,1,0,1,0,0,0.10526315789473684,False
+P416564,100% Sugarcane Squalane Oil,Biossance,17,4,0,0,1,3,0,0.23529411764705882,False
+P416725,The Revitalizing Hydrating Serum,La Mer,2,0,0,0,0,0,0,0.0,False
+P416755,Hyaluronic Marine Oil-Free Moisture Cushion,Dr. Dennis Gross Skincare,2,0,0,0,0,0,0,0.0,False
+P416815,Find Your Balance Oil Control Cleanser,OLEHENRIKSEN,29,1,0,1,0,0,0,0.034482758620689655,False
+P416816,Balancing Force Oil Control Toner,OLEHENRIKSEN,40,1,0,1,0,0,0,0.025,False
+P416824,Fresh Pressed Daily Booster with Pure Vitamin C 10%,CLINIQUE,3,0,0,0,0,0,0,0.0,False
+P416825,FAB Skin Lab Retinol Serum 0.25% Pure Concentrate,First Aid Beauty,4,0,0,0,0,0,0,0.0,False
+P416923,Superfood Hydrate + Firm Peptide Eye Cream,Youth To The People,2,1,1,0,0,0,0,0.5,False
+P417107,The Moisturizing Soft Lotion,La Mer,1,0,0,0,0,0,0,0.0,False
+P417110,The Lifting Eye Serum,La Mer,1,0,0,0,0,0,0,0.0,False
+P417111,The Eye Balm Intense,La Mer,1,0,0,0,0,0,0,0.0,False
+P417115,The Intensive Revitalizing Mask,La Mer,1,0,0,0,0,0,0,0.0,False
+P417118,The Broad Spectrum SPF 50 UV Protecting Fluid,La Mer,2,0,0,0,0,0,0,0.0,False
+P417238,Green Clean Makeup Removing Cleansing Balm,Farmacy,136,5,3,0,0,2,0,0.03676470588235294,True
+P417241,The Renewal Oil,La Mer,2,0,0,0,0,0,0,0.0,False
+P417242,The Lip Balm,La Mer,4,2,0,0,2,0,1,0.5,False
+P417243,The Tonic,La Mer,1,0,0,0,0,0,0,0.0,False
+P417604,Hydra Life Deep Hydration Sorbet Water Essence,Dior,1,0,0,0,0,0,0,0.0,False
+P417625,24/7 Retinol Eye Cream,Dr. Brandt Skincare,1,0,0,0,0,0,0,0.0,False
+P417867,The Silk Cream,Tatcha,4,0,0,0,0,0,0,0.0,False
+P417936,Rose & Hyaluronic Acid Deep Hydration Toner,fresh,25,3,0,0,1,2,0,0.12,False
+P417980,City Skin Age Defense Broad Spectrum SPF 50 PA++++,Murad,10,1,0,1,0,0,0,0.1,False
+P417984,Moisture Surge Hydrating Supercharged Concentrate,CLINIQUE,8,1,1,0,0,0,0,0.125,False
+P418218,The Water Cream Oil-Free Pore Minimizing Moisturizer,Tatcha,84,7,2,0,1,0,6,0.08333333333333333,True
+P418221,Organic Sunless Tan Anti-Aging Face Serum,COOLA,3,0,0,0,0,0,0,0.0,False
+P418346,C.E.O. 15% Vitamin C Brightening Serum,Sunday Riley,28,3,1,0,0,0,2,0.10714285714285714,False
+P418629,C.E.O. Vitamin C Brightening Rich Hydration Moisturizer,Sunday Riley,21,2,0,1,1,0,0,0.09523809523809523,False
+P418872,Pore-Balance Facial Sauna Scrub,OLEHENRIKSEN,17,3,2,1,0,0,0,0.17647058823529413,False
+P419221,Umbra Tinte Physical Daily Defense SPF 30,Drunk Elephant,11,0,0,0,0,0,0,0.0,False
+P419222,Umbra Sheer Physical Daily Defense SPF 30,Drunk Elephant,27,6,0,5,3,0,0,0.2222222222222222,False
+P419223,Shaba Complex Firming Eye Serum,Drunk Elephant,22,2,0,1,1,0,0,0.09090909090909091,False
+P419466,Tan Build Up Remover Mitt,St. Tropez,7,0,0,0,0,0,0,0.0,False
+P419633,ESPADA Blue Light Acne Treatment,FOREO,11,1,0,0,1,0,0,0.09090909090909091,False
+P420143,Clarifying AHA + BHA Mask,Tata Harper,9,1,0,0,1,0,0,0.1111111111111111,False
+P420158,Vitamin C Glow Moisturizer,fresh,8,0,0,0,0,0,0,0.0,False
+P420224,Vinoperfect Brightening Glycolic Essence,Caudalie,22,1,0,0,1,0,0,0.045454545454545456,False
+P420230,Pout Prep Lip Exfoliant,tarte,5,0,0,0,0,0,0,0.0,False
+P420638,ELEVATE Advanced Lift Contouring Cream,Algenist,1,0,0,0,0,0,0,0.0,False
+P420652,Lip Sleeping Mask Intense Hydration with Vitamin C,LANEIGE,512,18,6,3,5,1,3,0.03515625,True
+P420699,Violet-C Radiance Mask,Tatcha,8,2,0,1,0,0,1,0.25,False
+P421235,Double Serum Firming & Smoothing Anti-Aging Concentrate,Clarins,35,2,1,1,0,1,0,0.05714285714285714,False
+P421243,Sugar Hydrating Lip Balm,fresh,33,3,0,1,2,0,0,0.09090909090909091,False
+P421249,The Moisturizing Matte Lotion,La Mer,2,0,0,0,0,0,0,0.0,False
+P421271,Wrinkle Warrior Eye Gel Visible Dark Circle Eraser,Kate Somerville,3,0,0,0,0,0,0,0.0,False
+P421275,Salicylic Acid Acne Healing Dots,Peace Out,328,8,2,0,2,0,4,0.024390243902439025,True
+P421276,ExfoliKate Glow Moisturizer,Kate Somerville,15,2,0,1,1,0,0,0.13333333333333333,False
+P421277,GENIUS Liquid Collagen Serum,Algenist,38,5,0,0,1,5,0,0.13157894736842105,True
+P421432,Rapid Relief Acne Spot Treatment,Murad,35,2,0,0,2,0,0,0.05714285714285714,False
+P421600,Jasmine Green Tea Oil Control Toner,Herbivore,12,2,0,0,2,0,0,0.16666666666666666,False
+P421996,Ultra Facial Moisturizing Cream with Squalane,Kiehl's Since 1851,58,5,3,1,1,0,0,0.08620689655172414,True
+P421997,Calendula Herbal Extract Alcohol Free Toner,Kiehl's Since 1851,8,1,1,0,0,0,0,0.125,False
+P421998,Midnight Recovery Concentrate Moisturizing Face Oil,Kiehl's Since 1851,28,4,2,0,0,2,0,0.14285714285714285,False
+P422000,Creamy Eye Treatment with Avocado,Kiehl's Since 1851,40,4,0,3,1,0,0,0.1,False
+P422002,Rare Earth Deep Pore Minimizing Cleansing Clay Mask,Kiehl's Since 1851,13,1,1,0,0,0,0,0.07692307692307693,False
+P422003,Daily Reviving Concentrate,Kiehl's Since 1851,1,0,0,0,0,0,0,0.0,False
+P422004,Ultra Facial Moisturizer Sunscreen SPF 30,Kiehl's Since 1851,3,0,0,0,0,0,0,0.0,False
+P422005,Ultra Facial Moisturizer,Kiehl's Since 1851,1,0,0,0,0,0,0,0.0,False
+P422007,Ultra Facial Cleanser,Kiehl's Since 1851,13,1,0,0,0,0,1,0.07692307692307693,False
+P422011,Ultra Facial Toner,Kiehl's Since 1851,3,2,1,1,0,0,0,0.6666666666666666,False
+P422012,Ultra Facial Cream Sunscreen SPF 30,Kiehl's Since 1851,4,0,0,0,0,0,0,0.0,False
+P422013,Calendula Deep Clean Foaming Face Wash,Kiehl's Since 1851,7,0,0,0,0,0,0,0.0,False
+P422022,Clearly Corrective Dark Spot Correcting Serum,Kiehl's Since 1851,20,3,0,0,3,0,0,0.15,False
+P42204,Rosebud Salve,Rosebud Perfume Co.,161,13,3,1,2,8,0,0.08074534161490683,True
+P42205,Strawberry Lip Balm,Rosebud Perfume Co.,44,6,0,1,1,4,0,0.13636363636363635,True
+P422248,Rare Earth Deep Pore Daily Cleanser,Kiehl's Since 1851,6,0,0,0,0,0,0,0.0,False
+P422257,Midnight Recovery Botanical Cleansing Oil,Kiehl's Since 1851,5,0,0,0,0,0,0,0.0,False
+P422260,Super Multi-Corrective Cream Sunscreen Broad Spectrum SPF 30,Kiehl's Since 1851,1,0,0,0,0,0,0,0.0,False
+P422430,Hydra Zen Gel-Cream Oil-Free Moisturizer with Salicylic Acid,Lancôme,7,0,0,0,0,0,0,0.0,False
+P422536,Original Skin Matte Moisturizer with Willowherb,Origins,22,4,0,2,2,0,0,0.18181818181818182,False
+P422905,Moisturizing Eye Bomb with Squalane,belif,55,2,0,0,1,1,1,0.03636363636363636,False
+P423123,Daily Superfoliant Exfoliator,Dermalogica,5,2,2,0,0,0,0,0.4,False
+P423125,Ultracalming Serum Concentrate,Dermalogica,3,0,0,0,0,0,0,0.0,False
+P423127,Ultracalming Cleanser,Dermalogica,5,0,0,0,0,0,0,0.0,False
+P423130,MultiVitamin Power Recovery Mask,Dermalogica,5,0,0,0,0,0,0,0.0,False
+P423134,MultiVitamin Power Firm Eye Cream,Dermalogica,2,0,0,0,0,0,0,0.0,False
+P423135,Super Rich Repair Moisturizer,Dermalogica,4,0,0,0,0,0,0,0.0,False
+P423136,Special Cleansing Gel,Dermalogica,7,0,0,0,0,0,0,0.0,False
+P423142,Active Moist Moisturizer,Dermalogica,7,0,0,0,0,0,0,0.0,False
+P423143,Stress Positive Eye Lift Mask,Dermalogica,1,0,0,0,0,0,0,0.0,False
+P423145,Age Reversal Eye Complex,Dermalogica,1,0,0,0,0,0,0,0.0,False
+P423148,Precleanse Cleansing Oil,Dermalogica,9,0,0,0,0,0,0,0.0,False
+P423150,Multi-Active Toner,Dermalogica,3,1,0,0,1,0,0,0.3333333333333333,False
+P423157,Sex Dust   Adaptogens For Fire*,Moon Juice,6,0,0,0,0,0,0,0.0,False
+P423254,Water Drench Hyaluronic Cloud Hydra-Gel Eye Patches,Peter Thomas Roth,12,0,0,0,0,0,0,0.0,False
+P423259,Cicapair Tiger Grass Serum,Dr. Jart+,50,2,0,0,2,0,0,0.04,False
+P423264,One Essential Skin Boosting Super Serum,Dior,3,0,0,0,0,0,0,0.0,False
+P423690,Skin Resurfacing Lactic Acid Cleanser,Dermalogica,1,0,0,0,0,0,0,0.0,False
+P424378,Mini Virgin Marula LuxuryFace Oil,Drunk Elephant,9,0,0,0,0,0,0,0.0,False
+P424948,Auto Correct Brightening + Depuffing Eye Cream for Dark Circles,Sunday Riley,34,3,2,0,0,1,0,0.08823529411764706,False
+P424984,HYDRA MOUSSE Hydrating Self-Tan Mousse,TAN-LUXE,5,1,0,1,0,0,0,0.2,False
+P424985,THE WATER Hydrating Self-Tan Water,TAN-LUXE,1,1,0,1,0,0,0,1.0,False
+P424986,THE BUTTER Illuminating Tanning Butter,TAN-LUXE,6,1,0,1,0,0,0,0.16666666666666666,False
+P424987,SLEEP OIL Rejuvenating Miracle Tanning Oil,TAN-LUXE,1,0,0,0,0,0,0,0.0,False
+P424988,THE FACE Illuminating Self-Tan Drops,TAN-LUXE,3,0,0,0,0,0,0,0.0,False
+P424989,THE BODY Illuminating Self-Tan Drops,TAN-LUXE,4,0,0,0,0,0,0,0.0,False
+P424990,THE GRADUAL Illuminating Gradual Tan Lotion,TAN-LUXE,2,1,1,0,0,0,0,0.5,False
+P426080,Lotus Youth Preserve Rescue Mask,fresh,13,0,0,0,0,0,0,0.0,False
+P426340,The Rice Polish Foaming Enzyme Powder,Tatcha,26,2,0,0,1,1,0,0.07692307692307693,False
+P426707,Hello FAB Coconut Water Cream,First Aid Beauty,17,0,0,0,0,0,0,0.0,False
+P426829,Confidence in a Cleanser Hydrating Facial Cleanser Serum,IT Cosmetics,8,0,0,0,0,0,0,0.0,False
+P426836,Beste No. 9 Jelly Cleanser,Drunk Elephant,61,7,3,0,1,1,2,0.11475409836065574,True
+P427393,Hyaluronic Marine Dew It Right Eye Gel,Dr. Dennis Gross Skincare,6,0,0,0,0,0,0,0.0,False
+P427397,Hydro Biotic Recovery Sleeping Mask,Dr. Brandt Skincare,21,2,0,1,1,0,1,0.09523809523809523,False
+P427404,Ascorbyl Tetraisopalmitate Solution 20% in Vitamin F,The Ordinary,4,0,0,0,0,0,0,0.0,False
+P427405,Matrixyl* 10% + HA,The Ordinary,5,0,0,0,0,0,0,0.0,False
+P427406,Glycolic Acid 7% Exfoliating Toning Solution,The Ordinary,122,5,3,1,1,0,0,0.040983606557377046,True
+P427409,Vitamin C Suspension 30% in Silicone,The Ordinary,8,0,0,0,0,0,0,0.0,False
+P427410,Vitamin C Suspension 23% + HA Spheres 2%,The Ordinary,36,5,1,3,1,0,1,0.1388888888888889,True
+P427411,Azelaic Acid 10% Suspension Brightening Cream,The Ordinary,35,3,1,0,2,0,0,0.08571428571428572,False
+P427412,Alpha Arbutin 2% + HA Hyperpigmentation Serum,The Ordinary,32,0,0,0,0,0,0,0.0,False
+P427413,Lactic Acid 10% + HA 2% Exfoliating Serum,The Ordinary,59,3,0,2,1,0,0,0.05084745762711865,False
+P427414,Natural Moisturizing Factors + HA,The Ordinary,47,3,0,1,2,0,0,0.06382978723404255,False
+P427415,100% Organic Cold-Pressed Rose Hip Seed Oil,The Ordinary,57,9,4,4,1,1,0,0.15789473684210525,True
+P427416,Caffeine 5% + EGCG Depuffing Eye Serum,The Ordinary,115,6,1,0,3,2,0,0.05217391304347826,True
+P427417,Niacinamide 10% + Zinc 1% Oil Control Serum,The Ordinary,308,25,7,6,11,2,1,0.08116883116883117,True
+P427418,Granactive Retinoid* 2% Emulsion,The Ordinary,37,1,0,1,0,0,0,0.02702702702702703,False
+P427419,Hyaluronic Acid 2% + B5 Hydrating Serum,The Ordinary,134,6,3,2,1,1,0,0.04477611940298507,True
+P427420,Multi-Peptide + HA Serum,The Ordinary,46,0,0,0,0,0,0,0.0,False
+P427421,Protini Polypeptide Firming Refillable Moisturizer,Drunk Elephant,153,17,3,2,3,3,9,0.1111111111111111,True
+P427529,Powerful-Strength Vitamin C Serum,Kiehl's Since 1851,8,0,0,0,0,0,0,0.0,False
+P427536,The Deep Cleanse Gentle Exfoliating Cleanser,Tatcha,83,19,1,1,2,15,0,0.2289156626506024,True
+P427638,Nutrient-Charged Water Gel,Murad,19,2,1,0,1,0,0,0.10526315789473684,False
+P428005,NuBODY Skin Toning Device,NuFACE,1,1,0,0,1,0,0,1.0,False
+P428095,Ready Steady Glow Daily AHA Tonic,REN Clean Skincare,38,6,1,2,1,2,0,0.15789473684210525,True
+P428100,Potent-C Vitamin C Power Serum,Peter Thomas Roth,16,3,1,2,0,0,0,0.1875,False
+P428240,Calm Water Gel Moisturizer,Dermalogica,8,0,0,0,0,0,0,0.0,False
+P428250,Oil-Absorbing Pore Treatment Strips,Peace Out,54,3,1,0,2,0,0,0.05555555555555555,False
+P428255,Capture Youth Serum Collection,Dior,4,0,0,0,0,0,0,0.0,False
+P428414,Skin Saviors,Jack Black,1,0,0,0,0,0,0,0.0,False
+P428416,Honey Butter Beeswax Lip Balm,Farmacy,29,4,1,1,2,1,0,0.13793103448275862,False
+P428423,Refreshing Cleansing Sheets,Shiseido,2,1,0,1,0,0,0,0.5,False
+P428636,Mini The Cleansing Foam,La Mer,1,0,0,0,0,0,0,0.0,False
+P428637,Mini The Lifting and Firming Mask,La Mer,2,0,0,0,0,0,0,0.0,False
+P428668,Baggage Claim Eye Masks,Wander Beauty,10,0,0,0,0,0,0,0.0,False
+P428816,Noni Radiant Brightening Eye Oil,KORA Organics,7,2,0,0,1,1,0,0.2857142857142857,False
+P428819,Watermelon Pink Juice Oil-Free Moisturizer,Glow Recipe,24,2,0,0,1,1,0,0.08333333333333333,False
+P429043,LUXE+ Advanced Sonic Dermaplaning + Peach Fuzz Removal,DERMAFLASH,5,0,0,0,0,0,0,0.0,False
+P429242,Clear Sunscreen Stick SPF 50+,Shiseido,20,4,1,3,0,0,0,0.2,False
+P429250,Cicapair  Tiger Grass Camo Drops Color Corrector SPF 35,Dr. Jart+,17,3,1,0,0,2,0,0.17647058823529413,False
+P429504,Extra-Firming & Smoothing Night Moisturizer,Clarins,1,1,0,0,0,0,1,1.0,False
+P429515,C-Tango Vitamin C Eye Cream,Drunk Elephant,49,8,1,0,2,4,2,0.16326530612244897,True
+P429516,Full Spectrum 360° Sun Silk Drops Organic Sunscreen SPF 30,COOLA,12,2,0,0,0,0,2,0.16666666666666666,False
+P429522,Super Fluid Daily UV Defense Sunscreen Broad Spectrum SPF 50+,Kiehl's Since 1851,3,0,0,0,0,0,0,0.0,False
+P429526,Multi-Vitamin Infusion Oil,Murad,3,0,0,0,0,0,0,0.0,False
+P429529,Sheet Masks,Dr. Jart+,13,0,0,0,0,0,0,0.0,False
+P429538,Lotus Youth Preseve Rescue Mask Mini,fresh,3,0,0,0,0,0,0,0.0,False
+P429637,The Moisturizing Cool Gel Cream,La Mer,3,1,0,0,1,0,0,0.3333333333333333,False
+P429659,Squalane + Hyaluronic Toning Mist,Biossance,3,1,0,0,0,1,0,0.3333333333333333,False
+P429661,pores no more Mattifying Hydrator Pore Minimizing Gel,Dr. Brandt Skincare,1,0,0,0,0,0,0,0.0,False
+P429662,pores no more Vacuum Cleaner Pore Purifying Mask,Dr. Brandt Skincare,22,7,0,7,0,0,0,0.3181818181818182,False
+P429676,Hydra Life Cooling Hydration Sorbet Eye Gel,Dior,4,0,0,0,0,0,0,0.0,False
+P429683,Self Tan Purity Bronzing Water Mousse,St. Tropez,2,0,0,0,0,0,0,0.0,False
+P429952,Jet Lag Mask,Summer Fridays,129,10,4,2,4,0,1,0.07751937984496124,True
+P429953,Glow Stick Sunscreen SPF 50 PA++++,Supergoop!,13,1,0,1,0,0,0,0.07692307692307693,False
+P429954,Clarifying Blemish & Oil Control Cleanser,Tata Harper,7,1,1,1,0,0,0,0.14285714285714285,False
+P430146,Superberry Hydrate + Glow Dream Oil,Youth To The People,27,1,1,0,0,0,0,0.037037037037037035,False
+P430337,C-Rush Vitamin C Gel Moisturizer,OLEHENRIKSEN,16,3,1,2,0,0,0,0.1875,False
+P430338,Extra-Firming & Smoothing Day Moisturizer with SPF 15,Clarins,1,0,0,0,0,0,0,0.0,False
+P430812,Max Mineral Tinted Sunscreen Broad Spectrum SPF 45,Peter Thomas Roth,3,0,0,0,0,0,0,0.0,False
+P430813,Advanced Génifique Hydrogel Melting Mask,Lancôme,3,0,0,0,0,0,0,0.0,False
+P430818,SEA Mermaid Skin Hyaluronic H2O Serum,tarte,3,2,1,0,1,0,0,0.6666666666666666,False
+P430903,Watermelon Brightening Serum,MILK MAKEUP,3,0,0,0,0,0,0,0.0,False
+P431180,Self Tanning Bronzing Face Drops,Isle of Paradise,62,8,0,4,3,0,1,0.12903225806451613,True
+P431181,Self-Tanning Water,Isle of Paradise,15,0,0,0,0,0,0,0.0,False
+P431187,Clean Bee Ultra Gentle Facial Cleanser,Farmacy,10,1,1,0,0,0,0,0.1,False
+P431416,The Replenishing Oil Exfoliator,La Mer,2,0,0,0,0,0,0,0.0,False
+P431733,Epidermal Re-Texturizing Micro-Dermabrasion,Kiehl's Since 1851,5,1,1,0,0,0,0,0.2,False
+P431840,Coconut Milk Bath Soak,Herbivore,4,0,0,0,0,0,0,0.0,False
+P431847,Glow Sweet Glow - Skin Hydration Vegan Gummies with Hyaluronic Acid & Vitamin C + E,HUM Nutrition,4,0,0,0,0,0,0,0.0,False
+P431848,Cold Plunge Pore Mask,OLEHENRIKSEN,18,0,0,0,0,0,0,0.0,False
+P432045,GENIUS Liquid Collagen Lip Treatment,Algenist,25,0,0,0,0,0,0,0.0,False
+P432048,Resurfacing AHA + BHA Serum,Tata Harper,3,0,0,0,0,0,0,0.0,False
+P432049,SuperYou Daily Stress Management,Moon Juice,33,3,0,0,3,0,0,0.09090909090909091,False
+P432239,Buttermask Intense Repair Lip Treatment,Kiehl's Since 1851,10,2,0,0,0,0,2,0.2,False
+P432241,Dramatically Different Hydrating Jelly,CLINIQUE,7,0,0,0,0,0,0,0.0,False
+P432242,Blackhead Solutions 7 Day Deep Pore Cleanse & Face Scrub,CLINIQUE,13,1,1,0,0,0,0,0.07692307692307693,False
+P432243,Blackhead Solutions Self-heating Blackhead Extractor,CLINIQUE,5,0,0,0,0,0,0,0.0,False
+P432262,Self Tan Purity Bronzing Water Face Mist,St. Tropez,3,0,0,0,0,0,0,0.0,False
+P432421,SUPERMASK - The Charcoal Mask,SEPHORA COLLECTION,2,1,0,0,1,0,0,0.5,False
+P432668,D-Bronzi Anti-Pollution Bronzing Drops with Peptides,Drunk Elephant,41,1,0,0,0,0,1,0.024390243902439025,False
+P432818,Clean Smart Facial Cleansing Device,PMD,1,1,0,0,0,0,1,1.0,False
+P432823,Gua Sha Facial Lifting Tool,Mount Lai,8,0,0,0,0,0,0,0.0,False
+P432824,De-Puffing Jade Facial Roller,Mount Lai,3,0,0,0,0,0,0,0.0,False
+P432829,Adaptogen Deep Moisturizing Cream with Ashwagandha + Reishi,Youth To The People,46,1,0,1,0,0,0,0.021739130434782608,False
+P432831,Plump Jelly Hyaluronic Serum,Moon Juice,2,1,0,0,0,0,1,0.5,False
+P433143,Outsmart Acne Clarifying Treatment,Murad,12,2,1,0,1,0,0,0.16666666666666666,False
+P433155,Prep It Self-Tan Priming Spray,Isle of Paradise,2,0,0,0,0,0,0,0.0,False
+P433435,CC+ Cream Oil-Free Matte with SPF 40,IT Cosmetics,15,0,0,0,0,0,0,0.0,False
+P433443,Aqua Bomb Sleeping Mask,belif,22,0,0,0,0,0,0,0.0,False
+P433444,Clear Improvement Charcoal Honey Mask to Purify and Nourish,Origins,8,1,0,1,0,0,0,0.125,False
+P433453,LUNA fofo,FOREO,4,1,1,0,0,0,0,0.25,False
+P433456,Potent-C Vitamin C Power Eye Cream,Peter Thomas Roth,7,1,0,0,1,0,0,0.14285714285714285,False
+P433457,Potent-C Vitamin C Targeted Spot Brightener,Peter Thomas Roth,4,0,0,0,0,0,0,0.0,False
+P433468,EradiKate Salicylic Acid Acne Treatment,Kate Somerville,4,0,0,0,0,0,0,0.0,False
+P433519,Refillable Magic Night Moisturizer with Retinol,Charlotte Tilbury,3,2,0,2,0,0,0,0.6666666666666666,False
+P433520,Magic Cream Moisturizer with Hyaluronic Acid,Charlotte Tilbury,44,3,1,1,0,0,1,0.06818181818181818,False
+P433521,Charlotte’s Magic Eye Cream with Retinol,Charlotte Tilbury,14,2,0,1,1,0,0,0.14285714285714285,False
+P433522,Goddess Clay Mask,Charlotte Tilbury,1,0,0,0,0,0,0,0.0,False
+P433617,Deep Cleansing Foam,Shiseido,2,0,0,0,0,0,0,0.0,False
+P433618,Clarifying Cleansing Foam,Shiseido,1,0,0,0,0,0,0,0.0,False
+P433619,Extra Rich Cleansing Milk,Shiseido,2,0,0,0,0,0,0,0.0,False
+P433621,Treatment Softener Enriched,Shiseido,1,0,0,0,0,0,0,0.0,False
+P433627,Turmeric BHA Pore & Brightening Treatment Mask,KORA Organics,4,0,0,0,0,0,0,0.0,False
+P433884,Dermask Ultra Jet Peeling Solution,Dr. Jart+,1,0,0,0,0,0,0,0.0,False
+P433887,Squalane + Omega Repair Deep Hydration Moisturizer,Biossance,76,18,1,12,2,0,3,0.23684210526315788,True
+P433971,Skin Warrior Moisture Rescue Cream,Naturally Serious,2,1,0,1,0,0,0,0.5,False
+P433973,Get Even Cold-Pressed Peel Pads,Naturally Serious,2,0,0,0,0,0,0,0.0,False
+P433974,Supercharge Anti-Oxidant Moisture Serum,Naturally Serious,3,1,0,0,0,1,0,0.3333333333333333,False
+P433975,Zero Baggage Anti-Dark Circle Eye Cream,Naturally Serious,4,0,0,0,0,0,0,0.0,False
+P434336,Mini Noni Glow Face Oil,KORA Organics,24,3,1,1,1,0,0,0.125,False
+P434340,De-Puffing Rose Quartz Facial Roller,Mount Lai,1,0,0,0,0,0,0,0.0,False
+P434360,High-Potency Night-a-Mins Resurfacing Cream with Fruit-Derived AHAs,Origins,25,2,0,2,1,0,0,0.08,False
+P434361,High-Potency Night-A-Mins Oil-Free Resurfacing Cream with Fruit Derived AHAs,Origins,8,1,0,0,1,0,0,0.125,False
+P434545,Glow Cycle Retin-ALT Power Serum,OLEHENRIKSEN,16,3,1,2,0,0,0,0.1875,False
+P434546,Goodnight Glow Bakuchiol Sleeping Crème,OLEHENRIKSEN,9,0,0,0,0,0,0,0.0,False
+P434548,Honeymoon Glow AHA Resurfacing Night Serum,Farmacy,52,5,2,2,1,0,0,0.09615384615384616,True
+P434550,Revitalixir Recovery Serum,Murad,4,0,0,0,0,0,0,0.0,False
+P435209,Radiance Resurfacing Foam,Dr. Brandt Skincare,3,0,0,0,0,0,0,0.0,False
+P435386,Mini Watermelon Pink Juice Oil-Free Moisturizer,Glow Recipe,9,2,1,0,1,0,0,0.2222222222222222,False
+P435800,Acid Potion AHA + BHA Resurfacing Exfoliator,Moon Juice,11,0,0,0,0,0,0,0.0,False
+P435801,Aqua Bomb Mist,belif,2,1,0,0,0,0,1,0.5,False
+P435975,Mini Charlotte's Magic Cream,Charlotte Tilbury,2,0,0,0,0,0,0,0.0,False
+P436094,Evercalm Overnight Recovery Balm,REN Clean Skincare,30,0,0,0,0,0,0,0.0,False
+P436353,Mini Rose & Hyaluronic Acid Deep Hydration Toner,fresh,5,0,0,0,0,0,0,0.0,False
+P436359,Blueberry Bounce Gentle Cleanser,Glow Recipe,10,0,0,0,0,0,0,0.0,False
+P436365,+Retinol Vita C Power Serum,Kate Somerville,4,0,0,0,0,0,0,0.0,False
+P436378,Dermatologist Solutions Centella Sensitive Cica-Cream,Kiehl's Since 1851,1,0,0,0,0,0,0,0.0,False
+P436387,Overtime Mask,Summer Fridays,13,0,0,0,0,0,0,0.0,False
+P436891,Jade De-Puffing Face Roller,Herbivore,6,0,0,0,0,0,0,0.0,False
+P437960,Baggage Claim Rose Gold Eye Masks,Wander Beauty,2,0,0,0,0,0,0,0.0,False
+P437981,Emerald Hemp Seed Deep Moisture Glow Oil,Herbivore,10,1,1,0,0,0,0,0.1,False
+P438617,All Day Hyaluronic Acid Hydrator Moisturizer,SEPHORA COLLECTION,6,0,0,0,0,0,0,0.0,False
+P438618,Clean Skin Gel Cleanser with Prebiotics,SEPHORA COLLECTION,7,0,0,0,0,0,0,0.0,False
+P438619,Brightening Eye Cream with Caffeine and Hyaluronic Acid,SEPHORA COLLECTION,7,0,0,0,0,0,0,0.0,False
+P438620,Nourishing Moisturizer with Prebiotics,SEPHORA COLLECTION,3,0,0,0,0,0,0,0.0,False
+P438635,The Pout Sparkling Rosé Hyaluronic Acid Collagen Plumping Lip Serum,BeautyBio,2,0,0,0,0,0,0,0.0,False
+P438637,Bright Eyes Collagen-Infused Brightening Colloidal Silver Eye Masks,BeautyBio,3,0,0,0,0,0,0,0.0,False
+P438643,The Balance pH Balancing Gel Cleanser,BeautyBio,2,1,0,0,0,1,0,0.5,False
+P438648,The Quench Quadralipid Rapid Recovery Facial Moisturizer,BeautyBio,1,0,0,0,0,0,0,0.0,False
+P439055,GENIUS Sleeping Collagen Moisturizer,Algenist,16,1,0,1,0,0,0,0.0625,False
+P439057,Confidence in a Gel Lotion,IT Cosmetics,3,1,0,0,1,0,0,0.3333333333333333,False
+P439058,Violet-C Brightening Serum 20% Vitamin C + 10% AHA,Tatcha,22,2,0,1,1,0,0,0.09090909090909091,False
+P439061,Glow2OH Dark Spot Toner,OLEHENRIKSEN,71,1,1,0,0,0,0,0.014084507042253521,False
+P439626,Black Tea Firming Eye Serum,fresh,1,0,0,0,0,0,0,0.0,False
+P439643,Clinique iD Custom-Blend Hydrator Collection,CLINIQUE,8,0,0,0,0,0,0,0.0,False
+P439672,Rose Quartz Facial Roller,SEPHORA COLLECTION,3,0,0,0,0,0,0,0.0,False
+P439926,A-Passioni Retinol Cream,Drunk Elephant,66,5,1,1,1,2,0,0.07575757575757576,True
+P439928,Superscreen Daily Moisturizer Sunscreen SPF 40 PA+++,Supergoop!,14,3,0,2,1,0,0,0.21428571428571427,False
+P440072,Noni Glow Overnight Plumping Hydration Mask,KORA Organics,2,0,0,0,0,0,0,0.0,False
+P440075,A+ High-Dose Retinol Serum,Sunday Riley,8,0,0,0,0,0,0,0.0,False
+P440302,needles no more Neck Sculpting Cream,Dr. Brandt Skincare,1,0,0,0,0,0,0,0.0,False
+P440305,Goat Milk Moisturizing Cleanser,Kate Somerville,2,0,0,0,0,0,0,0.0,False
+P440306,SEA Mini Drink of H2O Hydrating Boost Moisturizer,tarte,1,0,0,0,0,0,0,0.0,False
+P440307,Superberry Hydrate + Glow Dream Night Mask with Vitamin C,Youth To The People,48,1,1,0,0,0,0,0.020833333333333332,False
+P440309,Amethyst Roller,Mount Lai,2,0,0,0,0,0,0,0.0,False
+P440312,Lotus Anti-Aging Night Moisturizer,fresh,17,2,0,0,2,0,0,0.11764705882352941,False
+P440317,Potent-C Vitamin C Bright & Plump Moisturizer,Peter Thomas Roth,1,0,0,0,0,0,0,0.0,False
+P440482,"Facial Spray with Aloe, Herbs and Rosewater",Mario Badescu,1,0,0,0,0,0,0,0.0,False
+P440483,"Facial Spray with Aloe, Cucumber and Green Tea",Mario Badescu,4,0,0,0,0,0,0,0.0,False
+P440484,"Facial Spray with Aloe, Chamomile and Lavender",Mario Badescu,2,0,0,0,0,0,0,0.0,False
+P440486,Glycolic Acid Toner,Mario Badescu,4,0,0,0,0,0,0,0.0,False
+P440489,Glycolic Foaming Cleanser,Mario Badescu,1,0,0,0,0,0,0,0.0,False
+P440490,Acne Facial Cleanser,Mario Badescu,5,1,0,1,0,0,0,0.2,False
+P440491,Botanical Exfoliating Scrub,Mario Badescu,1,0,0,0,0,0,0,0.0,False
+P440494,Vitamin C Serum,Mario Badescu,1,0,0,0,0,0,0,0.0,False
+P440496,Buffering Lotion,Mario Badescu,4,1,1,0,1,0,0,0.25,False
+P440498,Drying Lotion,Mario Badescu,24,1,0,1,0,0,0,0.041666666666666664,False
+P440499,Silver Powder,Mario Badescu,3,1,0,0,1,0,0,0.3333333333333333,False
+P440501,Seaweed Night Cream,Mario Badescu,1,0,0,0,0,0,0,0.0,False
+P440502,Hyaluronic Eye Cream,Mario Badescu,1,0,0,0,0,0,0,0.0,False
+P440503,Lip Balm,Mario Badescu,7,0,0,0,0,0,0,0.0,False
+P440504,R + R Mask,Summer Fridays,5,0,0,0,0,0,0,0.0,False
+P440923,Capture Youth Age-Delay Advanced Eye Treatment,Dior,1,0,0,0,0,0,0,0.0,False
+P440925,Drink Up Intensive Overnight Hydrating Mask with Avocado & Swiss Glacier Water,Origins,50,4,2,1,1,0,0,0.08,False
+P440926,Mini Drink Up Intensive Overnight Hydrating Mask with Avocado & Swiss Glacier Water,Origins,7,0,0,0,0,0,0,0.0,False
+P440929,Mini Original Skin Retexturizing Mask with Rose Clay,Origins,1,0,0,0,0,0,0,0.0,False
+P440933,Mini Clear Improvement Active Charcoal Mask to Clear Pore,Origins,4,0,0,0,0,0,0,0.0,False
+P440934,The Silk Canvas Protective Primer Mini,Tatcha,11,2,0,1,1,0,0,0.18181818181818182,False
+P440937,Cannabis Sativa Seed Oil Herbal Concentrate (Hemp-Derived),Kiehl's Since 1851,14,0,0,0,0,0,0,0.0,False
+P440949,Liquid Gold Exfoliating Treatment with Glycolic acid,Alpha-H,20,2,0,1,0,0,1,0.1,False
+P440981,Age Adapting CBD Serum,Flora + Bast,5,1,0,1,0,0,0,0.2,False
+P441101,The Dewy Skin Cream Plumping & Hydrating Moisturizer,Tatcha,58,3,1,1,0,0,1,0.05172413793103448,False
+P441220,Ultra Repair Oat & Hemp Seed Dry Oil,First Aid Beauty,13,0,0,0,0,0,0,0.0,False
+P441323,Mini Blueberry Bounce Gentle Cleanser,Glow Recipe,5,2,0,0,1,2,0,0.4,False
+P442003,Sugar Mint Rush Freshening Lip Treatment,fresh,8,0,0,0,0,0,0,0.0,False
+P442267,Sunless Tan Express Sculpting Mousse,COOLA,1,0,0,0,0,0,0,0.0,False
+P442535,Glow Peel Pads,SEPHORA COLLECTION,13,2,1,0,1,0,0,0.15384615384615385,False
+P442540,Vitamin A Serum with 0.5% Retinol,Alpha-H,1,0,0,0,0,0,0,0.0,False
+P442546,Balancing Cleanser,Alpha-H,1,0,0,0,0,0,0,0.0,False
+P442563,AHA 30% + BHA 2% Exfoliating Peeling Solution,The Ordinary,184,12,7,2,5,0,0,0.06521739130434782,True
+P442564,Emerald CBD + Adaptogens Deep Moisture Glow Oil,Herbivore,19,1,0,0,0,0,1,0.05263157894736842,False
+P442566,Slaai  Makeup-Melting Butter Cleanser,Drunk Elephant,27,1,0,1,0,0,0,0.037037037037037035,False
+P442589,Instant Masks,SEPHORA COLLECTION,9,1,0,1,0,0,0,0.1111111111111111,False
+P442594,Ultra Glow Serum: Glow + Strengthen Vitamin C Serum,SEPHORA COLLECTION,12,1,0,0,1,0,0,0.08333333333333333,False
+P442713,FAB Skin Lab Retinol Eye Cream with Triple Hyaluronic Acid,First Aid Beauty,5,0,0,0,0,0,0,0.0,False
+P442734,Immortelle Reset Overnight Reset Oil-In Serum,L'Occitane,2,0,0,0,0,0,0,0.0,False
+P442741,Peptide 21 Wrinkle Resist Serum,Peter Thomas Roth,4,1,0,0,1,0,0,0.25,False
+P442742,Peptide 21 Amino Acid Exfoliating Peel Pads,Peter Thomas Roth,5,0,0,0,0,0,0,0.0,False
+P442743,Peptide 21 Wrinkle Resist Moisturizer,Peter Thomas Roth,9,0,0,0,0,0,0,0.0,False
+P442744,Watermelon Glow Ultra-Fine Mist,Glow Recipe,8,2,1,0,1,0,0,0.25,False
+P442748,Hydrating Floral Mask,Tata Harper,1,1,0,1,0,0,0,1.0,False
+P442752,"""Buffet"" + Copper Peptides 1%",The Ordinary,9,3,1,1,1,0,0,0.3333333333333333,False
+P442753,Argireline Solution 10%,The Ordinary,7,3,0,0,3,0,0,0.42857142857142855,False
+P442754,Ascorbic Acid 8% + Alpha Arbutin 2%,The Ordinary,13,1,0,1,0,0,0,0.07692307692307693,False
+P442755,Resveratrol 3% + Ferulic Acid 3%,The Ordinary,5,0,0,0,0,0,0,0.0,False
+P442756,Ascorbyl Glucoside Solution 12%,The Ordinary,3,1,1,0,0,0,0,0.3333333333333333,False
+P442757,"""B"" Oil",The Ordinary,8,2,0,2,0,0,0,0.25,False
+P442758,Mandelic Acid 10% + HA,The Ordinary,16,2,1,1,0,0,0,0.125,False
+P442759,Amino Acids + B5,The Ordinary,15,0,0,0,0,0,0,0.0,False
+P442761,C.E.O Glow Vitamin C + Turmeric Face Oil,Sunday Riley,17,2,0,1,2,0,0,0.11764705882352941,False
+P442830,100% Plant-Derived Squalane,The Ordinary,26,1,0,0,1,0,0,0.038461538461538464,False
+P442833,EUK 134 0.1%,The Ordinary,6,0,0,0,0,0,0,0.0,False
+P442836,Barrier+ Foaming Oil Hydrating Cleanser,Skinfix,19,1,1,0,0,0,0,0.05263157894736842,False
+P442837,Barrier+ Triple Lipid-Hyaluronate Serum,Skinfix,8,1,0,0,1,0,0,0.125,False
+P442838,Barrier+ Triple Lipid-Boost 360° Brightening Eye Cream,Skinfix,17,2,0,0,1,1,0,0.11764705882352941,False
+P442839,Barrier+ Triple Lipid-Peptide Lotion Moisturizer,Skinfix,10,2,0,1,1,0,0,0.2,False
+P442840,Barrier+ Triple Lipid-Peptide Face Cream,Skinfix,67,12,2,2,1,5,3,0.1791044776119403,True
+P442841,Barrier+ Lip Repair Balm,Skinfix,2,0,0,0,0,0,0,0.0,False
+P442843,Eczema+ Dermatitis Face Balm,Skinfix,39,2,1,0,1,0,0,0.05128205128205128,False
+P442850,Redness Recovery+ Antioxidant Redness Treatment Overnight Mask,Skinfix,4,1,0,0,1,0,0,0.25,False
+P442853,Focuspot Blemish Micro Tip Patch,Dr. Jart+,3,0,0,0,0,0,0,0.0,False
+P442854,Focuspot Dark Spot Micro Tip Patch,Dr. Jart+,1,0,0,0,0,0,0,0.0,False
+P442857,Focuspot Micro Tip Patches,Dr. Jart+,23,3,0,0,1,1,2,0.13043478260869565,False
+P442858,Rose Deep Hydration Sleeping Mask,fresh,16,0,0,0,0,0,0,0.0,False
+P442859,ALIVE Prebiotic Balancing Mask,Algenist,1,0,0,0,0,0,0,0.0,False
+P442867,Kx Active Concentrates Bio-Mimicking Peptides Serum,Kate Somerville,7,1,0,0,1,0,0,0.14285714285714285,False
+P442871,Beta Hydroxy Acid (BHA) Blemish + Blackhead Serum,The INKEY List,20,1,0,0,1,0,0,0.05,False
+P442989,Youth or Dare Multi-Acid & C-Serum,tarte,4,0,0,0,0,0,0,0.0,False
+P442990,Clean Screen Mineral SPF 30 Mattifying Face Sunscreen,REN Clean Skincare,9,1,0,1,1,0,0,0.1111111111111111,False
+P443349,Skin Squad Pre + ProbioticSupplement for Acne-Prone Skin,HUM Nutrition,11,0,0,0,0,0,0,0.0,False
+P443352,Mini Daily Microfoliant Exfoliator,Dermalogica,71,8,3,2,2,1,0,0.11267605633802817,True
+P443358,Intensive Moisture Balance Moisturizer,Dermalogica,2,0,0,0,0,0,0,0.0,False
+P443359,Skin Smoothing Cream Moisturizer,Dermalogica,6,0,0,0,0,0,0,0.0,False
+P443366,Prisma Protect SPF 30 Moisturizer,Dermalogica,1,0,0,0,0,0,0,0.0,False
+P443369,Sound Sleep Cocoon Night Gel-Cream,Dermalogica,2,0,0,0,0,0,0,0.0,False
+P443370,BioLumin-C Vitamin C Serum,Dermalogica,5,1,0,1,0,0,0,0.2,False
+P443383,Moisture Surge Eye 96-Hour Hydro-Filler Concentrate,CLINIQUE,2,1,0,0,1,0,0,0.5,False
+P443563,Lip Glowy Balm,LANEIGE,44,4,0,2,0,0,2,0.09090909090909091,False
+P443829,"Glow Clear, Color Correcting Self-Tanning Mousse",Isle of Paradise,4,0,0,0,0,0,0,0.0,False
+P443830,Polyglutamic Acid Hydrating Serum,The INKEY List,21,1,0,1,0,0,0,0.047619047619047616,False
+P443833,Salicylic Acid Acne + Pore Cleanser,The INKEY List,42,3,3,0,0,0,0,0.07142857142857142,False
+P443834,Rosehip Nourishing Night Oil,The INKEY List,4,1,0,0,0,1,0,0.25,False
+P443837,Kaolin Mask,The INKEY List,9,0,0,0,0,0,0,0.0,False
+P443838,Glycolic Acid Exfoliating Toner,The INKEY List,11,1,0,0,0,1,0,0.09090909090909091,False
+P443839,Squalane Oil,The INKEY List,8,2,0,1,0,1,0,0.25,False
+P443840,Caffeine Eye Cream,The INKEY List,49,1,0,0,1,0,0,0.02040816326530612,False
+P443841,Vitamin C Brightening Cream,The INKEY List,4,1,1,0,0,0,0,0.25,False
+P443842,Retinol Anti-Aging Serum,The INKEY List,34,3,1,1,1,0,0,0.08823529411764706,False
+P443843,Q10 Antioxidant Serum,The INKEY List,14,2,0,0,0,2,0,0.14285714285714285,False
+P443845,Hyaluronic Acid Hydrating Serum,The INKEY List,43,3,0,1,1,1,0,0.06976744186046512,False
+P443846,Collagen Booster Firming Peptide Serum,The INKEY List,7,1,0,0,1,0,0,0.14285714285714285,False
+P444013,Crystal Facial Roller Set,SEPHORA COLLECTION,1,0,0,0,0,0,0,0.0,False
+P444057,Aqua Bomb Jelly Cleanser,belif,17,2,1,1,0,0,0,0.11764705882352941,False
+P444216,After-Dark Natural Peptide Sleeping Cream,Naturally Serious,4,0,0,0,0,0,0,0.0,False
+P444222,Luxury Beauty Serum Calming Treatment,Saint Jane Beauty,6,0,0,0,0,0,0,0.0,False
+P444225,Clean Biotic pH-balanced yogurt cleanser with chlorophyll,Dr. Brandt Skincare,5,1,1,0,0,0,0,0.2,False
+P444226,Honey Grail Ultra-Hydrating Face Oil,Farmacy,8,0,0,0,0,0,0,0.0,False
+P444614,Express Ultra Dark Mousse,Isle of Paradise,2,0,0,0,0,0,0,0.0,False
+P444718,Squalane Cleanser,The Ordinary,20,2,0,1,0,0,1,0.1,False
+P444964,The Lip Volumizer,La Mer,1,0,0,0,0,0,0,0.0,False
+P444967,"Mini Facial Spray with Aloe, Herbs and Rosewater",Mario Badescu,3,0,0,0,0,0,0,0.0,False
+P444968,"Mini Facial Spray with Aloe, Cucumber and Green Tea",Mario Badescu,1,0,0,0,0,0,0,0.0,False
+P444970,Replenishing Multi-Acid Peel,Murad,6,0,0,0,0,0,0,0.0,False
+P444980,Adaptogen Soothe + Hydrate Activated Mist with Peptides,Youth To The People,4,0,0,0,0,0,0,0.0,False
+P445726,Firming Night Cream with Peptides,SEPHORA COLLECTION,1,1,0,1,0,0,0,1.0,False
+P445827,Sugar Strawberry Exfoliating Face Wash,fresh,7,0,0,0,0,0,0,0.0,False
+P445832,Acne Clearing Skin Wash Cleanser,Dermalogica,4,1,0,0,1,0,0,0.25,False
+P445833,AGE Bright Clearing Serum,Dermalogica,6,0,0,0,0,0,0,0.0,False
+P446419,Noni Bright 12% Vitamin C Serum,KORA Organics,5,2,1,0,1,0,0,0.4,False
+P446421,Clear Improvement Pore Clearing Moisturizer with Salicylic Acid,Origins,19,5,2,2,1,0,0,0.2631578947368421,False
+P446422,Avocado Nourishing Hydration Mask,Kiehl's Since 1851,3,1,0,1,0,0,0,0.3333333333333333,False
+P446423,InvisiScar Post-Acne Resurfacing Treatment,Murad,15,2,1,0,0,0,1,0.13333333333333333,False
+P446518,Soothing Face Cleanser Oil,Bobbi Brown,6,1,0,0,0,1,0,0.16666666666666666,False
+P446612,Instant Magic Facial Dry Sheet Mask,Charlotte Tilbury,1,0,0,0,0,0,0,0.0,False
+P446638,Power Cleanse Duo,Dermalogica,1,0,0,0,0,0,0,0.0,False
+P446641,Argan Bright Skin Vitamin C Serum,Josie Maran,6,1,0,1,0,0,0,0.16666666666666666,False
+P446822,Hemp Mousse Mask - Anti-Blemish,SEPHORA COLLECTION,1,0,0,0,0,0,0,0.0,False
+P446908,Advanced Night Repair Treatment Intense Reset Concentrate,Estée Lauder,1,0,0,0,0,0,0,0.0,False
+P446909,Zincscreen 100% Mineral Sunscreen Lotion SPF 40 PA+++,Supergoop!,4,0,0,0,0,0,0,0.0,False
+P446916,Eczema+ Care Kit,Skinfix,6,1,0,0,1,0,0,0.16666666666666666,False
+P446930,Cream Skin Toner & Moisturizer,LANEIGE,37,3,1,1,0,1,0,0.08108108108108109,False
+P446934,Oil and Pore Control Mattifier Broad Spectrum SPF 45 PA++++,Murad,5,0,0,0,0,0,0,0.0,False
+P446938,Lala Retro Whipped Refillable Moisturizer with Ceramides,Drunk Elephant,71,8,1,0,3,3,1,0.11267605633802817,True
+P446942,Niacinamide Oil Control Serum,The INKEY List,41,7,4,1,1,2,0,0.17073170731707318,True
+P447200,Baba Bomb Moisturizer,tarte,4,1,0,0,0,1,0,0.25,False
+P447210,Squalane + Marine Algae Firming & Lifting Eye Cream,Biossance,12,1,0,0,1,0,0,0.08333333333333333,False
+P447212,Hyaluronic Serum,Dr. Barbara Sturm,15,2,0,0,0,1,1,0.13333333333333333,False
+P447213,4.5% Retinol Serum,SOBEL SKIN Rx,6,1,0,0,1,0,0,0.16666666666666666,False
+P447504,AA (Alguronic Acid) Barrier Serum,Algenist,3,0,0,0,0,0,0,0.0,False
+P447592,Alpha Beta Pore Perfecting & Refining Serum,Dr. Dennis Gross Skincare,53,0,0,0,0,0,0,0.0,False
+P447596,100% Organic Cold-Pressed Moroccan Argan Oil,The Ordinary,14,1,0,0,0,1,0,0.07142857142857142,False
+P447597,100% Organic Virgin Chia Seed Oil,The Ordinary,2,0,0,0,0,0,0,0.0,False
+P447603,Ultra Repair Wild Oat Hydrating Toner,First Aid Beauty,11,1,1,0,0,0,0,0.09090909090909091,False
+P447773,PITERA First Experience Kit,SK-II,3,0,0,0,0,0,0,0.0,False
+P447778,Bakuchiol Retinol Alternative Moisturizer,The INKEY List,11,2,0,0,1,1,0,0.18181818181818182,False
+P447780,The Silk Peony Melting Eye Cream,Tatcha,20,3,1,0,0,1,1,0.15,False
+P447781,Face Cream,Dr. Barbara Sturm,12,4,2,0,1,0,1,0.3333333333333333,False
+P447782,Glow Drops,Dr. Barbara Sturm,12,0,0,0,0,0,0,0.0,False
+P447783,Cleanser,Dr. Barbara Sturm,2,0,0,0,0,0,0,0.0,False
+P447785,Eye Cream,Dr. Barbara Sturm,7,0,0,0,0,0,0,0.0,False
+P447787,Super Anti-Aging Serum,Dr. Barbara Sturm,2,1,0,0,0,1,0,0.5,False
+P447789,Sun Drops SPF 50,Dr. Barbara Sturm,1,0,0,0,0,0,0,0.0,False
+P447791,Avocado Fine Line Eye Cream with Retinol,Glow Recipe,39,5,1,0,2,2,0,0.1282051282051282,True
+P448181,DERMAPORE Ultrasonic Pore Extractor & Serum Infuser,DERMAFLASH,10,1,0,0,1,0,0,0.1,False
+P448184,Cicapair Tiger Grass Calming Mist,Dr. Jart+,4,0,0,0,0,0,0,0.0,False
+P448185,Cicapair Tiger Grass Calming Gel Cream,Dr. Jart+,5,0,0,0,0,0,0,0.0,False
+P448192,Mini Sugar Strawberry Exfoliating Face Wash,fresh,1,0,0,0,0,0,0,0.0,False
+P448200,Benefiance Wrinkle Smoothing Cream,Shiseido,1,0,0,0,0,0,0,0.0,False
+P448201,Benefiance Wrinkle Smoothing Day Cream SPF 23,Shiseido,1,0,0,0,0,0,0,0.0,False
+P448202,Benefiance Wrinkle Smoothing Cream Enriched,Shiseido,9,2,0,0,1,0,1,0.2222222222222222,False
+P448203,Benefiance Wrinkle Smoothing Eye Cream,Shiseido,16,2,0,1,0,1,0,0.125,False
+P448207,PHAT Glow Facial Mask,OLEHENRIKSEN,20,1,1,0,0,0,0,0.05,False
+P448530,Salicylic Acid 2% Masque,The Ordinary,30,2,2,0,0,0,0,0.06666666666666667,False
+P448537,Alpha Arbutin Brightening Serum,The INKEY List,3,0,0,0,0,0,0,0.0,False
+P448542,Clarifying Mask,Dr. Barbara Sturm,1,0,0,0,0,0,0,0.0,False
+P448549,Brightening Serum,Dr. Barbara Sturm,2,0,0,0,0,0,0,0.0,False
+P448563,Clinique Smart Clinical MD Multi-Dimensional Age Transformer Revolumize,CLINIQUE,3,0,0,0,0,0,0,0.0,False
+P448710,pores no more Pore Purifying Cleanser,Dr. Brandt Skincare,4,1,0,1,0,0,0,0.25,False
+P448711,Face Mask,Dr. Barbara Sturm,1,0,0,0,0,0,0,0.0,False
+P448719,PRO Strength Lactic Pore Treatment,Peter Thomas Roth,19,0,0,0,0,0,0,0.0,False
+P448802,Brighten-i Eye Cream,The INKEY List,18,3,0,0,3,0,0,0.16666666666666666,False
+P448852,SOS Daily Rescue Facial Spray,Tower 28 Beauty,43,4,4,0,0,0,0,0.09302325581395349,False
+P448853,Mini SOS Daily Rescue Facial Spray,Tower 28 Beauty,9,0,0,0,0,0,0,0.0,False
+P448932,+Retinol Vitamin C Moisturizer,Kate Somerville,2,0,0,0,0,0,0,0.0,False
+P448934,Bye Bye Pores Leave-On Solution Pore-Refining Toner,IT Cosmetics,4,0,0,0,0,0,0,0.0,False
+P448937,ICE Ceramide Moisturizer with Vitamin F,Sunday Riley,24,2,0,1,2,0,0,0.08333333333333333,False
+P449102,Crystal Ball Roller Gloss,INC.redible,2,0,0,0,0,0,0,0.0,False
+P449150,Hydrating Oil,Anastasia Beverly Hills,1,0,0,0,0,0,0,0.0,False
+P449158,Mini Lotus Anti-Aging Night Moisturizer,fresh,2,0,0,0,0,0,0,0.0,False
+P449175,Aqua Bomb Hydrating Toner,belif,35,2,0,1,1,0,1,0.05714285714285714,False
+P449177,AGE Smart Phyto-Nature Firming Serum,Dermalogica,3,1,0,0,0,0,1,0.3333333333333333,False
+P449180,CC Me Vitamin C + Niacinamide Serum,Summer Fridays,15,1,0,1,0,0,0,0.06666666666666667,False
+P449188,Green Defense Daily Mineral Sunscreen SPF 30,Farmacy,10,3,0,2,3,0,0,0.3,False
+P449541,Pure Vitality Skin Renewing Cream,Kiehl's Since 1851,2,0,0,0,0,0,0,0.0,False
+P449836,Mini SEA Deep Dive Cleansing Gel,tarte,2,0,0,0,0,0,0,0.0,False
+P450211,Mini Vitamin Nectar Glow Juice Antioxidant Face Serum,fresh,2,0,0,0,0,0,0,0.0,False
+P450244,Ceramide Hydrating Night Treatment,The INKEY List,4,0,0,0,0,0,0,0.0,False
+P450262,Polyhydroxy Acid (PHA) Gentle Exfoliating Toner,The INKEY List,16,2,1,0,0,1,0,0.125,False
+P450290,The Regenerating Serum,La Mer,5,1,0,0,0,0,1,0.2,False
+P450583,Prism AHA + BHA Exfoliating Glow Serum,Herbivore,5,1,1,0,0,0,0,0.2,False
+P450587,Illumi-nation Anti-Fatigue Power Serum,Naturally Serious,1,0,0,0,0,0,0,0.0,False
+P450614,Tranexamic Acid Hyperpigmentation Treatment,The INKEY List,22,5,2,2,1,0,0,0.22727272727272727,False
+P450632,Gentle Cleansing Foam Hydrating Makeup Remover,Sulwhasoo,3,1,0,1,0,0,0,0.3333333333333333,False
+P450633,Gentle Cleansing Oil Makeup Remover,Sulwhasoo,8,2,1,0,0,1,0,0.25,False
+P450947,Mini A-Passioni Retinol Cream,Drunk Elephant,3,0,0,0,0,0,0,0.0,False
+P451748,15% Niacinamide Gel Serum,SOBEL SKIN Rx,3,1,0,0,1,1,0,0.3333333333333333,False
+P452002,Classic Face Sunscreen SPF 50 White Tea,COOLA,3,0,0,0,0,0,0,0.0,False
+P453224,Squalane + 10% Lactic Acid Resurfacing Serum,Biossance,30,6,2,1,2,0,1,0.2,True
+P453225,The Kissu Lip Mask,Tatcha,26,4,0,1,2,1,0,0.15384615384615385,False
+P453226,Bright-Eyed 100% Mineral Eye Cream SPF 40 PA+++,Supergoop!,3,1,0,0,0,1,0,0.3333333333333333,False
+P453227,Truth Juice Daily Cleanser,OLEHENRIKSEN,7,0,0,0,0,0,0,0.0,False
+P453253,Vegan Milk Moisturizer,MILK MAKEUP,25,0,0,0,0,0,0,0.0,False
+P453713,Collagen POP + Vitamin C Dissolvable Tablets,HUM Nutrition,1,0,0,0,0,0,0,0.0,False
+P453818,GENIUS Collagen Calming Relief,Algenist,2,0,0,0,0,0,0,0.0,False
+P453822,Dark Spots No More Triple Acid Spot Minimizing Concentrate,Dr. Brandt Skincare,2,0,0,0,0,0,0,0.0,False
+P453823,Vital-E Antioxidant Recovery Eye Cream,Peter Thomas Roth,3,0,0,0,0,0,0,0.0,False
+P453824,Vital-E Antioxidant Recovery Cream,Peter Thomas Roth,8,4,2,1,0,1,0,0.5,False
+P453825,Hydra Zen Glow Liquid Lightweight Moisturizer with Hyaluronic Acid,Lancôme,14,0,0,0,0,0,0,0.0,False
+P453928,Retinol Youth Renewal Eye Serum,Murad,3,0,0,0,0,0,0,0.0,False
+P453929,Retinol Youth Renewal Night Cream,Murad,3,2,0,1,0,1,0,0.6666666666666666,False
+P453930,Biolumin-C Vitamin C Eye Serum,Dermalogica,16,3,0,1,2,1,1,0.1875,False
+P454018,The Serum Stick: Treatment & Touch Up Balm,Tatcha,16,1,0,1,0,1,0,0.0625,False
+P454019,Teatreement Moisturizer,Dr. Jart+,12,0,0,0,0,0,0,0.0,False
+P454084,Argan Beta Retinol Pink Algae Serum,Josie Maran,11,1,0,0,1,0,0,0.09090909090909091,False
+P454085,Teatreement Toner,Dr. Jart+,6,0,0,0,0,0,0,0.0,False
+P454086,Teatreement Cleansing Foam,Dr. Jart+,6,1,0,1,0,0,0,0.16666666666666666,False
+P454090,Cosmic Cream Collagen Protecting Moisturizer,Moon Juice,1,0,0,0,0,0,0,0.0,False
+P454095,Perfect Canvas Clean Jelly Oil Cleanser,REN Clean Skincare,3,0,0,0,0,0,0,0.0,False
+P454100,Prism AHA + BHA Exfoliating Glow Facial,Herbivore,5,0,0,0,0,0,0,0.0,False
+P454102,PRO Strength Niacinamide Discoloration Treatment,Peter Thomas Roth,13,0,0,0,0,0,0,0.0,False
+P454120,F-Balm Electrolyte Waterfacial Mask,Drunk Elephant,29,1,1,0,0,0,0,0.034482758620689655,False
+P454313,Cica Sleeping Mask,LANEIGE,25,3,1,1,1,0,0,0.12,False
+P454375,Clarifying Acne Spot Treatment,Dr. Barbara Sturm,1,0,0,0,0,0,0,0.0,False
+P454376,knockout daily exfoliating cleanser,tarte,1,0,0,0,0,0,0,0.0,False
+P454377,Mini knockout daily exfoliating cleanser,tarte,3,0,0,0,0,0,0,0.0,False
+P454378,Lotus Anti- Aging Daily Moisturizer,fresh,8,0,0,0,0,0,0,0.0,False
+P454380,Unseen Sunscreen SPF 40 PA+++,Supergoop!,96,11,3,3,2,1,3,0.11458333333333333,True
+P454383,PLAY Everyday Sunscreen Lotion SPF 50 PA++++,Supergoop!,32,5,0,2,1,2,0,0.15625,True
+P454385,Mini PLAY Everyday Sunscreen Lotion SPF 30 PA++++,Supergoop!,1,0,0,0,0,0,0,0.0,False
+P454387,Glow Oil Body Sunscreen SPF 50 PA++++,Supergoop!,8,0,0,0,0,0,0,0.0,False
+P454389,PLAY Antioxidant Body Sunscreen Mist SPF 50 PA++++,Supergoop!,5,1,0,1,0,0,0,0.2,False
+P454396,Lotus Youth Preserve Eye Cream,fresh,18,0,0,0,0,0,0,0.0,False
+P454771,Aglow Cleansing Butter,lilah b.,1,0,0,0,0,0,0,0.0,False
+P454806,Capture Totale Firming & Wrinkle-Correcting Cream,Dior,7,0,0,0,0,0,0,0.0,False
+P454821,LUNA Mini 3,FOREO,2,0,0,0,0,0,0,0.0,False
+P454837,Confidence in Your Beauty Sleep Night Cream,IT Cosmetics,6,1,0,0,0,0,1,0.16666666666666666,False
+P454838,Powerful-Strength Dark Circle Reducing Vitamin C Eye Serum,Kiehl's Since 1851,26,2,0,1,1,0,0,0.07692307692307693,False
+P455010,Knock Me Out Sleep Chews,goop,2,0,0,0,0,0,0,0.0,False
+P455212,1 Minute Face Masks,SEPHORA COLLECTION,1,0,0,0,0,0,0,0.0,False
+P455215,Illuminating Hydrator - Radiance + Smoothing,SEPHORA COLLECTION,1,0,0,0,0,0,0,0.0,False
+P455217,Gradual Self-Tanning Face Gel,SEPHORA COLLECTION,1,0,0,0,0,0,0,0.0,False
+P455235,Superstars Anti-Aging Serum and Eye Kit,Sunday Riley,1,0,0,0,0,0,0,0.0,False
+P455236,Glow Lip Pop Lip Balm,Glow Recipe,5,0,0,0,0,0,0,0.0,False
+P455237,Melt Moisturizer with Bakuchiol and Squalane,alpyn beauty,3,1,0,0,1,0,0,0.3333333333333333,False
+P455241,Noni Night AHA Pore & Resurfacing Serum,KORA Organics,9,3,0,1,1,0,1,0.3333333333333333,False
+P455242,Super Amino Gel Cleanser,Summer Fridays,6,0,0,0,0,0,0,0.0,False
+P455332,Hydrating Water Fresh Cream Moisturizer,Bobbi Brown,1,0,0,0,0,0,0,0.0,False
+P455338,100% L-Ascorbic Acid Powder,The Ordinary,6,0,0,0,0,0,0,0.0,False
+P455339,Lactic Acid 5% + HA,The Ordinary,5,0,0,0,0,0,0,0.0,False
+P455364,Oat Cleansing Balm,The INKEY List,49,10,0,5,1,5,0,0.20408163265306123,True
+P455365,"Vitamin B, C, and E Moisturizer",The INKEY List,8,0,0,0,0,0,0,0.0,False
+P455366,Retinol Eye Cream,The INKEY List,17,0,0,0,0,0,0,0.0,False
+P455368,15% Vitamin C and EGF Brightening Serum,The INKEY List,13,1,0,0,1,0,0,0.07692307692307693,False
+P455369,Peptide Moisturizer,The INKEY List,26,5,0,1,0,4,0,0.19230769230769232,False
+P455613,Line-Filling Eye Cream with Bakuchiol and Caffeine,alpyn beauty,5,0,0,0,0,0,0,0.0,False
+P455618,Full Spectrum 360° Refreshing Water Mist Organic Face Sunscreen SPF 18,COOLA,4,1,0,1,0,0,0,0.25,False
+P455622,Even Better Clinical Radical Dark Spot Corrector + Interrupter Serum,CLINIQUE,1,0,0,0,0,0,0,0.0,False
+P455623,The ZenBubble Gel Cream,BeautyBio,2,0,0,0,0,0,0,0.0,False
+P455676,Yo Glow AHA & BHA Facial Enzyme Scrub,Wishful,77,6,4,0,1,0,1,0.07792207792207792,True
+P455894,Ultra Repair Oil-Control Moisturizer,First Aid Beauty,5,0,0,0,0,0,0,0.0,False
+P455897,Ethylated Ascorbic Acid 15% Solution,The Ordinary,2,0,0,0,0,0,0,0.0,False
+P455898,Pycnogenol 5%,The Ordinary,7,0,0,0,0,0,0,0.0,False
+P455899,Marine Hyaluronics,The Ordinary,4,0,0,0,0,0,0,0.0,False
+P455900,100% Plant-Derived Hemi-Squalane,The Ordinary,8,1,1,0,0,0,0,0.125,False
+P455915,Mini MultiVitamin Power Recovery Mask,Dermalogica,1,0,0,0,0,0,0,0.0,False
+P455919,MenoReverse Volumizing Serum-in-Moisturizer,KORRES,1,0,0,0,0,0,0,0.0,False
+P455924,The Eye Concentrate Cream,La Mer,6,1,0,0,0,1,0,0.16666666666666666,False
+P455926,Retinol Reform Treatment Serum,Shani Darden Skin Care,39,4,0,1,2,1,0,0.10256410256410256,False
+P455929,Cleansing Serum,Shani Darden Skin Care,1,0,0,0,0,0,0,0.0,False
+P455930,Weightless Oil-Free Moisturizer,Shani Darden Skin Care,3,0,0,0,0,0,0,0.0,False
+P455931,Sake Toning Essence,Shani Darden Skin Care,2,0,0,0,0,0,0,0.0,False
+P455934,Yerba Mate Resurfacing + Exfoliating Energy Facial with Enzymes + Niacinamide,Youth To The People,15,0,0,0,0,0,0,0.0,False
+P455936,Lip Butter Balm,Summer Fridays,18,0,0,0,0,0,0,0.0,False
+P456126,Vegan Milk Cleanser,MILK MAKEUP,14,0,0,0,0,0,0,0.0,False
+P456192,Night Magic Restorative Face Oil with Firming Botanicals,Prima,14,2,0,1,0,0,1,0.14285714285714285,False
+P456193,The Afterglow Deep Moisturizing Cream with Hyaluronic Acid & Vegan Collagen,Prima,12,2,0,2,0,0,0,0.16666666666666666,False
+P456206,Self Tan Purity Vitamins Bronzing Water Body Mist,St. Tropez,9,1,0,0,1,0,0,0.1111111111111111,False
+P456207,Greek Yoghurt Nourishing Probiotic Gel-Cream,KORRES,36,3,0,1,2,0,0,0.08333333333333333,False
+P456208,GOOPGLOW 15% Glycolic Acid Overnight Glow Peel,goop,22,2,0,0,1,0,1,0.09090909090909091,False
+P456211,GOOPGLOW Morning Skin Superpowder,goop,8,0,0,0,0,0,0,0.0,False
+P456213,GOOPGLOW Microderm Instant Glow Exfoliator,goop,41,2,0,1,0,0,1,0.04878048780487805,False
+P456218,Glowscreen Sunscreen SPF 40 PA+++ with Hyaluronic Acid + Niacinamide,Supergoop!,26,1,0,1,1,0,0,0.038461538461538464,False
+P456392,Daily UV Defense Invisible Broad Spectrum SPF 36 Sunscreen,innisfree,49,1,0,1,0,0,0,0.02040816326530612,False
+P456395,Volcanic Clusters Pore Clearing Toner,innisfree,1,0,0,0,0,0,0,0.0,False
+P456398,Ultimate Sun Protector Lotion SPF 50+ Sunscreen,Shiseido,44,2,0,0,1,1,0,0.045454545454545456,False
+P456399,Ultimate Sun Protector Cream SPF 50+ Face Sunscreen,Shiseido,5,3,0,3,1,0,0,0.6,False
+P456400,Double Sided Luxe Tan Applicator Mitt,St. Tropez,7,0,0,0,0,0,0,0.0,False
+P456401,Self Tan Express Bronzing Gel,St. Tropez,1,0,0,0,0,0,0,0.0,False
+P456410,Squalane + Zinc Sheer Mineral Sunscreen SPF 30 PA +++,Biossance,21,5,1,3,3,0,0,0.23809523809523808,False
+P456412,Greek Yoghurt Foaming Cream Cleanser,KORRES,41,4,3,2,1,0,0,0.0975609756097561,False
+P456413,Mini Greek Yoghurt Foaming Cream Cleanser,KORRES,2,0,0,0,0,0,0,0.0,False
+P456414,Greek Yoghurt Probiotic Superdose Face Mask,KORRES,10,1,0,1,0,0,0,0.1,False
+P456417,Wild Rose Brightening Absolute Oil,KORRES,7,1,0,0,1,0,0,0.14285714285714285,False
+P456418,Wild Rose Night-Brightening Sleeping Facial,KORRES,17,1,1,1,0,0,0,0.058823529411764705,False
+P456421,Black Pine 3D Eye-Lift Super Serum,KORRES,7,3,1,1,1,0,0,0.42857142857142855,False
+P456566,Banana Bright 15% Vitamin C Serum,OLEHENRIKSEN,10,1,0,1,0,0,0,0.1,False
+P456569,Active Clay Prebiotic Cleanser,Dermalogica,1,0,0,0,0,0,0,0.0,False
+P456571,Vitamin C Glycolic Brightening Serum,Murad,7,1,0,0,1,1,0,0.14285714285714285,False
+P456572,Vitamin C Dark Circle Correcting Eye Serum,Murad,13,0,0,0,0,0,0,0.0,False
+P456582,Invisible Physical Defense Mineral Sunscreen SPF30,Dermalogica,7,1,1,0,0,0,0,0.14285714285714285,False
+P456957,Clarifying Serum,SEPHORA COLLECTION,3,0,0,0,0,0,0,0.0,False
+P456988,Own Your Glow Kit,Isle of Paradise,7,1,0,1,0,0,0,0.14285714285714285,False
+P456990,Mini GENIUS Liquid Collagen,Algenist,2,0,0,0,0,0,0,0.0,False
+P456991,Superdefense City Block Broad Spectrum SPF 50 Daily Energy + Face Protector Primer,CLINIQUE,1,0,0,0,0,0,0,0.0,False
+P456994,Eye Duty Niacinamide Brightening Eye Cream,First Aid Beauty,9,1,0,0,1,0,0,0.1111111111111111,False
+P457002,SuperBeauty Daily Antioxidant SkinSupplement,Moon Juice,2,0,0,0,0,0,0,0.0,False
+P457005,Rose & Squalane Deep Hydration Oil-Infused Serum,fresh,10,0,0,0,0,0,0,0.0,False
+P457008,Cryo Rubber Masks,Dr. Jart+,1,0,0,0,0,0,0,0.0,False
+P457439,Clarifying Lotion,SEPHORA COLLECTION,1,0,0,0,0,0,0,0.0,False
+P457442,Face Serum,SEPHORA COLLECTION,8,1,0,0,0,1,0,0.125,False
+P457510,Private Party: Supports Vaginal & Urinary Tract Health,HUM Nutrition,8,0,0,0,0,0,0,0.0,False
+P457512,Overnight Glow Dark Spot Sleeping Cream,REN Clean Skincare,10,1,0,1,1,0,0,0.1,False
+P457517,Rose Petal-Soft Deep Hydration Lip Balm,fresh,18,0,0,0,0,0,0,0.0,False
+P457519,Water Drench Hyaluronic Cloud Hydrating Eye Gel,Peter Thomas Roth,3,0,0,0,0,0,0,0.0,False
+P457521,Every Sun Day Mineral Sunscreen SPF 50+,Dr. Jart+,10,1,1,0,0,0,0,0.1,False
+P457522,Every Sun Day Sun Fluid SPF 50+,Dr. Jart+,6,1,1,0,0,0,0,0.16666666666666666,False
+P457694,Blue Algae Vitamin C Dark Spot Correcting Peel,Algenist,1,0,0,0,0,0,0,0.0,False
+P457695,DeliKate Recovery Cream,Kate Somerville,6,1,1,1,0,0,0,0.16666666666666666,False
+P457697,DeliKate Recovery Serum,Kate Somerville,6,0,0,0,0,0,0,0.0,False
+P457864,Vital Skin-Strengthening Hyaluronic Acid Super Serum,Kiehl's Since 1851,11,0,0,0,0,0,0,0.0,False
+P458209,Daily Greens Oil-Free Gel Moisturizer with Moringa and Papaya,Farmacy,14,2,0,0,1,1,0,0.14285714285714285,False
+P458219,Watermelon Glow PHA + BHA Pore-Tight Toner,Glow Recipe,50,8,2,3,2,2,0,0.16,True
+P458546,Set The Stage Hydrating Primer Serum,LAWLESS,4,0,0,0,0,0,0,0.0,False
+P458576,Water Drench Hyaluronic Hydrating Moisturizer SPF 45,Peter Thomas Roth,14,1,0,0,1,0,0,0.07142857142857142,False
+P458724,Metal Facial Razor,SEPHORA COLLECTION,8,0,0,0,0,0,0,0.0,False
+P458755,Charlotte’s Magic Serum with Vitamin C,Charlotte Tilbury,10,1,1,0,0,0,0,0.1,False
+P458900,Pineapple Enzyme Pore Clearing Cleanser,Josie Maran,9,1,1,0,0,0,0,0.1111111111111111,False
+P458917,Water-Lock Moisturizer with Skin-Smoothing Peptides,Tata Harper,1,0,0,0,0,0,0,0.0,False
+P458958,Hydrating Boob and Bum Sheet Mask Duo,INC.redible,1,0,0,0,0,0,0,0.0,False
+P458962,G.Tox Malachite and AHA Pore Refining Tonic,goop,1,0,0,0,0,0,0,0.0,False
+P458964,G.Tox Ultimate Dry Brush,goop,1,0,0,0,0,0,0,0.0,False
+P459127,Platinum Lip Plump SPF 30,Dr. Lara Devgan Scientific Beauty,13,0,0,0,0,0,0,0.0,False
+P459128,Vitamin C+B+E Ferulic Serum,Dr. Lara Devgan Scientific Beauty,14,0,0,0,0,0,0,0.0,False
+P459129,Peptide Eye Cream,Dr. Lara Devgan Scientific Beauty,10,0,0,0,0,0,0,0.0,False
+P459130,Hyaluronic Serum,Dr. Lara Devgan Scientific Beauty,9,0,0,0,0,0,0,0.0,False
+P459131,3 Mega Wonders,OLEHENRIKSEN,1,0,0,0,0,0,0,0.0,False
+P459140,Self-Tanning Water Refill,Isle of Paradise,2,0,0,0,0,0,0,0.0,False
+P459141,Deep Sweep 2% BHA Pore Cleaning Toner with Moringa + Papaya,Farmacy,22,1,0,1,0,0,0,0.045454545454545456,False
+P460511,Mini Liquid ExfoliKate Triple Acid Resurfacing Treatment,Kate Somerville,1,0,0,0,0,0,0,0.0,False
+P460512,Mini Liquid Silk Canvas: Featherweight Protective Primer,Tatcha,21,2,1,0,0,1,0,0.09523809523809523,False
+P460513,Cream Skin Mist,LANEIGE,1,0,0,0,0,0,0,0.0,False
+P460514,Cream Skin Milk Oil Cleanser,LANEIGE,3,0,0,0,0,0,0,0.0,False
+P460515,E-Rase Milki Micellar Water,Drunk Elephant,21,1,0,0,1,0,0,0.047619047619047616,False
+P460516,Papaya Sorbet Smoothing Enzyme Cleansing Balm & Makeup Remover,Glow Recipe,11,4,0,2,2,0,0,0.36363636363636365,False
+P460554,Clarifying Peel Pads,SEPHORA COLLECTION,2,1,1,0,0,0,0,0.5,False
+P460578,GOOPGENES All-In-One Nourishing Face Cream,goop,12,3,0,1,2,0,0,0.25,False
+P460624,Discover Healthy Skin Kit,Dermalogica,5,0,0,0,0,0,0,0.0,False
+P460627,Saturn Sulfur + Niacinamide Spot Treatment Mask,Sunday Riley,11,4,0,3,1,0,0,0.36363636363636365,False
+P460701,Clean Face Mask,SEPHORA COLLECTION,6,0,0,0,0,0,0,0.0,False
+P460723,Clean Cleansing & Gentle Exfoliating Wipes,SEPHORA COLLECTION,3,1,0,0,1,0,0,0.3333333333333333,False
+P460746,Aburatorigami Japanese Blotting Papers,Tatcha,1,0,0,0,0,0,0,0.0,False
+P460747,Pink Cloud Rosewater + Squalane Makeup Removing Face Wash,Herbivore,15,1,0,0,1,0,0,0.06666666666666667,False
+P460758,Cool Biotic Prebiotic Redness Relief Cream,Dr. Brandt Skincare,2,0,0,0,0,0,0,0.0,False
+P460779,Skinlongevity Long Life Herb Anti-Aging Face Serum,bareMinerals,35,2,2,0,0,0,0,0.05714285714285714,False
+P460855,Clean Lip Balm & Scrub,SEPHORA COLLECTION,4,0,0,0,0,0,0,0.0,False
+P460856,Clean Eye Mask,SEPHORA COLLECTION,8,1,0,0,1,0,0,0.125,False
+P461159,Estee Lauder Advanced Night Repair Synchronized Multi-Recovery Complex Serum,Estée Lauder,44,6,0,2,2,0,2,0.13636363636363635,True
+P461161,FAB Pharma BHA Acne Spot Treatment Gel 2% Salicylic Acid,First Aid Beauty,5,0,0,0,0,0,0,0.0,False
+P461162,FAB Pharma White Clay Acne Treatment Pads 2% Salicylic Acid,First Aid Beauty,6,1,1,0,1,0,0,0.16666666666666666,False
+P461165,GOOPGENES All-In-One Nourishing Eye Cream,goop,17,1,0,0,1,0,0,0.058823529411764705,False
+P461195,Clean Hemp Mask,SEPHORA COLLECTION,1,0,0,0,0,0,0,0.0,False
+P461199,Clean Peeling Mask,SEPHORA COLLECTION,1,0,0,0,0,0,0,0.0,False
+P461213,Honey Balm Niacinamide Moisturizer,Wishful,8,1,1,0,0,0,0,0.125,False
+P461439,Hyaluronic Marine Makeup Removing Meltaway Cleanser,Dr. Dennis Gross Skincare,19,0,0,0,0,0,0,0.0,False
+P461451,Abeille Royale Anti-Aging Fortifying Lotion Toner,GUERLAIN,8,0,0,0,0,0,0,0.0,False
+P461491,Bright Repair Eye Cream – 10% Vitamin C,Saint Jane Beauty,3,0,0,0,0,0,0,0.0,False
+P461520,Clean Foot Mask,SEPHORA COLLECTION,3,0,0,0,0,0,0,0.0,False
+P461522,Clean Charcoal Nose Strip,SEPHORA COLLECTION,4,1,1,0,0,0,0,0.25,False
+P461535,All About Acne Breakout + Blackhead Set,Sunday Riley,1,0,0,0,0,0,0,0.0,False
+P461537,The Rice Wash Skin-Softening Cleanser,Tatcha,37,2,2,0,0,0,0,0.05405405405405406,False
+P461667,Mini GO OFF Makeup Dissolving Mist,ONE/SIZE by Patrick Starrr,9,1,0,0,0,1,0,0.1111111111111111,False
+P461935,BEAR Facial Toning Device,FOREO,2,0,0,0,0,0,0,0.0,False
+P461936,BEAR mini Facial Toning Device,FOREO,2,0,0,0,0,0,0,0.0,False
+P461947,Calendula Petal-Infused Calming Mask with Aloe Vera,Kiehl's Since 1851,2,0,0,0,0,0,0,0.0,False
+P461948,Super Multi-Corrective Anti-Aging Face and Neck Cream,Kiehl's Since 1851,1,0,0,0,0,0,0,0.0,False
+P461949,The Concentrate Serum,La Mer,16,1,0,0,0,0,1,0.0625,False
+P462336,Aqua Bomb Cleansing Balm,belif,28,3,2,1,0,0,0,0.10714285714285714,False
+P462344,Hydro Masque Exfoliant,Dermalogica,4,0,0,0,0,0,0,0.0,False
+P462390,PRO Strength 10% PHA Exfoliating Clarifying Liquid,Peter Thomas Roth,12,1,0,0,0,1,0,0.08333333333333333,False
+P462666,Total Eye Lift Firming & Smoothing Anti-Aging Eye Cream,Clarins,8,0,0,0,0,0,0,0.0,False
+P462699,Plum Plump Hyaluronic Acid Serum,Glow Recipe,29,2,0,0,0,1,1,0.06896551724137931,False
+P462829,Squalane + Elderberry Nourishing Jelly Cleanser,Biossance,4,1,1,0,0,0,0,0.25,False
+P462891,GinZing Into the Glow Brightening Serum,Origins,1,0,0,0,0,0,0,0.0,False
+P463036,Honey Halo Ultra-Hydrating Ceramide Moisturizer,Farmacy,23,2,0,2,0,0,0,0.08695652173913043,False
+P463105,Benefiance Wrinkle Smoothing Retinol Serum,Shiseido,10,2,0,1,1,0,0,0.2,False
+P463144,Dream Eye Cream with Vitamin C and Ceramides,Youth To The People,7,0,0,0,0,0,0,0.0,False
+P463353,CC Screen 100% Mineral CC Cream SPF 50 PA++++,Supergoop!,4,0,0,0,0,0,0,0.0,False
+P463665,Get Even Rose Face Oil,Wishful,9,2,0,1,0,0,1,0.2222222222222222,False
+P463951,Mini Benefiance Wrinkle Smoothing Cream Enriched,Shiseido,1,0,0,0,0,0,0,0.0,False
+P463964,Pink Drink Firming Resurfacing Peptide Face Mist,Sunday Riley,2,0,0,0,0,0,0,0.0,False
+P464234,Advanced Retinol Night Repair Treatment,Dr. Zenovia Skincare,2,0,0,0,0,0,0,0.0,False
+P464235,Inflam-Aging Night Repair Treatment,Dr. Zenovia Skincare,6,1,0,0,1,0,0,0.16666666666666666,False
+P464237,Retinol Recovery Eye Cream,Dr. Zenovia Skincare,4,1,0,0,1,0,0,0.25,False
+P464238,Peptide + Ceramide Repairing Moisturizer,Dr. Zenovia Skincare,5,1,1,0,0,0,0,0.2,False
+P464239,Aloe Vera Blemish Soothing Moisturizer,Dr. Zenovia Skincare,8,1,0,0,1,0,0,0.125,False
+P464240,10% Glycolic Acne Control Peel Pads,Dr. Zenovia Skincare,3,0,0,0,0,0,0,0.0,False
+P464241,5% Benzoyl Peroxide Acne Spot Treatment,Dr. Zenovia Skincare,20,5,1,1,4,1,0,0.25,False
+P464242,Hyaluronic Acid + Peptide Serum,Dr. Zenovia Skincare,2,0,0,0,0,0,0,0.0,False
+P464243,10% Benzoyl Peroxide Acne Cleanser,Dr. Zenovia Skincare,13,2,2,1,0,0,0,0.15384615384615385,False
+P464244,Vitamin C Brightening Toner,Dr. Zenovia Skincare,1,0,0,0,0,0,0,0.0,False
+P464245,Bakuchiol Hydrating Cleanser,Dr. Zenovia Skincare,3,0,0,0,0,0,0,0.0,False
+P464288,Sephora City Reusable Water Bottle,SEPHORA COLLECTION,1,0,0,0,0,0,0,0.0,False
+P465365,Puffy Under-Eye Patches,Peace Out,3,0,0,0,0,0,0,0.0,False
+P465741,Wild Huckleberry 8-Acid Polishing Peel Mask,alpyn beauty,5,0,0,0,0,0,0,0.0,False
+P465752,Mini Protini Polypeptide Moisturizer,Drunk Elephant,6,0,0,0,0,0,0,0.0,False
+P465803,Blue Aventurine De-Puffing Facial Roller,SEPHORA COLLECTION,1,0,0,0,0,0,0,0.0,False
+P465808,4 Piece Facial Razor Set,SEPHORA COLLECTION,1,0,0,0,0,0,0,0.0,False
+P466114,Resveratrol Lift Instant Firming Retinol Alternative Serum,Caudalie,1,0,0,0,0,0,0,0.0,False
+P466117,Sweet Biome Fermented Sake Hydrating Spray,Drunk Elephant,14,0,0,0,0,0,0,0.0,False
+P466122,Kombucha 2-in-1 No-Rinse Cleanser & Prebiotic Treatment,fresh,13,1,0,0,1,0,0,0.07692307692307693,False
+P466123,Watermelon Glow Niacinamide Dew Drops,Glow Recipe,26,0,0,0,0,0,0,0.0,False
+P466134,Radian-C Cream with Vitamin C,LANEIGE,5,0,0,0,0,0,0,0.0,False
+P466142,Lemonade Smoothing Scrub,OLEHENRIKSEN,13,1,1,0,0,0,0,0.07692307692307693,False
+P466153,Cloud Dew Gel Cream Moisturizer,Summer Fridays,7,1,1,0,0,0,0,0.14285714285714285,False
+P466154,Daily Dose Vitamin C + SPF 40 Sunscreen Serum PA+++,Supergoop!,5,0,0,0,0,0,0,0.0,False
+P466155,The Dewy Serum Resurfacing and Plumping Treatment,Tatcha,17,3,0,0,2,1,0,0.17647058823529413,False
+P466163,Thirst Trap Juice Hyaluronic Acid & Peptide Hydrating Facial Serum,Wishful,10,1,1,0,0,0,0,0.1,False
+P466164,15% Vitamin C + Clean Caffeine Energy Serum,Youth To The People,12,5,0,0,2,3,1,0.4166666666666667,False
+P466661,Whipped Greens Oil-Free Foaming Cleanser with Moringa and Papaya,Farmacy,1,0,0,0,0,0,0,0.0,False
+P466673,Rapid Dark Spot Correcting Serum,Murad,12,1,0,0,0,1,0,0.08333333333333333,False
+P467028,Glow In A Wink ExfoliKate Bestsellers Set,Kate Somerville,2,0,0,0,0,0,0,0.0,False
+P467038,Retinol Eye Stick,Peace Out,26,0,0,0,0,0,0,0.0,False
+P467110,Squalane + 10% Vitamin C Dark Spot Serum,Biossance,7,0,0,0,0,0,0,0.0,False
+P467111,Retinol Acne Clearing Oil,Dermalogica,7,2,0,2,0,0,0,0.2857142857142857,False
+P467112,Daily Microfoliant Exfoliator Refill Pack,Dermalogica,1,0,0,0,0,0,0,0.0,False
+P467115,Facial Radiance Niacinamide Dark Spot Serum,First Aid Beauty,7,1,0,0,1,0,0,0.14285714285714285,False
+P467118,That Limitless Glow Sheet Mask,JLo Beauty,2,0,0,0,0,0,0,0.0,False
+P467120,That Hit Single Gel-Cream Cleanser,JLo Beauty,1,0,0,0,0,0,0,0.0,False
+P467122,That Fresh Take Eye Cream with Peptides,JLo Beauty,4,0,0,0,0,0,0,0.0,False
+P467123,That Big Screen Moisturizer with Broad Spectrum SPF 30,JLo Beauty,3,0,0,0,0,0,0,0.0,False
+P467124,That Blockbuster Cream with Hyaluronic Acid,JLo Beauty,3,1,0,1,0,0,0,0.3333333333333333,False
+P467126,That Jlo Glow Brightening & Firming Serum with Niacinamide,JLo Beauty,14,2,0,1,0,0,1,0.14285714285714285,False
+P467129,Acne Control 30-Day Trial Kit for Clearer Skin,Murad,1,1,0,0,1,0,0,1.0,False
+P467137,Water Drench Hyaluronic Glow Serum,Peter Thomas Roth,5,1,0,1,0,0,0,0.2,False
+P467247,Total Cleans'r Makeup-Removing Cleanser with Barbados Cherry,Fenty Skin,2,1,0,0,0,1,0,0.5,False
+P467248,Fat Water Niacinamide Pore-Refining Toner Serum with Barbados Cherry,Fenty Skin,13,2,1,0,1,0,0,0.15384615384615385,False
+P467249,Hydra Vizor Invisible Moisturizer Broad Spectrum SPF 30 Sunscreen with Niacinamide + Kalahari Melon,Fenty Skin,16,0,0,0,0,0,0,0.0,False
+P467250,Instant Reset Brightening Overnight Recovery Gel-Cream With Niacinamide + Kalahari Melon Oil,Fenty Skin,7,2,0,2,0,0,0,0.2857142857142857,False
+P467251,Fenty Skin Travel Size Start'r Set,Fenty Skin,4,0,0,0,0,0,0,0.0,False
+P467602,Triple Algae Eye Renewal Balm Eye Cream,Algenist,20,1,0,1,0,0,0,0.05,False
+P467614,C Scription Vitamin C Brightening Serum,Dr. Brandt Skincare,4,1,0,0,1,0,0,0.25,False
+P467615,Cicapair Tiger Grass Sleepair Intensive Mask,Dr. Jart+,21,0,0,0,0,0,0,0.0,False
+P467617,Clear Complexion Acne Solutions System,Dr. Zenovia Skincare,7,1,0,0,1,0,0,0.14285714285714285,False
+P467628,Mini Clearly Corrective Dark Spot Correcting Serum,Kiehl's Since 1851,2,0,0,0,0,0,0,0.0,False
+P467630,Rénergie Lift Multi-Action Ultra Dark Circle Correcting Eye Cream,Lancôme,6,0,0,0,0,0,0,0.0,False
+P467635,Jade Tension Melting Massager for Face & Neck,Mount Lai,3,0,0,0,0,0,0,0.0,False
+P467647,Melting Cleansing Balm Cleanse + Balance,SEPHORA COLLECTION,5,1,0,1,0,0,0,0.2,False
+P467651,Pores Target Serum,SEPHORA COLLECTION,2,0,0,0,0,0,0,0.0,False
+P467652,Lip Sleeping Mask,SEPHORA COLLECTION,6,0,0,0,0,0,0,0.0,False
+P467655,Succinic Acid Acne Treatment,The INKEY List,57,8,1,5,3,0,0,0.14035087719298245,True
+P467748,Resveratrol Lift Firming Eye Gel-Cream,Caudalie,5,0,0,0,0,0,0,0.0,False
+P467749,Resveratrol Lift Retinol Alternative Firming Night Moisturizer,Caudalie,1,0,0,0,0,0,0,0.0,False
+P467945,Capture Totale Super Potent Rich Cream,Dior,6,1,0,1,0,0,0,0.16666666666666666,False
+P467971,Brightening Dark Circle Eye Cream,REN Clean Skincare,9,1,0,1,0,0,0,0.1111111111111111,False
+P467972,The C Drops – 20% Vitamin C Blend Brightening Serum,Saint Jane Beauty,2,0,0,0,0,0,0,0.0,False
+P467973,Intensive Eye Renewal Cream with Firming Peptides,Shani Darden Skin Care,10,2,0,0,1,1,0,0.2,False
+P467976,(Re)setting 100% Mineral Powder Sunscreen SPF 35 PA+++,Supergoop!,3,0,0,0,0,0,0,0.0,False
+P468149,Calm Sweet Calm Stress Management Vegan Gummies with Ashwagandha & L-Theanine,HUM Nutrition,5,0,0,0,0,0,0,0.0,False
+P468211,Sunvisor Radiant Moisturizing Face Sunscreen SPF 35,Saie,4,1,0,0,0,1,0,0.25,False
+P468351,Moisture Surge 100H Auto-Replenishing Hydrator Moisturizer,CLINIQUE,22,1,0,1,0,0,0,0.045454545454545456,False
+P468354,Hydrating Ultra Repair Cream Duo,First Aid Beauty,1,0,0,0,0,0,0,0.0,False
+P468369,Hello Results Wrinkle-Reducing Daily Retinol Serum-in-Cream,IT Cosmetics,3,0,0,0,0,0,0,0.0,False
+P468396,PLANTSCRIPTION Multi-powered Anti-Aging Peptide Serum,Origins,1,0,0,0,0,0,0,0.0,False
+P468408,SKINPOWER Eye Cream,SK-II,11,2,0,1,1,0,0,0.18181818181818182,False
+P468409,SKINPOWER Airy Milky Lotion,SK-II,6,0,0,0,0,0,0,0.0,False
+P468410,SKINPOWER Essence Serum,SK-II,1,0,0,0,0,0,0,0.0,False
+P468411,SKINPOWER Cream,SK-II,6,0,0,0,0,0,0,0.0,False
+P468634,Vitamin Enriched Face Base Jumbo,Bobbi Brown,1,0,0,0,0,0,0,0.0,False
+P468637,Vinoclean Makeup Removing Cleansing Oil,Caudalie,15,2,0,1,1,0,0,0.13333333333333333,False
+P468640,Full Spectrum 360º Refreshing Water Cream Organic Face Sunscreen SPF 50,COOLA,2,0,0,0,0,0,0,0.0,False
+P468652,UFO 2,FOREO,1,0,0,0,0,0,0,0.0,False
+P468658,Volcanic AHA Pore Clearing Clay Mask,innisfree,13,0,0,0,0,0,0,0.0,False
+P468671,Clarifying Cleansing Foam with Bija Seed Oil,innisfree,1,0,0,0,0,0,0,0.0,False
+P468672,Clarifying Spot Serum with Bija Seed Oil,innisfree,3,0,0,0,0,0,0,0.0,False
+P468684,Milky Mushroom Gentle Cleansing Oil Makeup Remover,KORA Organics,3,1,0,1,0,0,0,0.3333333333333333,False
+P468709,100% Niacinamide Powder,The Ordinary,2,0,0,0,0,0,0,0.0,False
+P468818,Mini Moisture Surge 100H Auto-Replenishing Hydrator Moisturizer,CLINIQUE,1,0,0,0,0,0,0,0.0,False
+P468821,Ultra Repair Firming Collagen Cream with Peptides and Niacinamide,First Aid Beauty,8,2,1,1,1,0,0,0.25,False
+P468850,Signature Moisturizer,ROSE Ingleton MD,1,0,0,0,0,0,0,0.0,False
+P469085,Face Mask Applicator,SEPHORA COLLECTION,1,0,0,0,0,0,0,0.0,False
+P469086,Facial Cleansing Tool,SEPHORA COLLECTION,1,0,0,0,0,0,0,0.0,False
+P469087,Flash Nap Instant Revival Priming Eye Gel-Cream With Green Tea + Persian Silk Tree,Fenty Skin,2,0,0,0,0,0,0,0.0,False
+P469088,Fulvic Acid Brightening Cleanser,The INKEY List,5,1,0,1,0,0,0,0.2,False
+P469110,KateCeuticals Firming Serum with Hyaluronic Acid,Kate Somerville,1,0,0,0,0,0,0,0.0,False
+P469111,KateCeuticals Lifting Eye Cream,Kate Somerville,2,0,0,0,0,0,0,0.0,False
+P469118,Melting Moisture Mask,Dermalogica,12,2,0,1,0,1,0,0.16666666666666666,False
+P469196,Supplement Case,SEPHORA COLLECTION,7,0,0,0,0,0,0,0.0,False
+P469200,The Good C Vitamin C Serum,Dr. Barbara Sturm,1,0,0,0,0,0,0,0.0,False
+P469213,Wrinkle Blur Bakuchiol Eye Gel Crème,OLEHENRIKSEN,5,0,0,0,0,0,0,0.0,False
+P469439,Squalane+ Rose Vegan Lip Balm,Biossance,4,1,0,0,0,1,0,0.25,False
+P469449,Hydrating Gentle Foaming Cleanser with Aloe Vera,Clarins,2,0,0,0,0,0,0,0.0,False
+P469451,All About Clean 2-in-1 Cleansing + Exfoliating Jelly,CLINIQUE,2,1,0,0,1,0,0,0.5,False
+P469454,Beauty Oil with Gold Leaf,Danessa Myricks Beauty,2,0,0,0,0,0,0,0.0,False
+P469478,Party Recharge Hydrating Hyaluronic Under Eye Masks,INC.redible,1,0,0,0,0,0,0,0.0,False
+P469482,Even Skin Tone Self-Tanning Body Butter,Isle of Paradise,5,1,0,0,0,0,1,0.2,False
+P469490,Lip Treatment Balm,LANEIGE,5,0,0,0,0,0,0,0.0,False
+P469502,Skin Perfecting 2% BHA Liquid Exfoliant,Paula's Choice,74,4,1,1,1,1,0,0.05405405405405406,False
+P469503,Mini Skin Perfecting 2% BHA Liquid Exfoliant,Paula's Choice,19,3,1,1,1,0,0,0.15789473684210525,False
+P469504,Skin Perfecting 8% AHA Gel Exfoliant,Paula's Choice,1,0,0,0,0,0,0,0.0,False
+P469505,Skin Perfecting BHA 9 Treatment,Paula's Choice,7,1,0,0,1,0,0,0.14285714285714285,False
+P469506,C15 Vitamin C Super Booster,Paula's Choice,5,1,0,0,1,0,0,0.2,False
+P469507,10% Azelaic Acid Booster,Paula's Choice,5,1,1,0,0,0,0,0.2,False
+P469508,Hyaluronic Acid Booster,Paula's Choice,2,1,0,0,0,0,1,0.5,False
+P469510,CLINICAL 1% Retinol Treatment,Paula's Choice,5,0,0,0,0,0,0,0.0,False
+P469511,CLINICAL Niacinamide 20% Treatment,Paula's Choice,6,1,1,0,0,0,0,0.16666666666666666,False
+P469512,CLINICAL Ceramide-Enriched Firming Eye Cream,Paula's Choice,3,0,0,0,0,0,0,0.0,False
+P469513,CLEAR Pore Normalizing Acne Cleanser,Paula's Choice,5,0,0,0,0,0,0,0.0,False
+P469514,CLEAR Anti-Redness Exfoliating Solution with 2% Salicylic Acid,Paula's Choice,1,0,0,0,0,0,0,0.0,False
+P469515,CLEAR Daily Skin Clearing Treatment with 2.5% Benzoyl Peroxide,Paula's Choice,4,1,0,0,0,0,1,0.25,False
+P469516,CLEAR Ultra-Light Daily Hydrating Fluid SPF 30+,Paula's Choice,2,0,0,0,0,0,0,0.0,False
+P469517,CLEAR Oil-Free Moisturizer,Paula's Choice,1,0,0,0,0,0,0,0.0,False
+P469518,RESIST Barrier Repair Moisturizer with Retinol,Paula's Choice,4,0,0,0,0,0,0,0.0,False
+P469519,RESIST Advanced Replenishing Toner with Hyaluronic Acid,Paula's Choice,7,0,0,0,0,0,0,0.0,False
+P469520,RESIST Perfectly Balanced Foaming Cleanser,Paula's Choice,3,0,0,0,0,0,0,0.0,False
+P469521,RESIST Weightless Advanced Repairing Toner,Paula's Choice,1,0,0,0,0,0,0,0.0,False
+P469522,RESIST Youth-Extending Daily Hydrating Fluid SPF 50,Paula's Choice,8,0,0,0,0,0,0,0.0,False
+P469523,RESIST Anti-Aging Clear Skin Hydrator,Paula's Choice,2,0,0,0,0,0,0,0.0,False
+P469524,RESIST Super-Light Daily Wrinkle Defense SPF 30,Paula's Choice,4,1,0,1,1,0,0,0.25,False
+P469526,Water-Infusing Electrolyte Moisturizer,Paula's Choice,1,0,0,0,0,0,0,0.0,False
+P469527,The UnScrub Gentle Cleansing Scrub,Paula's Choice,1,0,0,0,0,0,0,0.0,False
+P469528,Skin Perfecting 25% AHA + 2% BHA Exfoliant Peel,Paula's Choice,4,1,1,0,0,0,0,0.25,False
+P469530,Blemish Balm Cleanser,Peace Out,11,2,0,2,0,0,0,0.18181818181818182,False
+P469538,Anti-Aging First Care Activating Serum,Sulwhasoo,9,2,0,1,0,0,1,0.2222222222222222,False
+P469544,C-50 Blemish Night Treatment,The INKEY List,5,0,0,0,0,0,0,0.0,False
+P469806,Abeille Royale Anti-Aging Eye Lifting Serum,GUERLAIN,1,0,0,0,0,0,0,0.0,False
+P469818,Cactus Water Cleansing Lactic Acid Toner,Freck Beauty,2,0,0,0,0,0,0,0.0,False
+P469831,Equilibrium Intensive Hydrating Eye Balm,Hourglass,3,0,0,0,0,0,0,0.0,False
+P469862,Rich Bitch Cactus + Vitamin C Moisturizer,Freck Beauty,4,0,0,0,0,0,0,0.0,False
+P470007,Vinoclean Gentle Foam Cleanser,Caudalie,4,0,0,0,0,0,0,0.0,False
+P470024,Protini Powerpeptide Resurfacing Serum with Lactic Acid,Drunk Elephant,20,3,0,0,0,1,2,0.15,False
+P470040,Ultra Facial Oil-Free Gel Cream,Kiehl's Since 1851,4,1,1,0,0,0,0,0.25,False
+P470041,"UV Expert Aquagel Defense Sunscreen, Primer & Moisturizer SPF 50 Duo",Lancôme,16,2,0,0,1,0,1,0.125,False
+P470057,Mineral Sheerscreen Sunscreen SPF 30 PA+++,Supergoop!,13,2,0,2,2,0,0,0.15384615384615385,False
+P470065,Superclay Purify + Clear Power Mask with Niacinamide,Youth To The People,5,1,0,0,1,0,0,0.2,False
+P470217,Liquid Sun Shield Daily Brightening Mineral Sunscreen SPF 50,Dr. Brandt Skincare,4,1,0,0,0,1,0,0.25,False
+P470221,Milk-Peel Gentle Exfoliating Toner,Kiehl's Since 1851,4,1,1,0,0,0,0,0.25,False
+P470227,Vitamin C Triple Exfoliating Facial,Murad,3,1,0,0,1,0,0,0.3333333333333333,False
+P470240,Truth Serum Vitamin C Serum,OLEHENRIKSEN,2,0,0,0,0,0,0,0.0,False
+P470243,PRO Strength Microdermabrasion Blackhead Eliminator,Peter Thomas Roth,8,0,0,0,0,0,0,0.0,False
+P470245,Complexion Brightening Booster Serum,ROSE Ingleton MD,2,0,0,0,0,0,0,0.0,False
+P470246,Calming Hydration Booster Serum,ROSE Ingleton MD,1,0,0,0,0,0,0,0.0,False
+P470247,Blemish Control Booster Serum,ROSE Ingleton MD,1,0,0,0,0,0,0,0.0,False
+P470248,Retexturizing Retinol Booster Serum,ROSE Ingleton MD,1,0,0,0,0,0,0,0.0,False
+P470259,Faded Serum for Dark Spots & Discoloration,Topicals,62,23,2,17,2,3,0,0.3709677419354839,True
+P470506,The Cream Cleansing Gel with TFC8 Gentle Cleanser,Augustinus Bader,8,1,0,0,0,0,1,0.125,False
+P470507,The Cream with TFC8 Face Moisturizer,Augustinus Bader,3,0,0,0,0,0,0,0.0,False
+P470508,Mini The Cream with TFC8 Face Moisturizer,Augustinus Bader,1,0,0,0,0,0,0,0.0,False
+P470509,The Rich Cream with TFC8 Face Moisturizer,Augustinus Bader,6,0,0,0,0,0,0,0.0,False
+P470510,Mini The Rich Cream with TFC8 Face Moisturizer,Augustinus Bader,1,0,0,0,0,0,0,0.0,False
+P470529,Avocado Soothing Skin Barrier Serum with Ceramides,Glow Recipe,29,2,2,0,1,0,0,0.06896551724137931,False
+P470533,Blending Brush,Isle of Paradise,3,0,0,0,0,0,0,0.0,False
+P470535,"KateCeuticals Resurfacing Overnight Peel with Glycolic Acid, Retinol & Niacinamide",Kate Somerville,2,0,0,0,0,0,0,0.0,False
+P470536,Clarifique Exfoliating & Hydrating Face Essence with Glycolic Acid,Lancôme,6,0,0,0,0,0,0,0.0,False
+P471000,Algae Niacinamide Moisture Veil,Algenist,4,0,0,0,0,0,0,0.0,False
+P471003,Squalane + BHA Pore-Minimizing Toner,Biossance,8,0,0,0,0,0,0,0.0,False
+P471009,Vinoperfect Brightening Glycolic Peel Mask,Caudalie,2,0,0,0,0,0,0,0.0,False
+P471025,FILLING GOOD hyaluronic acid plumping serum,Farmacy,13,5,0,5,0,0,1,0.38461538461538464,False
+P471029,GOOPGLOW Glow Lotion,goop,11,1,1,0,0,0,0,0.09090909090909091,False
+P471033,CLOUD JELLY Plumping Hydration Serum,Herbivore,1,0,0,0,0,0,0,0.0,False
+P471037,Slushy Serum Moisturizer Crush Infused with Bakuchiol,iNNBEAUTY PROJECT,6,0,0,0,0,0,0,0.0,False
+P471038,Glaze Lip Oil,iNNBEAUTY PROJECT,3,0,0,0,0,0,0,0.0,False
+P471039,Pimple Paste Overnight Blemish Drying Paste,iNNBEAUTY PROJECT,16,0,0,0,0,0,0,0.0,False
+P471040,Foam Around Clarifying Daily Cleanser Infused with Glycolic Acid,iNNBEAUTY PROJECT,4,0,0,0,0,0,0,0.0,False
+P471041,Down to Tone Resurfacing Acid Toner,iNNBEAUTY PROJECT,5,1,0,1,0,0,0,0.2,False
+P471042,Next Level Moisturizer,iNNBEAUTY PROJECT,2,1,0,1,0,0,0,0.5,False
+P471043,Argan Pro-Retinol Eye Cream,Josie Maran,7,0,0,0,0,0,0,0.0,False
+P471045,Daily Deflector Mineral Sunscreen SPF 40  PA++++,Kate Somerville,1,0,0,0,0,0,0,0.0,False
+P471046,Turmeric Glow Brightening Moisturizer,KORA Organics,8,0,0,0,0,0,0,0.0,False
+P471062,Full-Size Water Drench Hydra-Pair 2-Piece Kit,Peter Thomas Roth,1,0,0,0,0,0,0,0.0,False
+P471085,Targeted Dark Spots Serum,SEPHORA COLLECTION,1,0,0,0,0,0,0,0.0,False
+P471086,Targeted Wrinkle Serum,SEPHORA COLLECTION,1,0,0,0,0,0,0,0.0,False
+P471097,Facial Sculpting Wand,Shani Darden Skin Care,1,0,0,0,0,0,0,0.0,False
+P471101,Resurface+ AHA/BHA Niacinamide Exfoliating Pads for Face and Targeted Body,Skinfix,7,3,2,0,1,0,0,0.42857142857142855,False
+P471111,Yo Detox Charcoal Face & Body Enzyme Scrub,Wishful,10,1,1,0,0,0,0,0.1,False
+P471226,Vinoperfect Instant Brightening Moisturizer with Niacinamide,Caudalie,7,0,0,0,0,0,0,0.0,False
+P471227,Vinoperfect Brightening Glycolic Night Cream,Caudalie,2,1,0,1,0,0,0,0.5,False
+P471237,Rose & Hyaluronic Acid Deep Hydration Moisturizer,fresh,10,1,0,1,0,0,0,0.1,False
+P471535,Aqua Bomb Brightening Vitamin C Cream,belif,9,1,0,0,1,0,0,0.1111111111111111,False
+P471547,Mini Beste No. 9 Jelly Cleanser,Drunk Elephant,2,1,0,0,1,0,0,0.5,False
+P471566,Mini Lemonade Smoothing Scrub,OLEHENRIKSEN,1,0,0,0,0,0,0,0.0,False
+P471567,Checks and Balances Polishing Exfoliator,Origins,3,0,0,0,0,0,0,0.0,False
+P471761,Call It A Night Glycolic Serum + Moisturizer duo,Drunk Elephant,2,0,0,0,0,0,0,0.0,False
+P471793,Omega + Complex Cleansing Balm,Paula's Choice,2,1,0,0,0,1,0,0.5,False
+P472021,Mochi Mochi Luminous Plumping & Hydrating Moisturizer,DAMDAM,5,0,0,0,0,0,0,0.0,False
+P472023,Nomad’s Cream Purifying & Exfoliating AHA Cleanser,DAMDAM,2,0,0,0,0,0,0,0.0,False
+P472025,Silk Rice Makeup-Removing Cleansing Oil,DAMDAM,1,1,0,1,0,0,0,1.0,False
+P472028,Capture Totale Super Potent Eye Serum,Dior,7,2,0,0,0,2,0,0.2857142857142857,False
+P472050,Cold Plunge Pore Remedy Moisturizer with BHA/LHA,OLEHENRIKSEN,12,0,0,0,0,0,0,0.0,False
+P472052,Microneedling Dark Spot Brightening Dots,Peace Out,13,1,0,1,0,0,0,0.07692307692307693,False
+P472057,Vegan Makeup Remover and Cleansing Brush,SEPHORA COLLECTION,4,1,0,0,1,0,0,0.25,False
+P472302,Wild Nettle & Niacinamide Instant Firming Serum,alpyn beauty,3,1,0,0,1,0,0,0.3333333333333333,False
+P472448,Glass & Gloss 2-Step Facial Retexturizing & Brightening Treatment,BeautyBio,1,0,0,0,0,0,0,0.0,False
+P472451,Vinosource-Hydra Moisturizing Mask,Caudalie,1,0,0,0,0,0,0,0.0,False
+P472453,Vinosource-Hydra SOS Intense Hydration Moisturizer,Caudalie,7,1,0,0,1,0,0,0.14285714285714285,False
+P472454,Vinosource-Hydra Moisturizing Sorbet,Caudalie,35,4,1,0,2,0,1,0.11428571428571428,False
+P472455,Vinosource-Hydra SOS Hydrating Hyaluronic Acid Serum,Caudalie,4,1,1,0,0,0,0,0.25,False
+P472466,Mini Rose & Hyaluronic Acid Deep Hydration Moisturizer,fresh,1,0,0,0,0,0,0,0.0,False
+P472468,Watermelon Glow Hyaluronic Clay Pore-Tight Facial Mask,Glow Recipe,17,0,0,0,0,0,0,0.0,False
+P472469,Green Machine Vitamin C + Green Superfoods Jelly Serum,iNNBEAUTY PROJECT,5,0,0,0,0,0,0,0.0,False
+P472472,Ferulic Brew Facial Treatment Essence with Lactic Acid,Kiehl's Since 1851,6,1,1,0,0,0,0,0.16666666666666666,False
+P472810,Smart Response Serum,Dermalogica,1,0,0,0,0,0,0,0.0,False
+P472981,Advanced Génifique Wrinkle & Dark Circle Eye Cream,Lancôme,8,1,0,0,1,0,0,0.125,False
+P473126,CLINICAL Discoloration Repair Serum,Paula's Choice,6,1,1,0,0,0,0,0.16666666666666666,False
+P473133,Fruit-Tox Resurfacing Facial Remedy,Naturally Serious,3,1,1,0,0,0,0,0.3333333333333333,False
+P473148,Mask-imum Revival Hydra-Plumping Mask,Naturally Serious,3,0,0,0,0,0,0,0.0,False
+P473172,Glow Daily Vitamin C Gel Cream,REN Clean Skincare,2,0,0,0,0,0,0,0.0,False
+P473267,Smart Clinical Repair Wrinkle Correcting Serum,CLINIQUE,18,1,1,0,0,0,0,0.05555555555555555,False
+P473322,Dewtopia 20% Acid Night Treatment,OLEHENRIKSEN,20,2,0,1,1,0,0,0.1,False
+P473336,The Youth System,Youth To The People,2,0,0,0,0,0,0,0.0,False
+P473725,Resurfacing Peel Mask,SEPHORA COLLECTION,4,0,0,0,0,0,0,0.0,False
+P473726,Smoothing Cleanser,SEPHORA COLLECTION,5,0,0,0,0,0,0,0.0,False
+P473728,Reusable Cotton Pads,SEPHORA COLLECTION,2,0,0,0,0,0,0,0.0,False
+P473729,Vitamin Mask,SEPHORA COLLECTION,1,0,0,0,0,0,0,0.0,False
+P473820,Advanced Night Repair Eye Concentrate Matrix Synchronized Multi-Recovery Complex,Estée Lauder,21,1,0,0,1,0,0,0.047619047619047616,False
+P473828,Ceramidin  Eye Cream with Niacinamide,Dr. Jart+,8,1,0,0,0,1,0,0.125,False
+P474068,Minty Mineral Hydration Face Mist with Aloe Vera,KORA Organics,1,0,0,0,0,0,0,0.0,False
+P474075,AHA/BHA/Retinoid Daily Clarifying Peel,Murad,6,0,0,0,0,0,0,0.0,False
+P474079,Goodbye Acne   Complete Acne Treatment Gel,Peter Thomas Roth,18,0,0,0,0,0,0,0.0,False
+P474107,Hyaluronic Tripeptide Gel-Cream for Eyes,StriVectin,1,0,0,0,0,0,0,0.0,False
+P474109,Daily Reveal  Exfoliating Face Pads with AHA + BHA + PHA + TXA,StriVectin,1,0,0,0,0,0,0,0.0,False
+P474110,Super-C Retinol Brighten & Correct Vitamin C Serum,StriVectin,1,1,0,0,1,0,0,1.0,False
+P474113,TL Advanced  Tightening Neck Cream PLUS for Firming & Brightening,StriVectin,4,0,0,0,0,0,0,0.0,False
+P474115,Peptight  Tightening & Brightening Face Serum,StriVectin,3,0,0,0,0,0,0,0.0,False
+P474116,Peptight  360˚ Tightening Eye Serum,StriVectin,1,0,0,0,0,0,0,0.0,False
+P474118,Intensive Eye Cream Concentrate for Wrinkles PLUS,StriVectin,1,0,0,0,0,0,0,0.0,False
+P474122,Advanced Retinol Nightly Renewal Face Moisturizer with Retinol,StriVectin,1,0,0,0,0,0,0,0.0,False
+P474125,The Gamechangers,StriVectin,1,0,0,0,0,0,0,0.0,False
+P474304,Squalane + Amino Aloe Gentle Pore-Minimizing Cleanser,Biossance,2,0,0,0,0,0,0,0.0,False
+P474325,Aquarius Pore Purifying BHA Cream,Herbivore,2,0,0,0,0,0,0,0.0,False
+P474326,Pink Cloud Soft Moisture Cream,Herbivore,2,0,0,0,0,0,0,0.0,False
+P474329,Face Glaze Skin Barrier Protect & Glow Moisturizer,iNNBEAUTY PROJECT,1,0,0,0,0,0,0,0.0,False
+P474330,Bye Bye Dark Spots 4% Niacinamide Serum,IT Cosmetics,6,0,0,0,0,0,0,0.0,False
+P474332,Bye Bye Lines 1.5% Hyaluronic Acid Serum,IT Cosmetics,7,1,1,0,0,0,0,0.14285714285714285,False
+P474333,Bye Bye Pores 10% Glycolic Acid Serum,IT Cosmetics,5,1,1,0,0,0,0,0.2,False
+P474340,Santorini Grape Velvet Skin Drink,KORRES,8,1,0,1,0,0,0,0.125,False
+P474369,Clear Improvement Zero Oil Cleanser With Charcoal,Origins,1,0,0,0,0,0,0,0.0,False
+P474371,Evercalm Gentle Cleansing Milk,REN Clean Skincare,1,1,0,0,1,0,0,1.0,False
+P474376,Mini THE FACE Illuminating Self-Tan Drops,TAN-LUXE,1,1,0,1,0,0,0,1.0,False
+P474377,Indigo Overnight Repair Serum in Cream Treatment,Tatcha,16,1,0,1,1,0,0,0.0625,False
+P474809,Blue Algae Vitamin C Skinclarity Brightening Serum,Algenist,3,1,0,0,1,0,0,0.3333333333333333,False
+P474822,Daily Glycolic Cleanser,Dermalogica,3,0,0,0,0,0,0,0.0,False
+P474823,Advanced Retinol + Ferulic Overnight Texture Renewal Peel,Dr. Dennis Gross Skincare,2,0,0,0,0,0,0,0.0,False
+P474824,Advanced Retinol + Ferulic Overnight Wrinkle Treatment,Dr. Dennis Gross Skincare,8,2,0,0,1,0,1,0.25,False
+P474825,Advanced Retinol + Ferulic Triple Correction Eye Serum,Dr. Dennis Gross Skincare,3,0,0,0,0,0,0,0.0,False
+P474826,Advanced Retinol + Ferulic Texture Renewal Serum,Dr. Dennis Gross Skincare,8,2,0,2,0,0,0,0.25,False
+P474830,LUNA play plus 2,FOREO,1,0,0,0,0,0,0,0.0,False
+P474832,Sugar Recovery Lip Mask Advanced Therapy,fresh,6,0,0,0,0,0,0,0.0,False
+P474839,Counter Cravings - Helps Reduce Cravings and Boosts Metabolism,HUM Nutrition,3,0,0,0,0,0,0,0.0,False
+P474840,Micro-Dose Anti-Aging Retinol Serum with Ceramides and Peptide,Kiehl's Since 1851,10,1,1,0,0,0,0,0.1,False
+P474843,Absolue Soft Cream Revitalizing & Brightening Moisturizer,Lancôme,1,0,0,0,0,0,0,0.0,False
+P474844,Absolue Revitalizing Eye Cream,Lancôme,1,0,0,0,0,0,0,0.0,False
+P474936,Vinopure Oil-Control Moisturizer for Acne Prone Skin,Caudalie,5,0,0,0,0,0,0,0.0,False
+P474937,Vinopure Pore Purifying Gel Cleanser,Caudalie,17,1,0,0,1,0,0,0.058823529411764705,False
+P474938,Vinopure Natural Salicylic Acid Pore Minimizing Serum,Caudalie,44,0,0,0,0,0,0,0.0,False
+P474939,Vinopure Natural Salicylic Acid Pore Minimizing Toner,Caudalie,17,2,1,0,1,0,0,0.11764705882352941,False
+P474953,Abeille Royale Advanced Youth Watery Oil,GUERLAIN,12,2,0,1,0,0,1,0.16666666666666666,False
+P474957,Night Glow Self-Tan Face Mist,Isle of Paradise,1,0,0,0,0,0,0,0.0,False
+P474968,NuFACE Hydrating Aqua Gel,NuFACE,1,0,0,0,0,0,0,0.0,False
+P474970,Hyaluronic Acid + Peptide Lip Treatment Booster,Paula's Choice,3,0,0,0,0,0,0,0.0,False
+P474971,Daily Blemish Repairing Moisturizer,Peace Out,6,0,0,0,0,0,0,0.0,False
+P474972,Symbright Brightening Moisturizer,The INKEY List,1,0,0,0,0,0,0,0.0,False
+P475084,Extra-Firming Energy + Radiance Boosting Moisturizer,Clarins,2,0,0,0,0,0,0,0.0,False
+P475086,BioLumin-C Vitamin-C Gel Moisturizer,Dermalogica,1,0,0,0,0,0,0,0.0,False
+P475112,Pore Clearing Matte Moisturizer with Volcanic Clusters,innisfree,1,0,0,0,0,0,0,0.0,False
+P475124,The Hydrating Infused Emulsion,La Mer,4,0,0,0,0,0,0,0.0,False
+P475143,NUDESKIN 3-Step: Citrus Renew Set For Makeup,NUDESTIX,1,0,0,0,0,0,0,0.0,False
+P475159,Evercalm Redness Relief Serum,REN Clean Skincare,5,1,1,0,0,0,0,0.2,False
+P475172,Overnight Vitalizing Mask,Sulwhasoo,1,0,0,0,0,0,0,0.0,False
+P475181,Glow + Get It Cooling & Brightening Eye Balm,TULA Skincare,2,0,0,0,0,0,0,0.0,False
+P475182,The Cult Classic Purifying Face Cleanser,TULA Skincare,4,0,0,0,0,0,0,0.0,False
+P475184,Hello Radiance Illuminating Serum,TULA Skincare,2,0,0,0,0,0,0,0.0,False
+P475185,24-7 Moisture Hydrating Day & Night Cream,TULA Skincare,10,0,0,0,0,0,0,0.0,False
+P475186,Revive + Rewind Revitalizing Eye Cream,TULA Skincare,1,0,0,0,0,0,0,0.0,False
+P475187,Firm Up Deep Wrinkle Serum,TULA Skincare,2,0,0,0,0,0,0,0.0,False
+P475188,Instant De-Puff Eye Renewal Serum,TULA Skincare,2,0,0,0,0,0,0,0.0,False
+P475189,Secret Solutions Pro-Glycolic 10% Resurfacing Toner,TULA Skincare,2,1,0,1,0,0,0,0.5,False
+P475190,Rose Glow + Get It Cooling & Brightening Eye Balm,TULA Skincare,3,1,0,0,1,0,0,0.3333333333333333,False
+P475192,So Poreless Deep Exfoliating Blackhead Scrub,TULA Skincare,2,0,0,0,0,0,0,0.0,False
+P475194,Brightening Treatment Drops Triple Vitamin C Serum,TULA Skincare,2,0,0,0,0,0,0,0.0,False
+P475196,So Smooth Resurfacing & Brightening Fruit Enzyme Mask,TULA Skincare,2,0,0,0,0,0,0,0.0,False
+P475197,Balancing Act Purifying & pH Balancing Biodegradable Toner Pads,TULA Skincare,1,0,0,0,0,0,0,0.0,False
+P475204,Sensitive Skin Treatment Drops Calming Vitamin B Serum,TULA Skincare,2,0,0,0,0,0,0,0.0,False
+P475540,Honey Halo Moisturizer Jumbo,Farmacy,2,0,0,0,0,0,0,0.0,False
+P475543,Guava Vitamin C Dark Spot Treatment Serum,Glow Recipe,16,2,0,0,1,1,0,0.125,False
+P475589,Ginzing Vitamin C Eye Cream to Brighten and Depuff,Origins,17,1,0,0,1,0,0,0.058823529411764705,False
+P475590,MINI GINZING VITAMIN C EYE CREAM TO BRIGHTEN AND DEPUFF,Origins,1,0,0,0,0,0,0,0.0,False
+P475629,Honey Whip Peptide and Collagen Moisturizer,Wishful,5,0,0,0,0,0,0,0.0,False
+P475630,Mini Mandelic Acid + Superfood Unity Exfoliant,Youth To The People,16,0,0,0,0,0,0,0.0,False
+P475906,The Eye Cream with  TFC8,Augustinus Bader,1,0,0,0,0,0,0,0.0,False
+P475907,The Serum with  TFC8,Augustinus Bader,1,0,0,0,0,0,0,0.0,False
+P475908,Aqua Bomb Overnight Lip Mask,belif,56,6,1,2,0,4,0,0.10714285714285714,True
+P475921,Double Serum Eye Firming & Hydrating Anti-Aging Concentrate,Clarins,20,1,0,0,1,0,0,0.05,False
+P475926,The SturmGlow Kit,Dr. Barbara Sturm,1,0,0,0,0,0,0,0.0,False
+P475932,Milk Marvel Dark Spot Serum with Niacinamide and Vitamin C,EADEM,4,0,0,0,0,0,0,0.0,False
+P475951,Green Tea Hyaluronic Acid Hydrating Serum,innisfree,2,0,0,0,0,0,0,0.0,False
+P476009,Radiant Reveal Clean Brightening Vitamin C Serum,ROSE INC,2,0,0,0,0,0,0,0.0,False
+P476010,Skin Resolution Clean Exfoliating Acid Toner,ROSE INC,1,0,0,0,0,0,0,0.0,False
+P476028,Heavenly Sixteen All-In-One Face Oil,Summer Fridays,3,0,0,0,0,0,0,0.0,False
+P476414,5 Stars Retinol + Niacinamide Eye Serum,Sunday Riley,15,2,0,1,0,0,1,0.13333333333333333,False
+P476415,Acne+ 2% BHA + Azelaic Acid + Niacinamide + AHA Cleanser,Skinfix,8,1,1,0,0,0,0,0.125,False
+P476428,Brightening Dark Spot Vitamin C Serum,Hyper Skin,2,0,0,0,0,0,0,0.0,False
+P476447,Debloat+ Anti-Bloat Supplement with Digestive Enzymes,The Nue Co.,15,0,0,0,0,0,0,0.0,False
+P476459,Forest Lungs Anti-Stress Fragrance Travel Spray,The Nue Co.,3,0,0,0,0,0,0,0.0,False
+P476496,Instant Reset Brightening Overnight Recovery Gel-Cream with Niacinamide Refill,Fenty Skin,1,0,0,0,0,0,0,0.0,False
+P476515,Mini Brightening Dark Spot Vitamin C Serum,Hyper Skin,1,0,0,0,0,0,0,0.0,False
+P476538,Prebiotic + Probiotic Vegan Gut Microbiome Supplement,The Nue Co.,8,1,0,0,0,0,1,0.125,False
+P476553,Skin Filter Vitamin A and Zinc Blemish + Brightening Supplement,The Nue Co.,2,0,0,0,0,0,0,0.0,False
+P476554,Skin Hydrator Ceramide and Hyaluronic Acid Supplement,The Nue Co.,7,0,0,0,0,0,0,0.0,False
+P476680,Face Ball Tension Release Tool,FaceGym,1,0,0,0,0,0,0,0.0,False
+P476681,Hyaluronic Acid Roller Dissolving Microneedling Tool,FaceGym,1,0,0,0,0,0,0,0.0,False
+P476726,Evercalm Gentle Cleansing Gel,REN Clean Skincare,4,0,0,0,0,0,0,0.0,False
+P476733,Mineral Mattescreen Sunscreen SPF 40 PA+++,Supergoop!,1,0,0,0,0,0,0,0.0,False
+P476736,Superkind Fragrance-Free Bio-Barrier Serum,Tata Harper,1,0,0,0,0,0,0,0.0,False
+P476843,Cryo-Recovery Depuffing Eye Serum,Charlotte Tilbury,5,0,0,0,0,0,0,0.0,False
+P476876,Berry Bright Firming Vitamin C Eye Cream,KORA Organics,4,1,0,0,0,1,0,0.25,False
+P476894,NUDESKIN Lemon-Aid Detox & Glow Micro-Peel,NUDESTIX,2,0,0,0,0,0,0,0.0,False
+P477157,Clearly Clean Makeup Removing Cleansing Balm,Farmacy,3,0,0,0,0,0,0,0.0,False
+P477413,GREEN MACHINE insta-glo resurfacing acid mask,iNNBEAUTY PROJECT,1,0,0,0,0,0,0,0.0,False
+P477830,Superberry Dream Cleansing Balm,Youth To The People,8,1,1,0,0,0,0,0.125,False
+P477961,Get That Glow - GloPRO Facial Microneedling Discovery Set,BeautyBio,3,0,0,0,0,0,0,0.0,False
+P477985,A-Gloei Retinol Oil,Drunk Elephant,11,0,0,0,0,0,0,0.0,False
+P478020,Lemon-Aid Makeup-Removing Cleansing Gel,Naturally Serious,1,0,0,0,0,0,0,0.0,False
+P478021,Sleepover Retin-Oil Nighttime Treatment,Naturally Serious,1,0,0,0,0,0,0,0.0,False
+P478239,Vinopure Purifying Clay Mask,Caudalie,1,0,0,0,0,0,0,0.0,False
+P478731,Lactic Acid AHA Exfoliating Serum,Shani Darden Skin Care,6,0,0,0,0,0,0,0.0,False
+P479304,Squalane + Copper Peptide Rapid Plumping Serum,Biossance,6,0,0,0,0,0,0,0.0,False
+P479313,Advanced Retinol + Ferulic Intense Wrinkle Cream,Dr. Dennis Gross Skincare,4,0,0,0,0,0,0,0.0,False
+P479318,10% Niacinamide Night Mask,Farmacy,8,1,0,1,0,0,0,0.125,False
+P479319,Pre-Show Glow Instant Retexturizing 10% AHA Treatment + Reusable Applicator,Fenty Skin,8,1,0,0,0,0,1,0.125,False
+P479327,Plum Plump Hyaluronic Acid Moisturizer,Glow Recipe,13,1,0,1,0,0,0,0.07692307692307693,False
+P479329,Ultra Facial Overnight Hydrating Face Mask with 10.5% Squalane,Kiehl's Since 1851,8,1,0,1,0,0,0,0.125,False
+P479330,Water Sleeping Mask with Squalane,LANEIGE,8,0,0,0,0,0,0,0.0,False
+P479339,Strength Trainer Peptide Boost Moisturizer,OLEHENRIKSEN,14,0,0,0,0,0,0,0.0,False
+P479340,Retinol Face Stick,Peace Out,4,0,0,0,0,0,0,0.0,False
+P479348,Acne+ 2% BHA and Azelaic Acid Acne Spot Treatment,Skinfix,19,0,0,0,0,0,0,0.0,False
+P479351,Daily Dose Hydra-Ceramide Boost + SPF 40 Sunscreen Oil PA+++,Supergoop!,2,0,0,0,0,0,0,0.0,False
+P479352,The Texture Tonic AHA Liquid Exfoliating Treatment,Tatcha,2,0,0,0,0,0,0,0.0,False
+P479353,Hyaluronic Acid Cleanser,The INKEY List,4,0,0,0,0,0,0,0.0,False
+P479354,Omega Water Cream Moisturizer,The INKEY List,16,4,1,0,1,1,2,0.25,False
+P479362,Triple Peptide Hydrating + Firming Oasis Serum with Hyaluronic Acid,Youth To The People,9,0,0,0,0,0,0,0.0,False
+P479632,Pore Remedy PHA Exfoliating Serum,Dr. Jart+,10,1,0,0,1,1,0,0.1,False
+P479633,Pore Remedy Purifying Mud Mask,Dr. Jart+,8,1,1,0,0,0,0,0.125,False
+P479645,Targeted Wrinkle Corrector,Murad,4,2,0,1,1,0,0,0.5,False
+P479688,AHA Peeling Masks,SEPHORA COLLECTION,1,0,0,0,0,0,0,0.0,False
+P479692,Awaken Peptide Depuffing Eye Gel,Dermalogica,5,0,0,0,0,0,0,0.0,False
+P479701,EradiKate Acne Mark Fading Gel with Salicylic Acid,Kate Somerville,2,0,0,0,0,0,0,0.0,False
+P479703,EradiKate Clarifying Acne Gel Cleanser with Salicylic Acid,Kate Somerville,1,1,0,1,0,0,0,1.0,False
+P479705,Even Smoother Glycolic Retinol Resurfacing Peel Pads,Peter Thomas Roth,8,0,0,0,0,0,0,0.0,False
+P479706,Even Smoother Glycolic Retinol Resurfacing Serum,Peter Thomas Roth,16,1,1,0,0,0,0,0.0625,False
+P479722,Mandelic Acid Treatment,The INKEY List,11,1,1,0,0,0,0,0.09090909090909091,False
+P479732,Salicylic Acid 2% Anhydrous Solution Pore Clearing Serum,The Ordinary,7,2,0,1,1,0,0,0.2857142857142857,False
+P479734,Smart Clinical Repair Wrinkle Correcting Eye Cream,CLINIQUE,33,1,0,1,0,0,0,0.030303030303030304,False
+P479839,Revitalizing Supreme+ Youth Power Creme Moisturizer,Estée Lauder,25,2,0,1,1,0,0,0.08,False
+P479840,Hydrating Eye Cream with Hyaluronic Acid,First Aid Beauty,2,0,0,0,0,0,0,0.0,False
+P479841,Floral Recovery Overnight Mask with Squalane,fresh,13,0,0,0,0,0,0,0.0,False
+P479971,Rénergie H.C.F. Triple Serum: For Plumping & Anti-Aging,Lancôme,3,1,0,0,0,1,0,0.3333333333333333,False
+P479974,Brightening Eye Serum,Mario Badescu,1,0,0,0,0,0,0,0.0,False
+P480160,Premier Cru Anti Aging Cream Moisturizer with Hyaluronic Acid,Caudalie,1,0,0,0,0,0,0,0.0,False
+P480162,Cica Recover & Repair Multi-Use Balm,Dior,7,2,0,0,0,0,2,0.2857142857142857,False
+P480177,Super Multi-Corrective Anti-Aging Eye Cream,Kiehl's Since 1851,8,0,0,0,0,0,0,0.0,False
+P480192,Light Aura Vitamin C + Peptide Eye Cream,Summer Fridays,3,0,0,0,0,0,0,0.0,False
+P480274,GENIUS Liquid Skin Resurfacing 2% BHA Toner,Algenist,3,1,0,0,0,1,0,0.3333333333333333,False
+P480278,Rapid Radiance Set,Biossance,6,1,0,1,0,0,0,0.16666666666666666,False
+P480280,Mini Squalane + Omega Repair Deep Hydration Moisturizer,Biossance,1,1,0,0,1,0,0,1.0,False
+P480284,Premier Cru Anti-Aging Serum with Niacinamide and Hyaluronic Acid,Caudalie,3,1,0,0,0,0,1,0.3333333333333333,False
+P480285,Premier Cru Dark Circle Correcting Eye Cream,Caudalie,3,0,0,0,0,0,0,0.0,False
+P480300,Faceshot Electric Microneedling Device + Vitamin Ampoules,FaceGym,1,0,0,0,0,0,0,0.0,False
+P480358,Mini Debloat+ Anti-Bloat Supplement with Digestive Enzymes,The Nue Co.,1,0,0,0,0,0,0,0.0,False
+P480444,Honey Potion Plus Ceramide Hydration Mask,Farmacy,1,0,0,0,0,0,0,0.0,False
+P480447,10 + 10 Moisturizer with 10% Vitamin C + 10% Peptide Complex + Ceramides,iNNBEAUTY PROJECT,6,0,0,0,0,0,0,0.0,False
+P480461,Retinol Youth Renewal Eye Masks,Murad,2,0,0,0,0,0,0,0.0,False
+P480600,Rouge Dior Lip Balm,Dior,1,0,0,0,0,0,0,0.0,False
+P480606,goopglow Cloudberry Exfoliating Jelly Cleanser,goop,4,1,0,1,0,0,0,0.25,False
+P480608,Equilibrium Instant Plumping Eye Mask,Hourglass,4,1,0,0,0,1,0,0.25,False
+P480612,Santorini Grape Poreless Skin Cream,KORRES,44,4,1,1,2,0,0,0.09090909090909091,False
+P480613,The Treatment Lotion,La Mer,6,0,0,0,0,0,0,0.0,False
+P480628,10% Niacinamide Booster,Paula's Choice,3,0,0,0,0,0,0,0.0,False
+P480629,Dark Spots Serum,Peace Out,10,0,0,0,0,0,0,0.0,False
+P480986,Firming Eye Cream with Peptides,SEPHORA COLLECTION,2,0,0,0,0,0,0,0.0,False
+P481058,Mini Melt Moisturizer with Bakuchiol and Squalane,alpyn beauty,1,0,0,0,0,0,0,0.0,False
+P481060,The Eyelighter Concentrate,BeautyBio,1,0,0,0,0,0,0,0.0,False
+P481096,Nova 15% Vitamin C + Turmeric Brightening Serum,Herbivore,3,1,0,0,0,1,0,0.3333333333333333,False
+P481145,Hydration Replenish Microencapsulated Plumping Gel Moisturizer,ROSE INC,1,0,0,0,0,0,0,0.0,False
+P481161,Ultimune Power Infusing Anti-Aging Serum,Shiseido,11,0,0,0,0,0,0,0.0,False
+P481162,Essential Energy Hydrating Cream,Shiseido,4,0,0,0,0,0,0,0.0,False
+P481164,Essential Energy Hydrating Day Cream Broad Spectrum SPF 20,Shiseido,13,0,0,0,0,0,0,0.0,False
+P481169,The Silk Sunscreen Mineral Broad Spectrum SPF 50 PA++++ with Hyaluronic Acid and Niacinamide,Tatcha,7,3,0,0,0,2,2,0.42857142857142855,False
+P481335,Brightening Saffron Serum - Radiant Rani,RANAVAT,4,0,0,0,0,0,0,0.0,False
+P481336,Resurfacing Saffron AHA Masque - Radiant Rani,RANAVAT,2,0,0,0,0,0,0,0.0,False
+P481340,Alpha Beta AHA/BHA Daily Cleansing Gel,Dr. Dennis Gross Skincare,16,2,1,1,0,0,0,0.125,False
+P481341,Alpha Beta Daily Moisturizer,Dr. Dennis Gross Skincare,2,1,0,0,1,0,0,0.5,False
+P481348,Clinical 0.3% Retinol + 2% Bakuchiol Treatment,Paula's Choice,2,0,0,0,0,0,0,0.0,False
+P481354,Renewing Bakuchi Crème - Eternal Reign,RANAVAT,4,0,0,0,0,0,0,0.0,False
+P481363,Smoothing Facial Polish - Imperial Glow,RANAVAT,3,0,0,0,0,0,0,0.0,False
+P481366,Isle Glow Face Moisturizer SPF 45 with Sea Moss and Niacinamide,CAY SKIN,3,0,0,0,0,0,0,0.0,False
+P481367,Isle Lip Balm SPF 30 with Sea Moss and Aloe Stem Cells,CAY SKIN,1,0,0,0,0,0,0,0.0,False
+P481371,Balancing Crème Cleanser - Luminous Ceremony,RANAVAT,2,0,0,0,0,0,0,0.0,False
+P481376,Mini Alpha Beta AHA/BHA Daily Cleansing Gel,Dr. Dennis Gross Skincare,1,0,0,0,0,0,0,0.0,False
+P481390,Omega+ Complex Moisturizer,Paula's Choice,1,0,0,0,0,0,0,0.0,False
+P481408,The Canopy Humidifier Starter Set,CANOPY,1,0,0,0,0,0,0,0.0,False
+P481697,Circular Hydration Serum with Hyaluronic Acid,Dermalogica,5,1,0,1,0,0,0,0.2,False
+P481699,Cicapair Tiger Grass Calming Serum Mask,Dr. Jart+,2,0,0,0,0,0,0,0.0,False
+P481700,Cicapair Redness Rescue Kit,Dr. Jart+,3,0,0,0,0,0,0,0.0,False
+P481701,Cloud Cushion Plush Moisturizer with Ceramides + Peptides,EADEM,2,0,0,0,0,0,0,0.0,False
+P481703,Black Tea Corset Cream Firming Moisturizer,fresh,1,0,0,0,0,0,0,0.0,False
+P481710,Fade and Glow AHA Mask,Hyper Skin,1,0,0,0,0,0,0,0.0,False
+P481712,Party Recharge Cryo Me Crazy Under-eye Masks,INC.redible,1,0,0,0,0,0,0,0.0,False
+P481732,Radiance Vitamin C Glow Serum,REN Clean Skincare,2,0,0,0,0,0,0,0.0,False
+P481739,Barrier+ Skin Barrier Niacinamide Restoring Gel Cream,Skinfix,18,2,2,0,0,0,0,0.1111111111111111,False
+P481742,Advanced Retinol Daily Repair Face Moisturizer Broad Spectrum SPF 30,StriVectin,1,0,0,0,0,0,0,0.0,False
+P481743,Peptight Tightening Neck Serum Roller,StriVectin,1,0,0,0,0,0,0,0.0,False
+P481817,"Beauty Elixir Prep, Set, Glow Face Mist",Caudalie,60,5,0,2,0,2,1,0.08333333333333333,True
+P481825,Hydro UV Defense Sunscreen Broad Spectrum SPF 50+,LANEIGE,2,0,0,0,0,0,0,0.0,False
+P481828,Nudescreen Daily Mineral Veil SPF 30,NUDESTIX,1,0,0,0,0,0,0,0.0,False
+P481830,Self-Tan Luxe Whipped Crème Mousse,St. Tropez,2,0,0,0,0,0,0,0.0,False
+P481831,Tan Tonic Glow Drops,St. Tropez,10,0,0,0,0,0,0,0.0,False
+P481832,Gradual Tan Watermelon Daily Firming Lotion,St. Tropez,4,0,0,0,0,0,0,0.0,False
+P481834,Concentrated Ginseng Renewing Cream Classic,Sulwhasoo,2,0,0,0,0,0,0,0.0,False
+P481972,La Mousse OFF/ON Foaming Face Cleanser,Dior,7,0,0,0,0,0,0,0.0,False
+P481975,Alpha Beta Daily Essentials - Universal,Dr. Dennis Gross Skincare,1,0,0,0,0,0,0,0.0,False
+P481989,Watermelon Glow Niacinamide Sunscreen SPF 50,Glow Recipe,11,1,0,0,0,1,0,0.09090909090909091,False
+P482005,Fan Club - multi-symptom menopause support,HUM Nutrition,2,0,0,0,0,0,0,0.0,False
+P482006,Dewy Glow Moisturizer with Cherry Blossom & Niacinamide,innisfree,5,0,0,0,0,0,0,0.0,False
+P482008,Self-Tanning Oil Mist,Isle of Paradise,3,0,0,0,0,0,0,0.0,False
+P482061,Max Clear Invisible Priming Sunscreen Broad Spectrum SPF 45,Peter Thomas Roth,5,1,0,0,0,0,1,0.2,False
+P482074,Dream Oasis Deep Hydration Serum,Summer Fridays,11,0,0,0,0,0,0,0.0,False
+P482260,Rice Drops Face Oil Hydrating Serum,DAMDAM,3,0,0,0,0,0,0,0.0,False
+P482264,Cookies N Clean Whipped Clay Pore Detox Face Mask with Salicylic Acid + Charcoal,Fenty Skin,5,0,0,0,0,0,0,0.0,False
+P482269,Get Even Sun Milk SPF 33,Josie Maran,3,0,0,0,0,0,0,0.0,False
+P482298,Dr. Andrew Weil for Origins Mega-Mushroom Relief & Resilience Soothing Treatment Lotion,Origins,11,1,0,0,1,0,0,0.09090909090909091,False
+P482311,Large Supplement Case,SEPHORA COLLECTION,1,0,0,0,0,0,0,0.0,False
+P482312,Facial Razor Set,SEPHORA COLLECTION,4,0,0,0,0,0,0,0.0,False
+P482320,Mini Glowscreen Sunscreen SPF 40 PA+++ with Hyaluronic Acid + Niacinamide,Supergoop!,1,0,0,0,0,0,0,0.0,False
+P482322,Mini Mineral Mattescreen Sunscreen SPF 40 PA+++,Supergoop!,1,0,0,0,0,0,0,0.0,False
+P482323,(Re) Setting Refreshing Mist SPF 40,Supergoop!,5,0,0,0,0,0,0,0.0,False
+P482325,Every. Single. Face. Watery Lotion SPF 50,Supergoop!,5,0,0,0,0,0,0,0.0,False
+P482327,Mini Squalane Cleanser,The Ordinary,6,0,0,0,0,0,0,0.0,False
+P482328,Mini Natural Moisturizing Factors + HA,The Ordinary,4,0,0,0,0,0,0,0.0,False
+P482329,Retinal + Niacinamide Youth Serum,Youth To The People,9,1,0,0,1,0,0,0.1111111111111111,False
+P482510,The Ultimate Soothing Cream,Augustinus Bader,2,0,0,0,0,0,0,0.0,False
+P482529,Micro Essence Treatment Lotion with Bio-Ferment,Estée Lauder,5,3,0,1,0,2,0,0.6,False
+P482535,Strawberry Smooth BHA + AHA Salicylic Acid Serum,Glow Recipe,22,1,1,0,0,0,0,0.045454545454545456,False
+P482540,Correct & Protect Broad Spectrum SPF 45| PA++++,Murad,6,0,0,0,0,0,0,0.0,False
+P482551,C.E.O. Afterglow Brightening Vitamin C Moisturizer,Sunday Riley,5,0,0,0,0,0,0,0.0,False
+P482552,The Clarifying Clay Mask Exfoliating Pore Treatment,Tatcha,2,0,0,0,0,0,0,0.0,False
+P482675,Active Blast Concentrated Collagen Daily Treatment,FaceGym,1,0,0,0,0,0,0,0.0,False
+P482676,10% Waterless Vitamin C Serum,Farmacy,6,2,0,0,1,2,0,0.3333333333333333,False
+P482681,Bye Bye Makeup 3-in-1 Makeup Melting Cleansing Balm,IT Cosmetics,3,0,0,0,0,0,0,0.0,False
+P482692,Water Bank Blue Hyaluronic Serum,LANEIGE,3,0,0,0,0,0,0,0.0,False
+P482693,Water Bank Blue Hyaluronic Cream Moisturizer,LANEIGE,9,2,0,2,0,0,0,0.2222222222222222,False
+P482695,Water Bank Blue Hyaluronic Gel Moisturizer,LANEIGE,1,0,0,0,0,0,0,0.0,False
+P482739,Urban Environment Oil-Free Sunscreen Broad-Spectrum SPF 42,Shiseido,23,3,0,2,2,0,0,0.13043478260869565,False
+P482741,Urban Environment Oil-Free Mineral Sunscreen Broad-Spectrum SPF 42,Shiseido,7,1,0,1,1,0,0,0.14285714285714285,False
+P482742,Urban Environment Fresh-Moisture Sunscreen Broad-Spectrum SPF 42,Shiseido,17,1,0,0,1,0,0,0.058823529411764705,False
+P482753,Protect + Glow Daily Sunscreen Gel Broad Spectrum SPF 30,TULA Skincare,1,0,0,0,0,0,0,0.0,False
+P482754,Mineral Magic Oil-Free Mineral Sunscreen Fluid Broad Spectrum SPF 30,TULA Skincare,1,1,0,0,0,1,0,1.0,False
+P482755,Claydate Detoxifying & Toning Face Mask Stick,TULA Skincare,1,0,0,0,0,0,0,0.0,False
+P483057,COOLA Organic Liplux Classic Sunscreen Lip Oil SPF 30,COOLA,1,0,0,0,0,0,0,0.0,False
+P483060,Lip Comfort Hydrating Oil,Clarins,1,0,0,0,0,0,0,0.0,False
+P483092,Glow Peel Pads with AHA + PHA,SEPHORA COLLECTION,2,0,0,0,0,0,0,0.0,False
+P483127,Retinol Remix 1% Retinol Treatment With Peptide & Tranexamic Acid,iNNBEAUTY PROJECT,3,0,0,0,0,0,0,0.0,False
+P483136,Targeted Anti-Aging Bakuchiol Serum,SEPHORA COLLECTION,4,0,0,0,0,0,0,0.0,False
+P483137,Targeted Dark Spots Serum with Enzymes,SEPHORA COLLECTION,6,0,0,0,0,0,0,0.0,False
+P483138,Targeted Pores Serum with BHA + PHA,SEPHORA COLLECTION,4,0,0,0,0,0,0,0.0,False
+P483146,Ultra Glow Toner with Vitamins C + E,SEPHORA COLLECTION,2,0,0,0,0,0,0,0.0,False
+P483453,Shave Starter Set,Hanni,3,0,0,0,0,0,0,0.0,False
+P483455,The Weighted Razor Kit,Hanni,5,0,0,0,0,0,0,0.0,False
+P483457,Shave Pillow Moisturizing Body Gel,Hanni,7,0,0,0,0,0,0,0.0,False
+P483496,Salicylic Acid 2% Exfoliating Blemish Solution,The Ordinary,2,0,0,0,0,0,0,0.0,False
+P483643,Willow & Sweet Agave Plumping Lip Mask,alpyn beauty,4,0,0,0,0,0,0,0.0,False
+P483658,Mineral Sunscreen Zinc Oxide Broad Spectrum SPF 30,First Aid Beauty,6,1,0,1,1,0,0,0.16666666666666666,False
+P483661,Moon Fruit 1% Bakuchiol + Peptides Retinol Alternative Serum,Herbivore,4,0,0,0,0,0,0,0.0,False
+P483664,Midnight  Recovery Omega-Rich Cloud Cream,Kiehl's Since 1851,1,0,0,0,0,0,0,0.0,False
+P483679,Truth Barrier Booster Orange Ferment Vitamin C Essence,OLEHENRIKSEN,6,0,0,0,0,0,0,0.0,False
+P483696,Gentle Micellar Antioxidant Cleanser,The Outset,1,0,0,0,0,0,0,0.0,False
+P483697,Firming Vegan Collagen Prep Serum,The Outset,1,0,0,0,0,0,0,0.0,False
+P483698,Nourishing Squalane Daily Moisturizer,The Outset,2,0,0,0,0,0,0,0.0,False
+P483699,Restorative Niacinamide Night Cream,The Outset,1,0,0,0,0,0,0,0.0,False
+P483700,Smoothing Vitamin C Eye + Expression Lines Cream,The Outset,2,0,0,0,0,0,0,0.0,False
+P483708,Mini Essential Comfort Firming Cream,Sulwhasoo,2,0,0,0,0,0,0,0.0,False
+P484033,Mini Squalane + Vitamin C Rose Firming Oil,Biossance,1,0,0,0,0,0,0,0.0,False
+P484055,Water Bank Blue Hyaluronic Hydration Set,LANEIGE,2,0,0,0,0,0,0,0.0,False
+P484067,Evercalm Barrier Support Face Oil,REN Clean Skincare,4,0,0,0,0,0,0,0.0,False
+P484076,Ultimate Sun Protector SPF 50+ Sunscreen Duo,Shiseido,1,0,0,0,0,0,0,0.0,False
+P484081,Eye Recharge + Replenish Pro-Ferm Overnight Eye Cream with Bakuchiol and Peptides,TULA Skincare,1,0,0,0,0,0,0,0.0,False
+P500002,Brighten. Tighten. Hydrate. 3-Piece Set,JLo Beauty,1,0,0,0,0,0,0,0.0,False
+P500019,The True Cream - Aqua Bomb Sunscreen Broad Spectrum SPF 50,belif,5,0,0,0,0,0,0,0.0,False
+P500039,The Neck Serum - With 5 Peptides | 9% Peptide Blend,Nécessaire,2,0,0,0,0,0,0,0.0,False
+P500055,Active Algae Lightweight Moisturizer,KORA Organics,2,0,0,0,0,0,0,0.0,False
+P500094,Hydrating Oil-Free Gel Moisturizer,Community Sixty-Six,5,0,0,0,0,0,0,0.0,False
+P500096,Oil Control Moisturizer with Niacinamide,Community Sixty-Six,1,0,0,0,0,0,0,0.0,False
+P500098,Makeup Melting Balm Cleanser,Community Sixty-Six,5,1,0,1,0,0,0,0.2,False
+P500109,Hydrating Caffeine Eye Cream,Community Sixty-Six,1,0,0,0,0,0,0,0.0,False
+P500112,N°41 Facial Sunscreen Mist with SPF 41,HABIT,3,0,0,0,0,0,0,0.0,False
+P500113,Detoxifying AHA/BHA Gel Cleanser,Community Sixty-Six,2,0,0,0,0,0,0,0.0,False
+P500114,Retinol Resurfacing Night Moisturizer,Community Sixty-Six,5,1,1,0,0,0,0,0.2,False
+P500117,N°38 Facial Sunscreen Mist with SPF 38,HABIT,1,0,0,0,0,0,0,0.0,False
+P500121,SOS Intensive Redness Relief Serum,Tower 28 Beauty,9,0,0,0,0,0,0,0.0,False
+P500138,Polypeptide-121 Future Cream with Peptides and Ceramides,Youth To The People,4,1,0,1,0,0,0,0.25,False
+P500160,Mineral Sun Defense Moisturizer Broad Spectrum SPF 30,Naturally Serious,2,1,0,1,1,0,0,0.5,False
+P500240,Daily Milkfoliant Exfoliator,Dermalogica,3,0,0,0,0,0,0,0.0,False
+P500245,C Beyond Triple Serum SPF 40 Mineral Sunscreen with Vitamin C 10% + Niacinamide,ILIA,7,0,0,0,0,0,0,0.0,False
+P500287,Isle Body Oil SPF 30 with Sea Moss and Squalane,CAY SKIN,1,0,0,0,0,0,0,0.0,False
+P500288,1% Vitamin A Retinol Serum,Farmacy,5,0,0,0,0,0,0,0.0,False
+P500307,Cherry Treat Conditioning + Strengthening Lip Oil,Fenty Skin,4,0,0,0,0,0,0,0.0,False
+P500318,That Overnight Hustle AHA + BHA Resurfacer,JLo Beauty,2,0,0,0,0,0,0,0.0,False
+P500329,Plump + Juicy Lip Booster Buttery Treatment,Kosas,2,0,0,0,0,0,0,0.0,False
+P500428,Lift & Contour 1% Bakuchiol & Peptide Eye Serum,Wishful,1,0,0,0,0,0,0,0.0,False
+P500445,Prep Set Tan Tanning Mist with Hyaluronic Acid,Iconic London,1,0,0,0,0,0,0,0.0,False
+P500471,Brume de Beauté Beauty Mist,Gucci,2,1,0,1,0,0,0,0.5,False
+P500502,SuperFruit Exfoliating Tonic 8% AHA Solution,ROSE Ingleton MD,1,0,0,0,0,0,0,0.0,False
+P500613,Banana Bright+ Vitamin C Eye Crème,OLEHENRIKSEN,5,1,0,1,0,0,0,0.2,False
+P500614,Gentle Brightening Gel Cleanser with Mandelic Acid,Hyper Skin,1,0,0,0,0,0,0,0.0,False
+P500626,Melting Cleansing Balm Cleanse + Balance,SEPHORA COLLECTION,5,0,0,0,0,0,0,0.0,False
+P500633,Tea Elixir Niacinamide & Hyaluronic Acid Anti-Aging Serum,fresh,14,1,0,0,0,1,0,0.07142857142857142,False
+P500687,Keep It Clean Hydrating Gel Cleanser with Ceramides & 10 Amino Acids,iNNBEAUTY PROJECT,4,1,0,0,1,0,0,0.25,False
+P500696,Eye Revival Brightening Eye Cream,ROSE INC,1,0,0,0,0,0,0,0.0,False
+P500701,Advanced Night Repair Eye Gel-Cream,Estée Lauder,32,6,1,0,5,0,0,0.1875,True
+P500705,Skin Changer Succinic Acid Essence-Toner,FaceGym,1,1,0,1,0,0,0,1.0,False
+P500716,10 Day Results Kit,Algenist,1,0,0,0,0,0,0,0.0,False
+P500718,Smart Clinical Repair Wrinkle Correcting Cream,CLINIQUE,23,2,0,0,2,0,0,0.08695652173913043,False
+P500744,Clean Lip Balm & Scrub,SEPHORA COLLECTION,2,0,0,0,0,0,0,0.0,False
+P500746,Hydrating Serum with Hyaluronic Acid,First Aid Beauty,2,0,0,0,0,0,0,0.0,False
+P500756,10% Vitamin C Brightening Serum,First Aid Beauty,3,0,0,0,0,0,0,0.0,False
+P500757,Microneedling Anti-Wrinkle Retinol Patches,Peace Out,26,0,0,0,0,0,0,0.0,False
+P500777,Sugar Lip Balm Hydrating Treatment,fresh,6,1,0,1,0,0,0,0.16666666666666666,False
+P500778,N°39 Facial Sunscreen Mist with SPF 39,HABIT,1,0,0,0,0,0,0,0.0,False
+P500785,Vitamin C Skincare Set,SEPHORA COLLECTION,1,0,0,0,0,0,0,0.0,False
+P500857,Deep Relief Acne Treatment with Salicylic Acid,Murad,44,2,1,0,0,0,1,0.045454545454545456,False
+P500894,Fat Water Hydrating Milky Toner Essence with Hyaluronic Acid + Tamarind,Fenty Skin,5,0,0,0,0,0,0,0.0,False
+P500988,Moon Dew 1% Bakuchiol + Peptides Retinol Alternative Eye Cream,Herbivore,3,0,0,0,0,0,0,0.0,False
+P500993,"The Sunscreen - 100% Mineral, Broad Spectrum SPF 30 with 20% Non-Nano Zinc, Hyaluronic Acid and Niacinamide",Nécessaire,2,0,0,0,0,0,0,0.0,False
+P501004,Youthful Active Roller with Niacinamide,FaceGym,1,0,0,0,0,0,0,0.0,False
+P501005,Premium BB Tinted Moisturizer with Niacinamide and SPF 40,Dr. Jart+,5,1,1,0,0,0,0,0.2,False
+P501024,Hydrating Active Roller with Hyaluronic Acid,FaceGym,2,0,0,0,0,0,0,0.0,False
+P501028,Ceramighty  AF Eye Cream with Ceramides,Drunk Elephant,10,1,0,0,0,1,0,0.1,False
+P501029,Retinol Fast-Release Wrinkle Reducing Night Serum,Kiehl's Since 1851,5,1,0,1,0,0,0,0.2,False
+P501030,Radian-C Brightening Treatment Essence,LANEIGE,2,0,0,0,0,0,0,0.0,False
+P501031,Pore Remedy 5% Multi-Acid Radiance Peel,Dr. Jart+,3,0,0,0,0,0,0,0.0,False
+P501157,Vitamin C Lactic Firm & Bright Eye Treatment,Dr. Dennis Gross Skincare,5,1,0,0,0,1,0,0.2,False
+P501165,SHIKULIME Mega Hydrating Moisturizer,WASO,8,0,0,0,0,0,0,0.0,False
+P501166,Vitamin C Lactic Oil-Free Radiant Moisturizer,Dr. Dennis Gross Skincare,2,0,0,0,0,0,0,0.0,False
+P501169,Vitamin C Lactic 15% Firm & Bright Serum,Dr. Dennis Gross Skincare,3,1,0,1,0,0,0,0.3333333333333333,False
+P501170,SHIKULIME Color Control Oil-Free Moisturizer SPF 30,WASO,4,0,0,0,0,0,0,0.0,False
+P501171,YUZU-C Beauty Sleeping Mask,WASO,6,1,0,1,0,0,0,0.16666666666666666,False
+P501176,Soft Clean Infusion Hydrating Treatment Lotion,Estée Lauder,3,0,0,0,0,0,0,0.0,False
+P501178,YUZU-C Glow-On Shot Serum,WASO,6,1,1,0,0,0,0,0.16666666666666666,False
+P501187,SHIKULIME Gel-to-Oil Cleanser,WASO,4,0,0,0,0,0,0,0.0,False
+P501188,SATOCANE Pore Purifying Scrub Mask,WASO,4,0,0,0,0,0,0,0.0,False
+P501189,KOSHIRICE Acne Calming Spot Treatment,WASO,11,0,0,0,0,0,0,0.0,False
+P501190,Vitamin C Lactic Dewy Deep Cream,Dr. Dennis Gross Skincare,2,0,0,0,0,0,0,0.0,False
+P501199,YUZU-C Eye Awakening Essence,WASO,7,0,0,0,0,0,0,0.0,False
+P501213,Squalane + Retinol Night Serum,Biossance,5,0,0,0,0,0,0,0.0,False
+P501236,Abeille Royale Anti-Aging Double R Advanced Serum,GUERLAIN,4,0,0,0,0,0,0,0.0,False
+P501243,GOOPGLOW Exfoliating Dark Spot Sleep Serum,goop,5,1,0,1,0,0,0,0.2,False
+P501254,Watermelon Glow AHA Night Treatment,Glow Recipe,6,0,0,0,0,0,0,0.0,False
+P501282,C5 Super Boost Vitamin C Moisturizer,Paula's Choice,3,0,0,0,0,0,0,0.0,False
+P501288,C5 Super Boost Vitamin C Eye Cream,Paula's Choice,5,0,0,0,0,0,0,0.0,False
+P501316,Beauty Sleep Overnight Repair Treatment Cream with AHA's and Vitamin C,TULA Skincare,1,0,0,0,0,0,0,0.0,False
+P501321,Luxury Sun Ritual Pore Smoothing Sunscreen SPF 30,Saint Jane Beauty,3,0,0,0,0,0,0,0.0,False
+P501421,Dew Dream- Hydrating Makeup Removing Cleansing Balm with Tiger Grass,EADEM,1,1,1,0,0,0,0,1.0,False
+P501518,Calming Herbal Repair Overnight Recovery Balm for Skin Barrier Support,Mount Lai,1,0,0,0,0,0,0,0.0,False
+P501581,Cocoa Cleans'r Soothing All-Over Cleansing Bar,Fenty Skin,2,1,1,0,0,0,0,0.5,False
+P501587,Deepwater Nourishing Lip Mask with Sea Moss and Aloe Stem Cells,CAY SKIN,2,1,0,0,1,0,0,0.5,False
+P501591,The Littles Skincare Travel Set,Drunk Elephant,1,0,0,0,0,0,0,0.0,False
+P501760,Guava Vitamin C Bright-Eye Gel Cream,Glow Recipe,13,2,0,0,1,1,0,0.15384615384615385,False
+P501781,Instant Pore Perfector,Peace Out,4,0,0,0,0,0,0,0.0,False
+P501790,Pillowgasm Vitamin-Rich Cherry Glow Sleep Mask,Wishful,3,0,0,0,0,0,0,0.0,False
+P502237,Head-To-Toe AfterGLO Set,BeautyBio,1,0,0,0,0,0,0,0.0,False
+P502326,Dynamic Skin Recovery SPF50 Moisturizer,Dermalogica,3,1,0,1,0,0,0,0.3333333333333333,False
+P502395,Concentrated Ginseng Renewing Serum,Sulwhasoo,2,0,0,0,0,0,0,0.0,False
+P502479,Kombucha + 10% AHA Liquid Exfoliant with Lactic Acid and Glycolic Acid,Youth To The People,2,0,0,0,0,0,0,0.0,False
+P502640,Microdermabrasion Renewing Age-Defying Face Exfoliator,Dr. Brandt Skincare,1,0,0,0,0,0,0,0.0,False
+P502656,Secret Sauce Moisturizer,IT Cosmetics,18,2,0,0,2,0,0,0.1111111111111111,False
+P502691,SuperSolutions 1% Retinol Serum,The INKEY List,6,0,0,0,0,0,0,0.0,False
+P502710,SuperSolutions 20% Niacinamide Serum,The INKEY List,3,1,0,1,0,0,0,0.3333333333333333,False
+P502741,SuperSolutions 10% Azelaic Serum Redness Relief Solution,The INKEY List,4,0,0,0,0,0,0,0.0,False
+P502745,Plump + Juicy Vegan Collagen + Probiotic Spray-On Serum,Kosas,1,0,0,0,0,0,0,0.0,False
+P502749,SuperSolutions 5% Benzoyl Peroxide Cleanser Acne Solution,The INKEY List,6,0,0,0,0,0,0,0.0,False
+P502761,Advanced Génifique Night Cream with Triple Ceramide Complex,Lancôme,6,0,0,0,0,0,0,0.0,False
+P502852,NuFACE Mini+ Petite Facial Toning Device,NuFACE,1,1,1,0,0,0,0,1.0,False
+P502966,Great Skin Instant Glow Serum with Niacinamide and Hyaluronic Acid,MERIT,7,1,0,0,0,1,0,0.14285714285714285,False
+P502978,Youth Stacks: Brighter Tomorrow Duo for Dullness,Youth To The People,1,1,1,0,0,0,0,1.0,False
+P502997,Salicylic Acid Acne Treatment Serum,Peace Out,4,0,0,0,0,0,0,0.0,False
+P503197,Juneberry & Collagen Hydrating Cold Cream Cleanser,alpyn beauty,2,0,0,0,0,0,0,0.0,False
+P503226,Sugar Triple-Action Lip Serum Advanced Therapy,fresh,1,0,0,0,0,0,0,0.0,False
+P503250,Watch Ya Tone 5% Niacinamide Dark Spot Serum with Vitamin C,Fenty Skin,2,0,0,0,0,0,0,0.0,False
+P503294,Day Dream Vitamin C + Hydration Serum Duo 2.0,Drunk Elephant,1,0,0,0,0,0,0,0.0,False
+P503634,Avocado Ceramide Moisture Barrier Cleanser,Glow Recipe,16,0,0,0,0,0,0,0.0,False
+P503642,Squalane + Vitamin C Rose Brightening Moisturizer,Biossance,2,0,0,0,0,0,0,0.0,False
+P503651,Dewtopia 5% AHA Firming Night Crème,OLEHENRIKSEN,5,0,0,0,0,0,0,0.0,False
+P503655,Mini Grape Water Moisturizing Face Mist,Caudalie,1,0,0,0,0,0,0,0.0,False
+P503657,Premier Cru Skin Barrier Rich Moisturizer with Bio-Ceramides,Caudalie,1,0,0,0,0,0,0,0.0,False
+P503668,Barrier+ Triple Lipid + Collagen + Niacinamide Activating Serum,Skinfix,2,1,1,0,0,0,0,0.5,False
+P503683,Acne Salicylic Acid Day & Night Duo,Peace Out,2,0,0,0,0,0,0,0.0,False
+P503692,Plush Puddin’ Intensive Recovery Lip Mask With Pomegranate Sterols + Vitamin E,Fenty Skin,11,2,0,0,0,2,0,0.18181818181818182,False
+P503693,Bouncy Brightfacial Brightening Mask with 10% Azelaic Acid + 1% Salicylic Acid,Drunk Elephant,8,1,0,0,0,0,1,0.125,False
+P503721,Salicylic Acid Acne Day Dots,Peace Out,18,0,0,0,0,0,0,0.0,False
+P503726,B3 Nice 10% Niacinamide Serum,Sunday Riley,18,4,0,0,0,4,1,0.2222222222222222,False
+P503747,Take The Day Off Charcoal Cleansing Balm Makeup Remover,CLINIQUE,1,0,0,0,0,0,0,0.0,False
+P503809,Bounce-Boosting Serum with Collagen + Peptides,First Aid Beauty,3,0,0,0,0,0,0,0.0,False
+P503814,Dynamic Skin Retinol Serum,Dermalogica,8,1,1,0,0,0,0,0.125,False
+P503827,Midnight Ritual Retinol Renewal Serum,Summer Fridays,2,0,0,0,0,0,0,0.0,False
+P503865,Bright & Tight Dark Circle Firming Eye Cream with Vitamin C & Peptides,iNNBEAUTY PROJECT,4,1,0,0,0,0,1,0.25,False
+P503867,Retinol Firming Cream Treatment with Peptides + Hyaluronic Acid,LANEIGE,2,0,0,0,0,0,0,0.0,False
+P503868,BTS |  Amorepacific Lip Sleeping Mask Lip & Pop Edition Set,LANEIGE,1,0,0,0,0,0,0,0.0,False
+P503878,Pout Preserve Peptide Lip Treatment,OLEHENRIKSEN,3,0,0,0,0,0,0,0.0,False
+P503879,Wake Up Honey Eye Cream with Brightening Vitamin C,Farmacy,2,0,0,0,0,0,0,0.0,False
+P503890,Green Tea Hyaluronic Acid Hydrating Toner,innisfree,2,0,0,0,0,0,0,0.0,False
+P503891,Green Tea Hyaluronic Acid Hydrating Moisturizer,innisfree,5,0,0,0,0,0,0,0.0,False
+P503892,Instant Hydration Set,Biossance,1,0,0,0,0,0,0,0.0,False
+P503913,Ultra Facial Advanced Repair Barrier Cream,Kiehl's Since 1851,9,0,0,0,0,0,0,0.0,False
+P503923,Super Nova 5% THD Vitamin C + Caffeine Brightening Eye Cream,Herbivore,3,1,0,1,0,0,0,0.3333333333333333,False
+P503926,The Face Cream Mask,Augustinus Bader,1,0,0,0,0,0,0,0.0,False
+P503936,Black Tea Anti-Aging Moisturizer with Retinol-Alternative BT Matrix,fresh,7,2,0,1,0,0,1,0.2857142857142857,False
+P503991,Algae + Moringa Universal Hydrating Face Oil,MARA,2,1,0,1,0,0,0,0.5,False
+P503992,Chia + Moringa Algae Enzyme Cleansing Oil,MARA,4,0,0,0,0,0,0,0.0,False
+P503999,Capture Totale Le Sérum Anti-Aging Serum,Dior,5,0,0,0,0,0,0,0.0,False
+P504001,Ceramidin Skin Barrier Serum Toner,Dr. Jart+,7,1,1,0,0,0,0,0.14285714285714285,False
+P504007,Ceramidin Skin Barrier Moisturizing Cream,Dr. Jart+,16,1,0,0,1,0,0,0.0625,False
+P504023,Algae + Zinc Sea Kale Mineral Sunscreen Sérum SPF 30,MARA,2,0,0,0,0,0,0,0.0,False
+P504028,Multi-Peptide Eye Serum,The Ordinary,4,0,0,0,0,0,0,0.0,False
+P504042,Ceramidin Skin Barrier Moisturizing Mask,Dr. Jart+,7,0,0,0,0,0,0,0.0,False
+P504043,Hydrabarrier Nourishing Face Oil,OLEHENRIKSEN,4,0,0,0,0,0,0,0.0,False
+P504044,Pro-Retinol Megamoisture Face Cream,Josie Maran,3,0,0,0,0,0,0,0.0,False
+P504045,Daily Dose Bioretinol + Mineral SPF 40 with Bakuchiol,Supergoop!,4,0,0,0,0,0,0,0.0,False
+P504050,Advanced Retinol Nightly Multi Correct Serum,StriVectin,1,0,0,0,0,0,0,0.0,False
+P504056,"Perfect Canvas Smooth, Prep & Plump Essence",REN Clean Skincare,1,0,0,0,0,0,0,0.0,False
+P504064,Ceramidin Cream-Infused Mask,Dr. Jart+,5,1,0,0,1,0,0,0.2,False
+P504071,Bright Start Retinol Alternative Brightening Eye Cream,ILIA,3,0,0,0,0,0,0,0.0,False
+P504073,Ultralight Moisture-Boosting Botanical Oil,The Outset,2,0,0,0,0,0,0,0.0,False
+P504076,Exfoliating Revitalizing & Energizing Caffeine Micro Polish,The Outset,2,0,0,0,0,0,0,0.0,False
+P504125,Strawberry BHA Pore-Smooth Blur Drops,Glow Recipe,8,0,0,0,0,0,0,0.0,False
+P504134,Sea Silk Lip Balm,MARA,3,0,0,0,0,0,0,0.0,False
+P504171,Fruit Babies Bestsellers Kit,Glow Recipe,4,1,1,0,0,0,0,0.25,False
+P504199,Plankton + PHAFlower Acid Algae Serum,MARA,1,1,0,0,1,0,0,1.0,False
+P504208,Midnight to Morning Hydration Set,LANEIGE,3,0,0,0,0,0,0,0.0,False
+P504212,Berries n' Choco Kisses Set,LANEIGE,3,0,0,0,0,0,0,0.0,False
+P504325,Glowy Skin Prep Besties Set,Glow Recipe,1,0,0,0,0,0,0,0.0,False
+P504421,Overnight Hydrating Mask,SEPHORA COLLECTION,6,0,0,0,0,0,0,0.0,False
+P504429,Hydrating Serum,SEPHORA COLLECTION,2,0,0,0,0,0,0,0.0,False
+P504433,Pro Collagen Multi-Peptide Booster,Paula's Choice,2,0,0,0,0,0,0,0.0,False
+P504446,Restoring Moonseed Treatment - L’Immortale Empress,RANAVAT,1,0,0,0,0,0,0,0.0,False
+P504523,Futuredew Facial Oil-Serum Hybrid,Glossier,1,0,0,0,0,0,0,0.0,False
+P504524,Milky Jelly Gentle Gel Face Cleanser,Glossier,1,0,0,0,0,0,0,0.0,False
+P504575,PRO ACV Healthy Gut Vegan Gummies with 100% Organic Apple Cider Vinegar and Probiotics,HUM Nutrition,3,0,0,0,0,0,0,0.0,False
+P504639,Banana Bright+ Vitamin CC Eye Sticks,OLEHENRIKSEN,1,1,0,0,1,0,0,1.0,False
+P504644,"Personalized Cleanser, SPF Day Moisturizer, Night Cream Set",PROVEN Skincare,4,0,0,0,0,0,0,0.0,False
+P504794,After Baume Moisture Barrier Recovery Cream,Glossier,3,1,1,0,0,0,0,0.3333333333333333,False
+P504810,Priming Moisturizer Balance Oil-Control Gel-Cream,Glossier,1,0,0,0,0,0,0,0.0,False
+P504815,Universal Pro-Retinol Overnight Renewing Treatment,Glossier,1,1,0,0,1,0,0,1.0,False
+P504849,Plumping Power Duo,Glow Recipe,1,0,0,0,0,0,0,0.0,False
+P504892,Refine AHA + BHA Texture & Pore Serum,iNNBEAUTY PROJECT,2,0,0,0,0,0,0,0.0,False
+P504986,Urban Environment Vita-Clear Sunscreen SPF 42,Shiseido,10,3,2,0,1,0,0,0.3,False
+P504988,Snow Mushroom Pore Cleanser with Exfoliating Glove,DAMDAM,1,0,0,0,0,0,0,0.0,False
+P505009,The POREfessional Tight ’n Toned Pore-Refining AHA+PHA Toner,Benefit Cosmetics,7,0,0,0,0,0,0,0.0,False
+P505020,The POREfessional Good Cleanup Foaming Cleanser,Benefit Cosmetics,2,1,0,0,1,0,0,0.5,False
+P505023,The POREfessional Deep Retreat Pore-Clearing Clay Mask,Benefit Cosmetics,2,1,0,1,0,0,0,0.5,False
+P505024,The POREfessional Get Unblocked Makeup-Removing Cleansing Oil,Benefit Cosmetics,9,0,0,0,0,0,0,0.0,False
+P505031,The POREfessional Smooth Sip Lightweight Gel-Cream Moisturizer,Benefit Cosmetics,6,1,0,1,0,0,0,0.16666666666666666,False
+P505047,High Performance Face Serum with Vitamin C and Hyaluronic Acid,MACRENE actives,2,0,0,0,0,0,0,0.0,False
+P505133,High Performance Face Cleanser for Clear Skin with Niacinamide,MACRENE actives,1,0,0,0,0,0,0,0.0,False
+P505139,Phyto Nature Oxygen Cream,Dermalogica,2,0,0,0,0,0,0,0.0,False
+P505140,Plumping High Performance Lip Filler with Hyaluronic Acid,MACRENE actives,2,1,1,0,0,0,0,0.5,False
+P505145,ZenBubble Bi-Phase Toner Serum,BeautyBio,1,0,0,0,0,0,0,0.0,False
+P505158,Max Vitamin D-Fense Sunscreen Serum Broad Spectrum SPF 50,Peter Thomas Roth,1,0,0,0,0,0,0,0.0,False
+P505160,The Moisturizing Soft Cream Moisturizer,La Mer,1,0,0,0,0,0,0,0.0,False
+P505211,(Glow)Setting 100% Mineral Powder SPF 35,Supergoop!,2,0,0,0,0,0,0,0.0,False
+P505233,Honey Infused Lip Oil,Gisou,1,1,0,1,0,0,0,1.0,False
+P505338,Pore Perfecting Liquid Exfoliator with 2% BHA + Borage,alpyn beauty,2,0,0,0,0,0,0,0.0,False
+P505392,Multi Action Clear Acne Clearing Treatment Lotion for Breakouts,StriVectin,2,0,0,0,0,0,0,0.0,False
+P505452,Clarifique Pro-Solution Brightening & Dark Spot Reducing Serum,Lancôme,1,0,0,0,0,0,0,0.0,False
+P505711,Polyglutamic Acid Dewy Sunscreen SPF 30,The INKEY List,1,0,0,0,0,0,0,0.0,False
+P54509,Tonique Confort Re-Hydrating Comforting Toner with Acacia Honey,Lancôme,20,0,0,0,0,0,0,0.0,False
+P6028,Gentle Buffing Cream,Caudalie,6,1,1,0,0,0,0,0.16666666666666666,False
+P7365,Pure Skin Clarifying Dietary Supplement,Murad,49,10,4,3,4,0,0,0.20408163265306123,True
+P7880,Soy Hydrating Gentle Face Cleanser,fresh,138,12,3,4,4,0,1,0.08695652173913043,True
+P94421,Vinoperfect Radiance Dark Spot Serum Vitamin C Alternative,Caudalie,70,2,0,0,1,0,1,0.02857142857142857,False
+P94812,One-Step Gentle Exfoliating Cleanser with Orange Extract,Clarins,9,0,0,0,0,0,0,0.0,False
+P9939,Essential-C Toner,Murad,6,0,0,0,0,0,0,0.0,False
+P9940,Essential-C Day Moisture Broad Spectrum SPF 30 PA+++,Murad,14,1,0,0,1,0,0,0.07142857142857142,False
+P9941,Essential-C Cleanser,Murad,8,1,1,0,0,0,0,0.125,False
