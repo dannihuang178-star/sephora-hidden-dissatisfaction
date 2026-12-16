@@ -1,6 +1,6 @@
 # Hidden Dissatisfaction in Skincare E-Commerce
 
-**Detecting complaint evidence behind high ratings in 1.09M Sephora reviews**
+**Detecting complaint evidence behind high ratings in 970K Sephora skincare reviews**
 
 Master's thesis project · Strategic Information Systems Management · Department of Computer and Systems Sciences (DSV), Stockholm University · Autumn 2026
 
@@ -14,7 +14,7 @@ Master's thesis project · Strategic Information Systems Management · Departmen
 
 | Step | What I did | Key result |
 |---|---|---|
-| **1. Diagnostic screening** | Scored 1,094,411 reviews with VADER; flagged `rating ≥ 4 AND compound < −0.05` | **22,097** deduplicated candidates (**2.8 %** of high-rating reviews). A manual audit of 200 found 22.5 % precision, so the flag is a screening rule and not a label. |
+| **1. Diagnostic screening** | Deduplicated 1,094,411 raw rows to **970,145** analysable reviews; scored them with VADER; flagged `rating ≥ 4 AND compound < −0.05` | **22,097** candidates (**2.8 %** of 797,973 high-rating reviews). A manual audit of 200 found 22.5 % precision, so the flag is a screening rule and not a label. |
 | **2. Complaint-driver classifier** | Rule-based, sentence-level, multi-label classifier (complaint-target gate + 5-dimension lexicon), developed, then validated on two blind hold-outs | Hold-out precision **0.69** (95 % CI 0.50–0.83), recall 0.36. Built for precision, not coverage. |
 | **3. RQ2: what friction is hidden** | Distribution, co-occurrence and segment rates across Sensory, Functional, Reactivity, Packaging and Value | 1,969 evidence cases; Sensory (29 %) and Functional (27 %) lead. Non-recommenders show **3.1×** the evidence coverage of recommenders (25.3 % vs 8.2 %). |
 | **4. RQ3: Model A** | Class-weighted logistic regression (main) vs decision tree vs dummy, predicting `is_recommended = 0`; SHAP attribution; sensitivity analysis | Test PR-AUC **0.166** vs 0.032 baseline (**5.2×** lift), ROC-AUC 0.868. Rating dominates; Functional and Reactivity are the strongest complaint signals. |
@@ -36,7 +36,8 @@ More figures are in [`figures/`](figures/).
 ## Method overview
 
 ```
-Kaggle Sephora reviews (1.09M)
+Kaggle Sephora reviews (1,094,411 raw rows)
+        │  deduplicate → 970,145 analysable reviews
         │  VADER on title + text
         ▼
 Diagnostic candidates: rating ≥ 4 & compound < −0.05   (22,097, deduplicated)
