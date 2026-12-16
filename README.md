@@ -4,6 +4,8 @@
 
 Master's thesis project · Strategic Information Systems Management · Department of Computer and Systems Sciences (DSV), Stockholm University · Autumn 2026
 
+📄 *The full thesis is not publicly published. It is available on request.*
+
 > Star ratings compress a multi-dimensional product experience (texture, efficacy, skin reaction, packaging, value) into one number. This project asks what a 4- or 5-star review can still be complaining about, how often that happens, and whether that hidden friction helps predict a customer's explicit refusal to recommend the product.
 
 ---
